@@ -1,0 +1,43 @@
+name: refresh
+
+on:
+  schedule:
+    - cron: "17 */4 * * *"   # every 4h at :17 (off the hour, when GitHub's scheduler is less busy)
+  workflow_dispatch:          # "Refresh now" button on the dashboard
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Fetch sources
+        run: python scraper/run.py
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          IG_USERNAME: ${{ secrets.IG_USERNAME }}
+          IG_SESSION_B64: ${{ secrets.IG_SESSION_B64 }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          DASHBOARD_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+      - name: Commit results
+        run: |
+          git config user.name "vintage-radar-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data docs/img data
+          git diff --cached --quiet && exit 0
+          git commit -m "refresh $(date -u +%FT%TZ)"
+          git pull --rebase   # sources.json may have been edited from the dashboard mid-run
+          git push

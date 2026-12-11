@@ -1,0 +1,548 @@
+{
+ "sources": [
+  {
+   "name": "Time Out Bangkok – flea markets",
+   "type": "website",
+   "target": "https://www.timeout.com/bangkok/shopping/flea-markets-in-bangkok",
+   "city": "Bangkok",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "Time Out Bangkok – things to do",
+   "type": "website",
+   "target": "https://www.timeout.com/bangkok/things-to-do",
+   "city": "Bangkok",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "Honeycombers SG – events",
+   "type": "website",
+   "target": "https://thehoneycombers.com/singapore/event/",
+   "city": "Singapore",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "Tokyo Cheapo – events",
+   "type": "website",
+   "target": "https://tokyocheapo.com/events/",
+   "city": "Tokyo",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "Fleamapket – Tokyo",
+   "type": "website",
+   "target": "https://www.fleamapket.com/",
+   "city": "Tokyo",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "Found Wares",
+   "type": "website",
+   "target": "https://foundwares.com.au",
+   "city": "Australia",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "Collector's Edit",
+   "type": "website",
+   "target": "https://collectorsedit.com",
+   "city": "",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "Brent Murphy",
+   "type": "website",
+   "target": "https://brentmurphy.ca",
+   "city": "Canada",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "To and Fro Goods",
+   "type": "website",
+   "target": "https://www.toandfro.store",
+   "city": "",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "The Linie",
+   "type": "website",
+   "target": "https://thelinie.com",
+   "city": "",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "Eye of the Cat Jewellery",
+   "type": "website",
+   "target": "https://eyeofthecatjewellery.com",
+   "city": "",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "Levity Interiors",
+   "type": "website",
+   "target": "https://levityinteriors.com",
+   "city": "",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "The Tanpopo Room",
+   "type": "website",
+   "target": "https://www.thetanpoporoom.com",
+   "city": "",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "AEAE Furniture",
+   "type": "website",
+   "target": "https://www.aeaefurniture.com",
+   "city": "",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "Stacked Store",
+   "type": "website",
+   "target": "https://stackedstore.com",
+   "city": "",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "Nordic Wares",
+   "type": "website",
+   "target": "https://nordicwaresstore.com",
+   "city": "",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "Mostly Objects",
+   "type": "website",
+   "target": "https://mostlyobjects.com",
+   "city": "",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "The Objects Store",
+   "type": "website",
+   "target": "https://theobjects.store",
+   "city": "",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "Grafunkt",
+   "type": "website",
+   "target": "https://grafunkt.com",
+   "city": "Singapore",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "Port – furniture",
+   "type": "website",
+   "target": "https://www.port-store.com/collections/furniture-all",
+   "city": "",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "I Got A Thing For Chairs",
+   "type": "website",
+   "target": "https://www.igotathingforchairs.com",
+   "city": "",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "Albus Art",
+   "type": "website",
+   "target": "https://albusart.com",
+   "city": "Singapore",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "Vintagerie Jaffa",
+   "type": "website",
+   "target": "https://www.vintageriejaffa.com",
+   "city": "Tel Aviv",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "The Millie Vintage",
+   "type": "website",
+   "target": "https://www.themillievintage.com",
+   "city": "",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "Antenna Vintage",
+   "type": "website",
+   "target": "https://antenna.ocnk.net",
+   "city": "Japan",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "Naked Glory",
+   "type": "website",
+   "target": "https://www.nakedglory.com",
+   "city": "",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "Delicate Antique",
+   "type": "website",
+   "target": "https://delicateantique.com",
+   "city": "",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "Raphael's Midcentury",
+   "type": "website",
+   "target": "https://www.raphaelsmidcentury.com",
+   "city": "",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "Another Furniture Store",
+   "type": "website",
+   "target": "https://www.anotherfurniturestore.com",
+   "city": "",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "Design Assembly market",
+   "type": "website",
+   "target": "https://designassembly-market.com",
+   "city": "Singapore",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "Silverline Design",
+   "type": "website",
+   "target": "https://www.silverlinedesign.space",
+   "city": "",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "Danish Design Co",
+   "type": "website",
+   "target": "https://danishdesignco.com.sg",
+   "city": "Singapore",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "Kooloo Modern",
+   "type": "website",
+   "target": "https://www.kooloomodern.com",
+   "city": "",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "Soda Objects",
+   "type": "website",
+   "target": "https://sodaobjects.com",
+   "city": "",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "Heartware Store",
+   "type": "website",
+   "target": "https://kinetic.com.sg/heartwarestore/",
+   "city": "Singapore",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "Snug Woodwork",
+   "type": "website",
+   "target": "https://www.snugwoodwork.com",
+   "city": "",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "@theneevintage.store",
+   "type": "instagram",
+   "target": "theneevintage.store",
+   "city": "",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "@studio.aynofa",
+   "type": "instagram",
+   "target": "studio.aynofa",
+   "city": "",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "@nooshavintage",
+   "type": "instagram",
+   "target": "nooshavintage",
+   "city": "",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "@pekberlin",
+   "type": "instagram",
+   "target": "pekberlin",
+   "city": "Berlin",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "@mier_vintageretrovases",
+   "type": "instagram",
+   "target": "mier_vintageretrovases",
+   "city": "",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "@formoghjem",
+   "type": "instagram",
+   "target": "formoghjem",
+   "city": "",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "@midcenturyhome24",
+   "type": "instagram",
+   "target": "midcenturyhome24",
+   "city": "",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "@midcenturymanila",
+   "type": "instagram",
+   "target": "midcenturymanila",
+   "city": "Manila",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "@vntg.design",
+   "type": "instagram",
+   "target": "vntg.design",
+   "city": "",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "@imevintage",
+   "type": "instagram",
+   "target": "imevintage",
+   "city": "",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "@aoeobjects",
+   "type": "instagram",
+   "target": "aoeobjects",
+   "city": "",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "@lmt.haus.vintage",
+   "type": "instagram",
+   "target": "lmt.haus.vintage",
+   "city": "",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "@midcentury_avenue",
+   "type": "instagram",
+   "target": "midcentury_avenue",
+   "city": "Australia",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "@_____trinket_____",
+   "type": "instagram",
+   "target": "_____trinket_____",
+   "city": "Los Angeles",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "@madspatial",
+   "type": "instagram",
+   "target": "madspatial",
+   "city": "",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "@postdesigncollective",
+   "type": "instagram",
+   "target": "postdesigncollective",
+   "city": "",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "@finddesignfairasia",
+   "type": "instagram",
+   "target": "finddesignfairasia",
+   "city": "Singapore",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "@designsingapore",
+   "type": "instagram",
+   "target": "designsingapore",
+   "city": "Singapore",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "@membo_vintage",
+   "type": "instagram",
+   "target": "membo_vintage",
+   "city": "",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "@peppervinthome",
+   "type": "instagram",
+   "target": "peppervinthome",
+   "city": "",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "@echoandearthvintage",
+   "type": "instagram",
+   "target": "echoandearthvintage",
+   "city": "",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "@rexmelbourne",
+   "type": "instagram",
+   "target": "rexmelbourne",
+   "city": "Melbourne",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "@vintagecromo",
+   "type": "instagram",
+   "target": "vintagecromo",
+   "city": "",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "@or_vintage_lamps",
+   "type": "instagram",
+   "target": "or_vintage_lamps",
+   "city": "",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "@wicked_wants",
+   "type": "instagram",
+   "target": "wicked_wants",
+   "city": "",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "@goodeye_vintage",
+   "type": "instagram",
+   "target": "goodeye_vintage",
+   "city": "",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "@ae.aesthetic.elements",
+   "type": "instagram",
+   "target": "ae.aesthetic.elements",
+   "city": "",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "@brocante_voltaire",
+   "type": "instagram",
+   "target": "brocante_voltaire",
+   "city": "",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "@altneusg",
+   "type": "instagram",
+   "target": "altneusg",
+   "city": "Singapore",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "@aria_design_store",
+   "type": "instagram",
+   "target": "aria_design_store",
+   "city": "",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "@objects.re",
+   "type": "instagram",
+   "target": "objects.re",
+   "city": "",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "@nugget.home",
+   "type": "instagram",
+   "target": "nugget.home",
+   "city": "",
+   "alert": true,
+   "enabled": true
+  }
+ ]
+}

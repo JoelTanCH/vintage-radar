@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vintage radar</title>
+<style>
+:root {
+  --bg: #f6f3ee; --card: #fffdf9; --ink: #1f1b16; --muted: #6f665c; --line: #e4ddd2;
+  --accent: #9a4b22; --accent-ink: #fff; --event: #2f6b4f; --drop: #9a4b22; --warn: #a86a00; --bad: #b3261e;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #16130f; --card: #201c17; --ink: #efe8de; --muted: #a89d90; --line: #352f27;
+          --accent: #e0915f; --accent-ink: #1a120c; --event: #7cc4a0; --drop: #e0915f; --warn: #e2b25a; --bad: #f2867d; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+header { position: sticky; top: 0; z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line); padding: 12px 16px 0; }
+.top { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+h1 { font-size: 20px; margin: 0; letter-spacing: -0.01em; }
+.meta { color: var(--muted); font-size: 13px; }
+.top .spacer { flex: 1; }
+nav { display: flex; gap: 4px; margin-top: 10px; overflow-x: auto; }
+nav button { border: 0; background: none; color: var(--muted); padding: 8px 12px; font: inherit; border-bottom: 2px solid transparent; cursor: pointer; white-space: nowrap; }
+nav button.on { color: var(--ink); border-color: var(--accent); font-weight: 600; }
+.filters { display: flex; gap: 8px; flex-wrap: wrap; padding: 12px 16px; }
+input, select { font: inherit; color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 7px 10px; }
+.chip { border: 1px solid var(--line); background: var(--card); color: var(--ink); border-radius: 999px; padding: 5px 12px; font: inherit; font-size: 13px; cursor: pointer; }
+.chip.on { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.btn { border: 0; background: var(--accent); color: var(--accent-ink); border-radius: 8px; padding: 8px 14px; font: inherit; font-weight: 600; cursor: pointer; }
+.btn.ghost { background: none; color: var(--ink); border: 1px solid var(--line); font-weight: 500; }
+.btn:disabled { opacity: .5; cursor: default; }
+main { padding: 0 16px 40px; max-width: 1200px; margin: 0 auto; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; }
+.card img { width: 100%; aspect-ratio: 1; object-fit: cover; background: var(--line); display: block; }
+.body { padding: 12px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+.tags { display: flex; gap: 6px; flex-wrap: wrap; font-size: 12px; }
+.tag { padding: 1px 8px; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); }
+.tag.event { color: var(--event); border-color: currentColor; }
+.tag.drop { color: var(--drop); border-color: currentColor; }
+.tag.new { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); font-weight: 600; }
+.tag.low { color: var(--warn); border-color: currentColor; }
+.title { font-weight: 600; font-size: 16px; line-height: 1.3; }
+.when { font-weight: 600; color: var(--event); }
+.small { font-size: 13px; color: var(--muted); }
+.actions { display: flex; gap: 8px; margin-top: auto; padding-top: 6px; }
+.actions a, .actions button { flex: 1; text-align: center; font-size: 13px; padding: 7px; border-radius: 8px; text-decoration: none; cursor: pointer; font: inherit; font-size: 13px; }
+.actions a { background: var(--ink); color: var(--bg); }
+.actions button { background: none; border: 1px solid var(--line); color: var(--ink); }
+details.verify { font-size: 13px; background: var(--bg); border-radius: 8px; padding: 8px 10px; }
+details.verify pre { white-space: pre-wrap; word-break: break-word; font: inherit; margin: 6px 0 0; max-height: 240px; overflow: auto; }
+.empty { color: var(--muted); padding: 40px 0; text-align: center; }
+table { width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+th, td { text-align: left; padding: 10px; border-bottom: 1px solid var(--line); vertical-align: top; font-size: 14px; }
+th { font-size: 12px; color: var(--muted); font-weight: 600; text-transform: uppercase; letter-spacing: .04em; }
+td .target { word-break: break-all; color: var(--muted); font-size: 12px; }
+.ok { color: var(--event); } .err { color: var(--bad); }
+form.add { display: grid; grid-template-columns: 130px 1fr 1fr 130px auto; gap: 8px; margin: 14px 0; align-items: center; }
+.panel { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; margin: 14px 0; }
+.panel h3 { margin: 0 0 8px; font-size: 15px; }
+.row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.toast { position: fixed; bottom: 16px; left: 50%; transform: translateX(-50%); background: var(--ink); color: var(--bg); padding: 10px 16px; border-radius: 10px; font-size: 14px; display: none; max-width: calc(100% - 32px); }
+@media (max-width: 720px) {
+  form.add { grid-template-columns: 1fr; }
+  .src-table thead { display: none; }
+  .src-table tr { display: block; border-bottom: 1px solid var(--line); padding: 6px 0; }
+  .src-table td { display: block; border: 0; padding: 4px 10px; }
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="top">
+    <h1>Vintage radar</h1>
+    <span class="meta" id="updated">Loading…</span>
+    <span class="spacer"></span>
+    <button class="btn ghost" id="runNow" title="Trigger a refresh on GitHub Actions">Refresh now</button>
+  </div>
+  <nav id="tabs">
+    <button data-tab="all" class="on">All</button>
+    <button data-tab="event">Events</button>
+    <button data-tab="drop">Drops</button>
+    <button data-tab="sources">Sources</button>
+  </nav>
+</header>
+
+<div class="filters" id="filters">
+  <input id="q" type="search" placeholder="Search title, venue, shop…" style="flex:1;min-width:180px">
+  <select id="sourceFilter"><option value="">All sources</option></select>
+  <button class="chip" id="newOnly">New since last visit</button>
+  <span id="cityChips" class="row"></span>
+</div>
+
+<main>
+  <div id="feed"></div>
+  <div id="sources" hidden></div>
+</main>
+<div class="toast" id="toast"></div>
+
+<script>
+const $ = s => document.querySelector(s);
+const store = {  // localStorage can be unavailable (private mode); never let that break the page
+  get(k) { try { return localStorage.getItem(k); } catch { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch {} },
+};
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const state = { items: [], sourceStatus: {}, sources: [], sourcesSha: null, tab: "all", city: "", newOnly: false };
+
+// "New" = captured after the previous visit. The marker advances once per page load.
+const previousVisit = store.get("lastVisit") || "1970-01-01";
+store.set("lastVisit", new Date().toISOString());
+
+function toast(msg) { const t = $("#toast"); t.textContent = msg; t.style.display = "block"; clearTimeout(t._h); t._h = setTimeout(() => t.style.display = "none", 4000); }
+function ago(iso) {
+  if (!iso) return "";
+  const m = (Date.now() - new Date(iso)) / 60000;
+  return m < 60 ? `${Math.round(m)}m ago` : m < 1440 ? `${Math.round(m / 60)}h ago` : `${Math.round(m / 1440)}d ago`;
+}
+function fmtDate(d) { return d ? new Date(d + "T00:00").toLocaleDateString(undefined, { weekday: "short", day: "numeric", month: "short" }) : ""; }
+
+// --- GitHub settings (for editing sources + manual refresh). Token stays in this browser only. ---
+function guessRepo() {  // owner.github.io/repo -> "owner/repo"
+  const m = location.hostname.match(/^([^.]+)\.github\.io$/);
+  return m ? `${m[1]}/${location.pathname.split("/")[1]}` : "";
+}
+const gh = {
+  repo: () => store.get("ghRepo") || guessRepo(),
+  token: () => store.get("ghToken") || "",
+  async call(path, opts = {}) {
+    const r = await fetch(`https://api.github.com/repos/${gh.repo()}${path}`, { ...opts,
+      headers: { Authorization: `Bearer ${gh.token()}`, Accept: "application/vnd.github+json", ...(opts.headers || {}) } });
+    if (!r.ok) throw new Error(`GitHub ${r.status}: ${(await r.text()).slice(0, 160)}`);
+    return r.status === 204 ? null : r.json();
+  },
+};
+
+// Same ID as scraper/common.py source_key(): sha1("type|target" lowercased & trimmed)[:12]
+async function sourceKey(s) {
+  const buf = await crypto.subtle.digest("SHA-1", new TextEncoder().encode(`${s.type.trim().toLowerCase()}|${s.target.trim().toLowerCase()}`));
+  return [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2, "0")).join("").slice(0, 12);
+}
+
+async function loadItems() {
+  const r = await fetch(`data/items.json?t=${Date.now()}`);
+  const data = r.ok ? await r.json() : { items: [] };
+  state.items = data.items || [];
+  state.sourceStatus = data.source_status || {};
+  $("#updated").textContent = data.updated_at ? `Updated ${ago(data.updated_at)}` : "No data yet";
+}
+
+async function loadSources() {
+  if (gh.token() && gh.repo()) {  // read via API so edits show immediately (Pages lags ~1 min)
+    try {
+      const f = await gh.call("/contents/docs/sources.json");
+      state.sourcesSha = f.sha;
+      state.sources = JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(f.content.replace(/\n/g, "")), c => c.charCodeAt(0)))).sources;
+      return;
+    } catch (e) { toast(e.message); }
+  }
+  const r = await fetch(`sources.json?t=${Date.now()}`);
+  state.sources = r.ok ? (await r.json()).sources : [];
+}
+
+async function saveSources(message) {
+  if (!gh.token()) { toast("Add a GitHub token in Settings below to save changes"); return false; }
+  const body = JSON.stringify({ sources: state.sources }, null, 1) + "\n";
+  const res = await gh.call("/contents/docs/sources.json", { method: "PUT", body: JSON.stringify({
+    message, sha: state.sourcesSha, content: btoa(String.fromCharCode(...new TextEncoder().encode(body))) }) });
+  state.sourcesSha = res.content.sha;
+  toast("Saved. It applies from the next refresh.");
+  return true;
+}
+
+// --- Feed ---
+function filtered() {
+  const q = $("#q").value.trim().toLowerCase(), src = $("#sourceFilter").value;
+  let items = state.items.filter(i =>
+    (state.tab === "all" || i.kind === state.tab) &&
+    (!state.city || i.city === state.city) &&
+    (!src || i.source.name === src) &&
+    (!state.newOnly || i.captured_at > previousVisit) &&
+    (!q || [i.title, i.summary, i.venue, i.source.name, i.city].join(" ").toLowerCase().includes(q)));
+  if (state.tab === "event") {  // soonest first; undated events last
+    items = items.slice().sort((a, b) => (a.start_date || "9999").localeCompare(b.start_date || "9999"));
+  }
+  return items;
+}
+
+function card(i) {
+  const isNew = i.captured_at > previousVisit;
+  const when = [fmtDate(i.start_date), fmtDate(i.end_date)].filter(Boolean).join(" – ");
+  const platform = i.source.type === "instagram" ? "Instagram" : "Web";
+  return `<article class="card">
+    ${i.image ? `<img loading="lazy" src="${esc(i.image)}" alt="" onerror="this.remove()">` : ""}
+    <div class="body">
+      <div class="tags">
+        ${isNew ? `<span class="tag new">NEW</span>` : ""}
+        <span class="tag ${i.kind}">${i.kind === "event" ? "Event" : "Drop"}</span>
+        ${i.city ? `<span class="tag">${esc(i.city)}</span>` : ""}
+        ${i.confidence === "low" ? `<span class="tag low" title="Claude was unsure about some details">Check details</span>` : ""}
+      </div>
+      <div class="title">${esc(i.title)}</div>
+      ${when ? `<div class="when">${esc(when)}</div>` : ""}
+      ${i.venue ? `<div class="small">📍 ${esc(i.venue)}</div>` : ""}
+      ${i.price ? `<div>${esc(i.price)}</div>` : ""}
+      ${i.summary ? `<div class="small">${esc(i.summary)}</div>` : ""}
+      <div class="small">${esc(i.source.name)} · ${platform} · ${i.posted_at ? "posted " + ago(i.posted_at) + " · " : ""}found ${ago(i.captured_at)}</div>
+      <details class="verify"><summary>Verify: what the source said</summary>
+        <div class="small">Captured ${new Date(i.captured_at).toLocaleString()}. Compare with the live source.</div>
+        <pre>${esc(i.snapshot || "(no text captured)")}</pre>
+      </details>
+      <div class="actions"><a href="${esc(i.link)}" target="_blank" rel="noopener">Open source ↗</a></div>
+    </div>
+  </article>`;
+}
+
+function renderFeed() {
+  const items = filtered();
+  $("#feed").innerHTML = items.length ? `<div class="grid">${items.map(card).join("")}</div>`
+    : `<p class="empty">Nothing here yet${state.newOnly ? " since your last visit" : ""}.</p>`;
+}
+
+function renderFilters() {
+  const cities = [...new Set(state.items.map(i => i.city).filter(Boolean))].sort();
+  $("#cityChips").innerHTML = ["", ...cities].map(c =>
+    `<button class="chip ${state.city === c ? "on" : ""}" data-city="${esc(c)}">${esc(c || "All cities")}</button>`).join("");
+  const names = [...new Set(state.items.map(i => i.source.name))].sort();
+  const cur = $("#sourceFilter").value;
+  $("#sourceFilter").innerHTML = `<option value="">All sources</option>` + names.map(n => `<option ${n === cur ? "selected" : ""}>${esc(n)}</option>`).join("");
+}
+
+// --- Sources ---
+async function renderSources() {
+  const rows = await Promise.all(state.sources.map(async (s, idx) => {
+    const st = state.sourceStatus[await sourceKey(s)] || {};
+    const status = st.last_error ? `<span class="err">⚠ ${esc(st.last_error)}</span>`
+      : st.last_ok ? `<span class="ok">✓ ${ago(st.last_ok)}</span>${st.mode === "shopify" ? " · Shopify feed" : ""}` : `<span class="small">Not checked yet</span>`;
+    const href = s.type === "instagram" ? `https://www.instagram.com/${s.target.replace(/^@/, "")}/` : s.target;
+    return `<tr>
+      <td><b>${esc(s.name)}</b><div class="target"><a href="${esc(href)}" target="_blank" rel="noopener">${esc(s.type === "instagram" ? "@" + s.target.replace(/^@/, "") : s.target)}</a></div></td>
+      <td>${s.type === "instagram" ? "Instagram" : "Website"}</td><td>${esc(s.city || "")}</td>
+      <td>${status}</td>
+      <td class="row">
+        <label class="small"><input type="checkbox" data-toggle="enabled" data-idx="${idx}" ${s.enabled !== false ? "checked" : ""}> on</label>
+        <label class="small"><input type="checkbox" data-toggle="alert" data-idx="${idx}" ${s.alert !== false ? "checked" : ""}> alerts</label>
+        <button class="btn ghost" data-delete="${idx}">Delete</button>
+      </td></tr>`;
+  }));
+  $("#sources").innerHTML = `
+    <form class="add" id="addForm">
+      <select name="type"><option value="instagram">Instagram</option><option value="website">Website</option></select>
+      <input name="target" required placeholder="@handle or https://shop…">
+      <input name="name" placeholder="Display name (optional)">
+      <input name="city" placeholder="City" list="cityList">
+      <button class="btn">Add source</button>
+      <datalist id="cityList"><option>Bangkok</option><option>Singapore</option><option>Tokyo</option><option>Osaka</option><option>Kyoto</option></datalist>
+    </form>
+    <table class="src-table"><thead><tr><th>Source</th><th>Type</th><th>City</th><th>Last check</th><th></th></tr></thead>
+      <tbody>${rows.join("") || `<tr><td colspan="5" class="empty">No sources yet</td></tr>`}</tbody></table>
+    <div class="panel">
+      <h3>Settings (stored in this browser only)</h3>
+      <p class="small">To add/remove sources and use "Refresh now", paste a GitHub fine-grained token scoped to this repo only, with <b>Contents: Read & write</b> and <b>Actions: Read & write</b>.</p>
+      <div class="row">
+        <input id="repoIn" placeholder="owner/repo" value="${esc(gh.repo())}" style="min-width:200px">
+        <input id="tokenIn" type="password" placeholder="github_pat_…" value="${esc(gh.token())}" style="flex:1;min-width:200px">
+        <button class="btn ghost" id="saveSettings">Save settings</button>
+      </div>
+    </div>`;
+}
+
+// --- Events ---
+$("#tabs").addEventListener("click", async e => {
+  const tab = e.target.dataset.tab; if (!tab) return;
+  state.tab = tab;
+  document.querySelectorAll("#tabs button").forEach(b => b.classList.toggle("on", b === e.target));
+  const onSources = tab === "sources";
+  $("#feed").hidden = onSources; $("#filters").hidden = onSources; $("#sources").hidden = !onSources;
+  if (onSources) { await loadSources(); await renderSources(); } else renderFeed();
+});
+$("#q").addEventListener("input", renderFeed);
+$("#sourceFilter").addEventListener("change", renderFeed);
+$("#newOnly").addEventListener("click", e => { state.newOnly = !state.newOnly; e.target.classList.toggle("on", state.newOnly); renderFeed(); });
+$("#cityChips").addEventListener("click", e => { if (e.target.dataset.city === undefined) return; state.city = e.target.dataset.city; renderFilters(); renderFeed(); });
+
+$("#sources").addEventListener("submit", async e => {
+  e.preventDefault();
+  const f = new FormData(e.target), type = f.get("type");
+  let target = f.get("target").trim();
+  if (type === "instagram") target = target.replace(/^https?:\/\/(www\.)?instagram\.com\//, "").replace(/^@/, "").replace(/\/.*$/, "");
+  if (state.sources.some(s => s.type === type && s.target.toLowerCase() === target.toLowerCase())) return toast("Already added");
+  state.sources.push({ name: f.get("name").trim() || (type === "instagram" ? "@" + target : new URL(target).hostname), type, target,
+                       city: f.get("city").trim(), alert: true, enabled: true });
+  if (await saveSources(`Add source ${target}`).catch(err => (toast(err.message), false))) renderSources();
+  else state.sources.pop();
+});
+$("#sources").addEventListener("click", async e => {
+  if (e.target.id === "saveSettings") {
+    store.set("ghRepo", $("#repoIn").value.trim()); store.set("ghToken", $("#tokenIn").value.trim());
+    toast("Settings saved"); await loadSources(); return renderSources();
+  }
+  const idx = e.target.dataset.delete; if (idx === undefined) return;
+  const [removed] = state.sources.splice(+idx, 1);
+  if (!confirm(`Delete "${removed.name}"?`)) { state.sources.splice(+idx, 0, removed); return; }
+  if (await saveSources(`Remove source ${removed.target}`).catch(err => (toast(err.message), false))) renderSources();
+  else { state.sources.splice(+idx, 0, removed); }
+});
+$("#sources").addEventListener("change", async e => {
+  const { toggle, idx } = e.target.dataset; if (!toggle) return;
+  state.sources[+idx][toggle] = e.target.checked;
+  await saveSources(`Set ${toggle}=${e.target.checked} for ${state.sources[+idx].target}`).catch(err => toast(err.message));
+});
+$("#runNow").addEventListener("click", async e => {
+  if (!gh.token()) return toast("Add a GitHub token under Sources → Settings first");
+  e.target.disabled = true;
+  try {
+    await gh.call("/actions/workflows/refresh.yml/dispatches", { method: "POST", body: JSON.stringify({ ref: "main" }) });
+    toast("Refresh started. New items appear in a few minutes.");
+  } catch (err) { toast(err.message); }
+  setTimeout(() => e.target.disabled = false, 30000);
+});
+
+async function refresh() { await loadItems(); renderFilters(); if (state.tab !== "sources") renderFeed(); }
+refresh();
+setInterval(refresh, 10 * 60 * 1000);  // keep an open tab current
+</script>
+</body>
+</html>
