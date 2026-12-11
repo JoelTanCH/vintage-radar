@@ -30,7 +30,12 @@ def send_alerts(items: list[dict]) -> None:
     if len(items) > MAX_ALERTS_PER_RUN:
         messages.append(f"…and {len(items) - MAX_ALERTS_PER_RUN} more. {os.environ.get('DASHBOARD_URL', '')}")
     for text in messages:
-        r = HTTP.post(f"https://api.telegram.org/bot{token}/sendMessage", timeout=20,
-                      json={"chat_id": chat_id, "text": text, "parse_mode": "HTML"})
-        if not r.ok:
-            print(f"  ! telegram: {r.status_code} {r.text[:200]}")
+        # The token is part of the URL, and Actions logs are public on a public repo: never let
+        # a traceback or exception message (which would include the URL) reach the log.
+        try:
+            r = HTTP.post(f"https://api.telegram.org/bot{token}/sendMessage", timeout=20,
+                          json={"chat_id": chat_id, "text": text, "parse_mode": "HTML"})
+            if not r.ok:
+                print(f"  ! telegram: HTTP {r.status_code} {r.json().get('description', '')[:200]}")
+        except Exception as e:
+            print(f"  ! telegram: {type(e).__name__}")

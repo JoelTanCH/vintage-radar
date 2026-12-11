@@ -1,4 +1,8 @@
 .venv/
 __pycache__/
 .DS_Store
-*.session
+# never commit credentials
+.env*
+*session*
+*.pem
+*.key

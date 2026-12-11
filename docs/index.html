@@ -105,6 +105,9 @@ const store = {  // localStorage can be unavailable (private mode); never let th
   set(k, v) { try { localStorage.setItem(k, v); } catch {} },
 };
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+// Links come from scraped pages/posts. Only allow http(s), so a "javascript:" link planted
+// on a source page can't run in this page and read the GitHub token from localStorage.
+const safeUrl = u => /^https?:\/\//i.test(String(u ?? "").trim()) ? esc(u) : "#";
 const state = { items: [], sourceStatus: {}, sources: [], sourcesSha: null, tab: "all", city: "", newOnly: false };
 
 // "New" = captured after the previous visit. The marker advances once per page load.
@@ -210,7 +213,7 @@ function card(i) {
         <div class="small">Captured ${new Date(i.captured_at).toLocaleString()}. Compare with the live source.</div>
         <pre>${esc(i.snapshot || "(no text captured)")}</pre>
       </details>
-      <div class="actions"><a href="${esc(i.link)}" target="_blank" rel="noopener">Open source ↗</a></div>
+      <div class="actions"><a href="${safeUrl(i.link)}" target="_blank" rel="noopener noreferrer">Open source ↗</a></div>
     </div>
   </article>`;
 }
@@ -238,7 +241,7 @@ async function renderSources() {
       : st.last_ok ? `<span class="ok">✓ ${ago(st.last_ok)}</span>${st.mode === "shopify" ? " · Shopify feed" : ""}` : `<span class="small">Not checked yet</span>`;
     const href = s.type === "instagram" ? `https://www.instagram.com/${s.target.replace(/^@/, "")}/` : s.target;
     return `<tr>
-      <td><b>${esc(s.name)}</b><div class="target"><a href="${esc(href)}" target="_blank" rel="noopener">${esc(s.type === "instagram" ? "@" + s.target.replace(/^@/, "") : s.target)}</a></div></td>
+      <td><b>${esc(s.name)}</b><div class="target"><a href="${safeUrl(href)}" target="_blank" rel="noopener noreferrer">${esc(s.type === "instagram" ? "@" + s.target.replace(/^@/, "") : s.target)}</a></div></td>
       <td>${s.type === "instagram" ? "Instagram" : "Website"}</td><td>${esc(s.city || "")}</td>
       <td>${status}</td>
       <td class="row">
