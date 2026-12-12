@@ -1,1 +1,246 @@
-{"items": [], "source_status": {}}
+{
+ "items": [],
+ "source_status": {
+  "475056dec9f6": {
+   "last_ok": null,
+   "last_error": "AuthenticationError: 401 Invalid bearer token (request_id: req_011ChwKNhEQDc1m19i4aPVqA, path: /v1/messages, type: authentication_error)",
+   "mode": "page"
+  },
+  "2898f0dde304": {
+   "last_ok": null,
+   "last_error": "AuthenticationError: 401 Invalid bearer token (request_id: req_011ChwKNm2qcNjMnVaePZ2iD, path: /v1/messages, type: authentication_error)",
+   "mode": "page"
+  },
+  "c41464d3eb2b": {
+   "last_ok": "2026-12-12T05:57:26+00:00",
+   "last_error": null,
+   "mode": "page"
+  },
+  "eaf98306de4f": {
+   "last_ok": null,
+   "last_error": "AuthenticationError: 401 Invalid bearer token (request_id: req_011ChwKP35F2AsAu6xMPmGb5, path: /v1/messages, type: authentication_error)",
+   "mode": "page"
+  },
+  "2648fb133236": {
+   "last_ok": null,
+   "last_error": "AuthenticationError: 401 Invalid bearer token (request_id: req_011ChwKPBCeTBonCNC3Wfrps, path: /v1/messages, type: authentication_error)",
+   "mode": "page"
+  },
+  "cd522208f00b": {
+   "last_ok": null,
+   "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://foundwares.com.au/",
+   "mode": "page"
+  },
+  "909b232af531": {
+   "last_ok": null,
+   "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://collectorsedit.com/",
+   "mode": "page"
+  },
+  "2957a1a1a3ab": {
+   "last_ok": null,
+   "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://brentmurphy.ca/",
+   "mode": "page"
+  },
+  "d2ba0d35b277": {
+   "last_ok": null,
+   "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://www.toandfro.store/",
+   "mode": "page"
+  },
+  "1ec840367fa1": {
+   "last_ok": null,
+   "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://thelinie.com/",
+   "mode": "page"
+  },
+  "d2753be07806": {
+   "last_ok": null,
+   "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://eyeofthecatjewellery.com/",
+   "mode": "page"
+  },
+  "ef6a45f91e38": {
+   "last_ok": null,
+   "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://levityinteriors.com/",
+   "mode": "page"
+  },
+  "c54ad4e678a7": {
+   "last_ok": null,
+   "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://www.thetanpoporoom.com/",
+   "mode": "page"
+  },
+  "26ba9bb9b176": {
+   "last_ok": null,
+   "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://www.aeaefurniture.com/",
+   "mode": "page"
+  },
+  "aae0f542adeb": {
+   "last_ok": null,
+   "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://stackedstore.com/",
+   "mode": "page"
+  },
+  "6e38719bddbe": {
+   "last_ok": null,
+   "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://nordicwaresstore.com/",
+   "mode": "page"
+  },
+  "2d895cb5675b": {
+   "last_ok": null,
+   "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://mostlyobjects.com/",
+   "mode": "page"
+  },
+  "8972a2f3b292": {
+   "last_ok": null,
+   "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://theobjects.store/",
+   "mode": "page"
+  },
+  "62ff6c46cf51": {
+   "last_ok": null,
+   "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://grafunkt.com/",
+   "mode": "page"
+  },
+  "2079a8008395": {
+   "last_ok": null,
+   "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://www.port-store.com/collections/furniture-all",
+   "mode": "page"
+  },
+  "09330f56abf6": {
+   "last_ok": null,
+   "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://www.igotathingforchairs.com/",
+   "mode": "page"
+  },
+  "e659e8cbed8c": {
+   "last_ok": null,
+   "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://albusart.com/",
+   "mode": "page"
+  },
+  "f1ebbec1dd42": {
+   "last_ok": null,
+   "last_error": "AuthenticationError: 401 Invalid bearer token (request_id: req_011ChwKPU8swpJP2kswpkkCX, path: /v1/messages, type: authentication_error)",
+   "mode": "page"
+  },
+  "15cde35e0923": {
+   "last_ok": null,
+   "last_error": "AuthenticationError: 401 Invalid bearer token (request_id: req_011ChwKPX8TGTXfEFqWinjE5, path: /v1/messages, type: authentication_error)",
+   "mode": "page"
+  },
+  "eb12019317c5": {
+   "last_ok": null,
+   "last_error": "AuthenticationError: 401 Invalid bearer token (request_id: req_011ChwKPckHz6axMAjv5Fpjf, path: /v1/messages, type: authentication_error)",
+   "mode": "page"
+  },
+  "81029dcadf18": {
+   "last_ok": null,
+   "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://www.nakedglory.com/",
+   "mode": "page"
+  },
+  "e17751c70bb2": {
+   "last_ok": null,
+   "last_error": "AuthenticationError: 401 Invalid bearer token (request_id: req_011ChwKPwvxUJ75Pa39Pgh68, path: /v1/messages, type: authentication_error)",
+   "mode": "page"
+  },
+  "65ecab57d7a3": {
+   "last_ok": null,
+   "last_error": "AuthenticationError: 401 Invalid bearer token (request_id: req_011ChwKPyNXyc4tyf8gdxbVK, path: /v1/messages, type: authentication_error)",
+   "mode": "page"
+  },
+  "b644c69de38f": {
+   "last_ok": null,
+   "last_error": "AuthenticationError: 401 Invalid bearer token (request_id: req_011ChwKQ3rAJo6FQeuN3dbKA, path: /v1/messages, type: authentication_error)",
+   "mode": "page"
+  },
+  "757de484534b": {
+   "last_ok": null,
+   "last_error": "AuthenticationError: 401 Invalid bearer token (request_id: req_011ChwKQ517Uj77mPZ3sYe81, path: /v1/messages, type: authentication_error)",
+   "mode": "page"
+  },
+  "4aa0ce0d79ad": {
+   "last_ok": null,
+   "last_error": "AuthenticationError: 401 Invalid bearer token (request_id: req_011ChwKQ8nKVMMCdqLydGXu1, path: /v1/messages, type: authentication_error)",
+   "mode": "page"
+  },
+  "1e4c612fd6e3": {
+   "last_ok": null,
+   "last_error": "AuthenticationError: 401 Invalid bearer token (request_id: req_011ChwKQRD3AHN725a9kYjp7, path: /v1/messages, type: authentication_error)",
+   "mode": "page"
+  },
+  "789e4033dfef": {
+   "last_ok": null,
+   "last_error": "AuthenticationError: 401 Invalid bearer token (request_id: req_011ChwKQSf6di7AzcJf6onXR, path: /v1/messages, type: authentication_error)",
+   "mode": "page"
+  },
+  "95412679ee32": {
+   "last_ok": null,
+   "last_error": "AuthenticationError: 401 Invalid bearer token (request_id: req_011ChwKQY15SSMbr1jS5iEUk, path: /v1/messages, type: authentication_error)",
+   "mode": "page"
+  },
+  "55702310b204": {
+   "last_ok": null,
+   "last_error": "AuthenticationError: 401 Invalid bearer token (request_id: req_011ChwKQdH5KgB3qeEFPpJN6, path: /v1/messages, type: authentication_error)",
+   "mode": "page"
+  },
+  "cf984cbf7e7a": {
+   "last_ok": null,
+   "last_error": "AuthenticationError: 401 Invalid bearer token (request_id: req_011ChwKQg6jvChrGWzH2qQZN, path: /v1/messages, type: authentication_error)",
+   "mode": "page"
+  },
+  "3de05eeaaae4": {
+   "last_ok": null,
+   "last_error": null,
+   "mode": null
+  },
+  "0e6ab1d240fc": {
+   "last_ok": null,
+   "last_error": null,
+   "mode": null
+  },
+  "eea4a44eb7ba": {
+   "last_ok": null,
+   "last_error": null,
+   "mode": null
+  },
+  "ab5882975c42": {
+   "last_ok": null,
+   "last_error": null,
+   "mode": null
+  },
+  "9cbe434dd042": {
+   "last_ok": null,
+   "last_error": null,
+   "mode": null
+  },
+  "07aef000d465": {
+   "last_ok": null,
+   "last_error": null,
+   "mode": null
+  },
+  "eee471182cd2": {
+   "last_ok": null,
+   "last_error": null,
+   "mode": null
+  },
+  "e84619e44040": {
+   "last_ok": null,
+   "last_error": null,
+   "mode": null
+  },
+  "88d9ca587c92": {
+   "last_ok": null,
+   "last_error": null,
+   "mode": null
+  },
+  "f26035950b55": {
+   "last_ok": null,
+   "last_error": null,
+   "mode": null
+  },
+  "b70fc20b5398": {
+   "last_ok": null,
+   "last_error": null,
+   "mode": null
+  },
+  "313c6c10809f": {
+   "last_ok": null,
+   "last_error": null,
+   "mode": null
+  }
+ },
+ "updated_at": "2026-12-12T05:57:49+00:00"
+}
