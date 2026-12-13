@@ -945,30 +945,30 @@
   "475056dec9f6": {
    "mode": "page",
    "page_hash": "0d59d01d2ed43cf27093409a8037e86a5d119a80",
-   "last_ok": "2026-12-13T07:14:13+00:00",
+   "last_ok": "2026-12-13T07:22:23+00:00",
    "last_error": null
   },
   "2898f0dde304": {
    "mode": "page",
    "page_hash": "309a6f40c380d508eb50a0ee379f187c77a5440b",
-   "last_ok": "2026-12-13T07:14:16+00:00",
+   "last_ok": "2026-12-13T07:22:25+00:00",
    "last_error": null
   },
   "c41464d3eb2b": {
    "mode": "page",
-   "last_ok": "2026-12-13T07:14:19+00:00",
+   "last_ok": "2026-12-13T07:22:26+00:00",
    "last_error": null
   },
   "eaf98306de4f": {
    "mode": "page",
    "page_hash": "4f58243c6aa545a95d880f52ae34e7d34e5a3e5b",
-   "last_ok": "2026-12-13T07:14:38+00:00",
+   "last_ok": "2026-12-13T07:22:26+00:00",
    "last_error": null
   },
   "2648fb133236": {
    "mode": "page",
    "page_hash": "aac0d0d0bf0ed77e8f6e58ba0b1f2e86d0cd59ba",
-   "last_ok": "2026-12-13T07:14:42+00:00",
+   "last_ok": "2026-12-13T07:22:27+00:00",
    "last_error": null
   },
   "cd522208f00b": {
@@ -977,7 +977,7 @@
     "currency": "AUD",
     "country": "AU"
    },
-   "last_ok": "2026-12-13T07:14:43+00:00",
+   "last_ok": "2026-12-13T07:22:27+00:00",
    "last_error": null
   },
   "909b232af531": {
@@ -986,7 +986,7 @@
     "currency": "AUD",
     "country": "AU"
    },
-   "last_ok": "2026-12-13T07:14:43+00:00",
+   "last_ok": "2026-12-13T07:22:27+00:00",
    "last_error": null
   },
   "2957a1a1a3ab": {
@@ -995,7 +995,7 @@
     "currency": "CAD",
     "country": "CA"
    },
-   "last_ok": "2026-12-13T07:14:44+00:00",
+   "last_ok": "2026-12-13T07:22:28+00:00",
    "last_error": null
   },
   "d2ba0d35b277": {
@@ -1004,7 +1004,7 @@
     "currency": "EUR",
     "country": "NL"
    },
-   "last_ok": "2026-12-13T07:14:44+00:00",
+   "last_ok": "2026-12-13T07:22:28+00:00",
    "last_error": null
   },
   "1ec840367fa1": {
@@ -1013,7 +1013,7 @@
     "currency": "EUR",
     "country": "DE"
    },
-   "last_ok": "2026-12-13T07:14:44+00:00",
+   "last_ok": "2026-12-13T07:22:28+00:00",
    "last_error": null
   },
   "d2753be07806": {
@@ -1022,7 +1022,7 @@
     "currency": "USD",
     "country": "SG"
    },
-   "last_ok": "2026-12-13T07:14:45+00:00",
+   "last_ok": "2026-12-13T07:22:29+00:00",
    "last_error": null
   },
   "ef6a45f91e38": {
@@ -1031,7 +1031,7 @@
     "currency": "USD",
     "country": "US"
    },
-   "last_ok": "2026-12-13T07:14:45+00:00",
+   "last_ok": "2026-12-13T07:22:29+00:00",
    "last_error": null
   },
   "c54ad4e678a7": {
@@ -1040,7 +1040,7 @@
     "currency": "USD",
     "country": "JP"
    },
-   "last_ok": "2026-12-13T07:14:46+00:00",
+   "last_ok": "2026-12-13T07:22:29+00:00",
    "last_error": null
   },
   "26ba9bb9b176": {
@@ -1049,7 +1049,7 @@
     "currency": "SGD",
     "country": "SG"
    },
-   "last_ok": "2026-12-13T07:14:46+00:00",
+   "last_ok": "2026-12-13T07:22:29+00:00",
    "last_error": null
   },
   "aae0f542adeb": {
@@ -1058,7 +1058,7 @@
     "currency": "SGD",
     "country": "SG"
    },
-   "last_ok": "2026-12-13T07:14:46+00:00",
+   "last_ok": "2026-12-13T07:22:30+00:00",
    "last_error": null
   },
   "6e38719bddbe": {
@@ -1067,7 +1067,7 @@
     "currency": "SGD",
     "country": "SG"
    },
-   "last_ok": "2026-12-13T07:14:47+00:00",
+   "last_ok": "2026-12-13T07:22:30+00:00",
    "last_error": null
   },
   "2d895cb5675b": {
@@ -1076,7 +1076,7 @@
     "currency": "USD",
     "country": "US"
    },
-   "last_ok": "2026-12-13T07:14:47+00:00",
+   "last_ok": "2026-12-13T07:22:30+00:00",
    "last_error": null
   },
   "8972a2f3b292": {
@@ -1085,7 +1085,7 @@
     "currency": "MYR",
     "country": "MY"
    },
-   "last_ok": "2026-12-13T07:14:48+00:00",
+   "last_ok": "2026-12-13T07:22:30+00:00",
    "last_error": null
   },
   "62ff6c46cf51": {
@@ -1094,7 +1094,7 @@
     "currency": "SGD",
     "country": "SG"
    },
-   "last_ok": "2026-12-13T07:14:48+00:00",
+   "last_ok": "2026-12-13T07:22:31+00:00",
    "last_error": null
   },
   "2079a8008395": {
@@ -1103,7 +1103,7 @@
     "currency": "JPY",
     "country": "JP"
    },
-   "last_ok": "2026-12-13T07:14:48+00:00",
+   "last_ok": "2026-12-13T07:22:31+00:00",
    "last_error": null
   },
   "09330f56abf6": {
@@ -1112,7 +1112,7 @@
     "currency": "GBP",
     "country": "GB"
    },
-   "last_ok": "2026-12-13T07:14:49+00:00",
+   "last_ok": "2026-12-13T07:22:31+00:00",
    "last_error": null
   },
   "e659e8cbed8c": {
@@ -1127,13 +1127,13 @@
   "15cde35e0923": {
    "mode": "page",
    "page_hash": "32e8815decaf0142882e2f165e275576e9a03562",
-   "last_ok": "2026-12-13T07:14:51+00:00",
+   "last_ok": "2026-12-13T07:22:32+00:00",
    "last_error": null
   },
   "eb12019317c5": {
    "mode": "page",
    "page_hash": "9456debd2d25ada2908a0e30509ea5defa8037ed",
-   "last_ok": "2026-12-13T07:15:22+00:00",
+   "last_ok": "2026-12-13T07:22:32+00:00",
    "last_error": null
   },
   "81029dcadf18": {
@@ -1142,61 +1142,61 @@
     "currency": "SGD",
     "country": "SG"
    },
-   "last_ok": "2026-12-13T07:15:22+00:00",
+   "last_ok": "2026-12-13T07:22:32+00:00",
    "last_error": null
   },
   "e17751c70bb2": {
    "mode": "page",
    "page_hash": "1cfa1ae821518275aefcb2b4dd09318c4c28189f",
-   "last_ok": "2026-12-13T07:15:28+00:00",
+   "last_ok": "2026-12-13T07:22:37+00:00",
    "last_error": null
   },
   "b644c69de38f": {
    "mode": "page",
    "page_hash": "50c93ed1e82f238116285b97e38340eea4caa785",
-   "last_ok": "2026-12-13T07:15:43+00:00",
+   "last_ok": "2026-12-13T07:22:37+00:00",
    "last_error": null
   },
   "757de484534b": {
    "mode": "page",
    "page_hash": "3c397122638f27bf6f7dbade20f980406cec72b1",
-   "last_ok": "2026-12-13T07:15:45+00:00",
+   "last_ok": "2026-12-13T07:22:37+00:00",
    "last_error": null
   },
   "4aa0ce0d79ad": {
    "mode": "page",
    "page_hash": "dee6b6791afbb7187a31628d8e701c0d1f9fce51",
-   "last_ok": "2026-12-13T07:15:47+00:00",
+   "last_ok": "2026-12-13T07:22:37+00:00",
    "last_error": null
   },
   "1e4c612fd6e3": {
    "mode": "page",
    "page_hash": "c8bd4bdec86351bae484f93b67679fda058221d7",
-   "last_ok": "2026-12-13T07:15:53+00:00",
+   "last_ok": "2026-12-13T07:22:40+00:00",
    "last_error": null
   },
   "789e4033dfef": {
    "mode": "page",
    "page_hash": "37402eb1bad8d65d0a2ee09767acc6b198b3ebe6",
-   "last_ok": "2026-12-13T07:16:30+00:00",
+   "last_ok": "2026-12-13T07:22:40+00:00",
    "last_error": null
   },
   "95412679ee32": {
    "mode": "page",
    "page_hash": "010359df0d13d8d27045bc178c10ba178e89cb6b",
-   "last_ok": "2026-12-13T07:16:55+00:00",
+   "last_ok": "2026-12-13T07:22:40+00:00",
    "last_error": null
   },
   "55702310b204": {
    "mode": "page",
    "page_hash": "2fb7caa42de99e839059db4711a11ad5bab30231",
-   "last_ok": "2026-12-13T07:17:30+00:00",
+   "last_ok": "2026-12-13T07:22:40+00:00",
    "last_error": null
   },
   "cf984cbf7e7a": {
    "mode": "page",
    "page_hash": "0fa499feba09d6d52c24b1d60504297786e7f862",
-   "last_ok": "2026-12-13T07:17:38+00:00",
+   "last_ok": "2026-12-13T07:22:41+00:00",
    "last_error": null
   }
  }
