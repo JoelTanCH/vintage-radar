@@ -113,14 +113,6 @@
    "enabled": true
   },
   {
-   "name": "Stacked Store",
-   "type": "website",
-   "target": "https://stackedstore.com",
-   "city": "",
-   "alert": true,
-   "enabled": true
-  },
-  {
    "name": "Nordic Wares",
    "type": "website",
    "target": "https://nordicwaresstore.com",
