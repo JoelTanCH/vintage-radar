@@ -119,7 +119,10 @@ def _from_page(source: dict, url: str, st: dict, seen: set) -> list[dict]:
         return []
     items = []
     for f in extract_page(text, url, source.get("city", "")):
-        item_id = stable_id(source["target"], f["title"], f["start_date"])
+        # An item's own link is stable across re-reads; Claude's wording of the title may not be
+        # (e.g. "Coral Demetrio 70 Table" vs "... Table, 1960s" would otherwise re-alert as a new item).
+        own_link = f["url"] if f["url"] and f["url"].rstrip("/") != url.rstrip("/") else ""
+        item_id = stable_id(source["target"], own_link) if own_link else stable_id(source["target"], f["title"], f["start_date"])
         if item_id not in seen:
             items.append(build_item(item_id, source, f["url"] or url, _snapshot_around(text, f["title"]), f,
                                     image=_thumbnail(urljoin(url, f["image_url"]), item_id) if f["image_url"] else ""))

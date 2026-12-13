@@ -179,7 +179,8 @@ def html_to_text(html: str, with_images: bool = False) -> str:
     if with_images:  # and photo URLs, so it can pick each item's picture, e.g. "[image /cdn/teak-chair.jpg]".
         # Lazy-loading shops keep the real URL in data-src, often on a wrapper div around a placeholder <img>.
         for el in soup.find_all(lambda t: t.name == "img" or t.has_attr("data-src")):
-            src = el.get("data-src") or (el.get("src") if el.name == "img" else "") or ""
+            src = _full_size(_largest_in_srcset(el.get("data-srcset") or el.get("srcset") or "")
+                             or el.get("data-src") or (el.get("src") if el.name == "img" else "") or "")
             is_photo = src and not src.startswith("data:") and not re.search(r"\.(gif|svg)(\?|$)", src)  # skip spacers/icons
             marker = f"\n[image {src}]\n" if is_photo else ""
             if el.name == "img":
@@ -189,11 +190,27 @@ def html_to_text(html: str, with_images: bool = False) -> str:
     return re.sub(r"\n\s*\n+", "\n", soup.get_text("\n")).strip()
 
 
-def save_thumbnail(image_bytes: bytes, item_id: str, max_px: int = 480) -> str:
+def _largest_in_srcset(srcset: str) -> str:
+    """e.g. "a.jpg 300w, b.jpg 1200w" -> "b.jpg"; "" if there's no srcset."""
+    candidates = [c.split() for c in srcset.split(",") if c.strip()]
+    sized = [(int(re.sub(r"\D", "", c[1]) or 0) if len(c) > 1 else 0, c[0]) for c in candidates]
+    return max(sized)[1] if sized else ""
+
+
+def _full_size(url: str) -> str:
+    """Undo a site's thumbnail resizing so the saved picture is sharp. Pages often ship a small (even deliberately
+    blurred) preview and swap in the real photo with JavaScript, which we don't run. e.g.
+    Wix:       .../e1dce2_126a~mv2.jpg/v1/fill/w_147,h_147,blur_2/x.jpg -> .../e1dce2_126a~mv2.jpg
+    WordPress: .../teak-chair-150x150.jpg                               -> .../teak-chair.jpg"""
+    url = re.sub(r"(static\.wixstatic\.com/media/[^/]+)/v1/.*", r"\1", url)
+    return re.sub(r"-\d{2,4}x\d{2,4}(\.(?:jpe?g|png|webp))", r"\1", url)
+
+
+def save_thumbnail(image_bytes: bytes, item_id: str, max_px: int = 640) -> str:
     """Store a small JPEG copy (Instagram CDN links expire; other sites may block hotlinking)
     and return its dashboard-relative path."""
     IMG_DIR.mkdir(parents=True, exist_ok=True)
     img = Image.open(io.BytesIO(image_bytes)).convert("RGB")
     img.thumbnail((max_px, max_px))
-    img.save(IMG_DIR / f"{item_id}.jpg", "JPEG", quality=78)
+    img.save(IMG_DIR / f"{item_id}.jpg", "JPEG", quality=80)
     return f"img/{item_id}.jpg"
