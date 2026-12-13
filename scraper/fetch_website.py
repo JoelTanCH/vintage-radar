@@ -26,13 +26,17 @@ def _shop_base(url: str) -> str:
 
 
 def _shopify_products(base: str, path: str) -> list | None:
-    """Returns products if the site is a Shopify store, else None.
+    """Returns products if the site is a Shopify store, None if it definitely isn't (404 or non-JSON page).
+    Any other failure (e.g. 429/403 to GitHub's servers) raises, so one blocked run can't mislabel a shop.
     A collection URL narrows the feed, e.g. shop.com/collections/new-in -> shop.com/collections/new-in/products.json."""
     feed = f"{base}{path.rstrip('/')}/products.json" if "/collections/" in path else f"{base}/products.json"
+    r = HTTP.get(feed, params={"limit": SHOPIFY_PAGE_SIZE}, timeout=20)
+    if r.status_code == 404:
+        return None
+    r.raise_for_status()
     try:
-        r = HTTP.get(feed, params={"limit": SHOPIFY_PAGE_SIZE}, timeout=20)
-        return r.json().get("products") if r.ok else None
-    except ValueError:  # not JSON -> not Shopify
+        return r.json().get("products")
+    except ValueError:  # HTML page -> not Shopify
         return None
 
 
@@ -89,13 +93,13 @@ def _from_page(source: dict, url: str, st: dict, seen: set) -> list[dict]:
     if st.get("page_hash") == digest:
         print("  unchanged")
         return []
-    st["page_hash"] = digest
     items = []
     for f in extract_page(text, url, source.get("city", "")):
         item_id = stable_id(source["target"], f["title"], f["start_date"])
         if item_id not in seen:
             items.append(build_item(item_id, source, f["url"] or url,
                                     _snapshot_around(text, f["title"]), f))
+    st["page_hash"] = digest  # only after a successful read, so a failed extraction is retried next run
     return items
 
 
