@@ -23,14 +23,34 @@ h1 { font-size: 20px; margin: 0; letter-spacing: -0.01em; }
 nav { display: flex; gap: 4px; margin-top: 10px; overflow-x: auto; }
 nav button { border: 0; background: none; color: var(--muted); padding: 8px 12px; font: inherit; border-bottom: 2px solid transparent; cursor: pointer; white-space: nowrap; }
 nav button.on { color: var(--ink); border-color: var(--accent); font-weight: 600; }
-.filters { display: flex; gap: 8px; flex-wrap: wrap; padding: 12px 16px; }
+.filters { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; padding: 12px 16px; }
 input, select { font: inherit; color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 7px 10px; }
+/* Two-handle price slider over a price histogram (like booking.com): two range inputs stacked on one track. */
+.price { width: 240px; }
+.price-label { display: flex; justify-content: space-between; font-size: 13px; }
+.link { border: 0; background: none; color: var(--accent); font: inherit; cursor: pointer; padding: 0; }
+.hist { display: flex; align-items: flex-end; gap: 1px; height: 26px; margin-top: 4px; }
+.hist i { flex: 1; background: var(--line); border-radius: 2px 2px 0 0; min-height: 1px; }
+.hist i.on { background: var(--accent); opacity: .55; }
+.track { position: relative; height: 4px; background: var(--line); border-radius: 2px; margin: 2px 0 10px; }
+.track .fill { position: absolute; top: 0; bottom: 0; background: var(--accent); border-radius: 2px; }
+.track input[type=range] { position: absolute; left: -9px; width: calc(100% + 18px); top: -7px; height: 18px; margin: 0; padding: 0;
+  border: 0; background: none; pointer-events: none; -webkit-appearance: none; appearance: none; }
+.track input[type=range]::-webkit-slider-runnable-track { background: none; border: 0; }
+.track input[type=range]::-webkit-slider-thumb { pointer-events: auto; -webkit-appearance: none; width: 18px; height: 18px;
+  border-radius: 50%; background: var(--card); border: 2px solid var(--accent); cursor: grab; }
+.track input[type=range]::-moz-range-thumb { pointer-events: auto; width: 14px; height: 14px; border-radius: 50%;
+  background: var(--card); border: 2px solid var(--accent); cursor: grab; }
+.track input[type=range]::-moz-range-track { background: none; }
 .chip { border: 1px solid var(--line); background: var(--card); color: var(--ink); border-radius: 999px; padding: 5px 12px; font: inherit; font-size: 13px; cursor: pointer; }
 .chip.on { background: var(--ink); color: var(--bg); border-color: var(--ink); }
 .btn { border: 0; background: var(--accent); color: var(--accent-ink); border-radius: 8px; padding: 8px 14px; font: inherit; font-weight: 600; cursor: pointer; }
 .btn.ghost { background: none; color: var(--ink); border: 1px solid var(--line); font-weight: 500; }
 .btn:disabled { opacity: .5; cursor: default; }
 main { padding: 0 16px 40px; max-width: 1200px; margin: 0 auto; }
+.month { margin: 22px 0 10px; font-size: 17px; }
+.month:first-child { margin-top: 4px; }
+.month .meta { font-weight: 400; }
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; }
 .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; }
 .card img { width: 100%; aspect-ratio: 1; object-fit: cover; background: var(--line); display: block; }
@@ -88,12 +108,16 @@ form.add { display: grid; grid-template-columns: 130px 1fr 1fr 130px auto; gap: 
 <div class="filters" id="filters">
   <input id="q" type="search" placeholder="Search title, venue, shop…" style="flex:1;min-width:180px">
   <select id="sourceFilter"><option value="">All sources</option></select>
-  <span class="row" title="Price range, converted to one currency. Unpriced items are hidden while a range is set.">
-    <input id="minPrice" type="number" min="0" inputmode="numeric" placeholder="Min price" style="width:105px">
-    <input id="maxPrice" type="number" min="0" inputmode="numeric" placeholder="Max price" style="width:105px">
-  </span>
+  <div class="price" title="Price range, converted to one currency. Unpriced items are hidden while a range is set.">
+    <div class="price-label"><span id="priceLabel">Any price</span><button class="link" id="priceReset" hidden>Reset</button></div>
+    <div class="hist" id="priceHist"></div>
+    <div class="track"><div class="fill" id="priceFill"></div>
+      <input type="range" id="priceLo" min="0" value="0" aria-label="Minimum price">
+      <input type="range" id="priceHi" min="0" value="0" aria-label="Maximum price">
+    </div>
+  </div>
   <select id="sort" title="Sort">
-    <option value="newest">Newest first (events: soonest)</option>
+    <option value="newest">Newest first</option>
     <option value="price-asc">Price: low to high</option>
     <option value="price-desc">Price: high to low</option>
   </select>
@@ -170,8 +194,7 @@ async function loadItems() {
   state.items = files.flatMap(d => d.items || []).sort((a, b) => b.captured_at.localeCompare(a.captured_at));
   state.sourceStatus = Object.assign({}, ...files.map(d => d.source_status || {}));
   state.compareCurrency = files.map(d => d.compare_currency).find(Boolean) || "";
-  if (state.compareCurrency) for (const id of ["minPrice", "maxPrice"])
-    $("#" + id).placeholder = `${id === "minPrice" ? "Min" : "Max"} ${state.compareCurrency}`;
+  setupPriceSlider();
   const updated = files.map(d => d.updated_at).filter(Boolean).sort().pop();
   $("#updated").textContent = updated ? `Updated ${ago(updated)}` : "No data yet";
 }
@@ -200,10 +223,46 @@ async function saveSources(message) {
 }
 
 // --- Feed ---
-function inPriceRange(i) {  // compares price_compare (all prices converted to one currency by the scraper)
-  const min = parseFloat($("#minPrice").value), max = parseFloat($("#maxPrice").value);
-  if (isNaN(min) && isNaN(max)) return true;
-  return i.price_compare != null && !(i.price_compare < min) && !(i.price_compare > max);
+// Price slider. Works on price_compare (every price converted to one currency by the scraper).
+// Both handles at the ends = no filter; otherwise unpriced items are hidden.
+const HIST_BARS = 24;
+const priceRange = () => ({ lo: +$("#priceLo").value, hi: +$("#priceHi").value, max: +$("#priceHi").max });
+const priceFiltered = () => { const r = priceRange(); return r.max > 0 && (r.lo > 0 || r.hi < r.max); };
+
+function inPriceRange(i) {
+  if (!priceFiltered()) return true;
+  const { lo, hi } = priceRange();
+  return i.price_compare != null && i.price_compare >= lo && i.price_compare <= hi;
+}
+
+function setupPriceSlider() {  // bounds from the data, rounded up to a tidy step, e.g. top price 483 -> 0..500
+  const prices = state.items.map(i => i.price_compare).filter(p => p != null);
+  const step = 10, max = Math.max(step, Math.ceil(Math.max(0, ...prices) / 50) * 50);
+  for (const el of [$("#priceLo"), $("#priceHi")]) { el.max = max; el.step = step; }
+  $("#priceLo").value = Math.min(+(store.get("priceLo") || 0), max);
+  $("#priceHi").value = store.get("priceHi") ? Math.min(+store.get("priceHi"), max) : max;  // "" = no upper limit
+  const counts = Array(HIST_BARS).fill(0);
+  for (const p of prices) counts[Math.min(HIST_BARS - 1, Math.floor(p / max * HIST_BARS))]++;
+  const top = Math.max(1, ...counts);
+  $("#priceHist").innerHTML = counts.map(c => `<i style="height:${Math.round(c / top * 100)}%" title="${c} items"></i>`).join("");
+  paintPriceSlider();
+}
+
+function paintPriceSlider() {
+  const { lo, hi, max } = priceRange(), cur = state.compareCurrency || "SGD";
+  $("#priceFill").style.left = `${lo / max * 100}%`;
+  $("#priceFill").style.right = `${100 - hi / max * 100}%`;
+  [...$("#priceHist").children].forEach((bar, n) =>
+    bar.classList.toggle("on", (n + 1) / HIST_BARS * max > lo && n / HIST_BARS * max < hi));
+  $("#priceLabel").textContent = priceFiltered() ? `${money(lo, cur)} – ${money(hi, cur)}${hi >= max ? "+" : ""}` : "Any price";
+  $("#priceReset").hidden = !priceFiltered();
+}
+
+function onPriceInput(e) {  // keep the handles from crossing
+  const lo = $("#priceLo"), hi = $("#priceHi");
+  if (+lo.value > +hi.value) (e.target === lo ? lo : hi).value = e.target === lo ? hi.value : lo.value;
+  store.set("priceLo", lo.value); store.set("priceHi", +hi.value >= +hi.max ? "" : hi.value);  // right end = no limit
+  paintPriceSlider(); renderFeed();
 }
 
 function filtered() {
@@ -216,12 +275,12 @@ function filtered() {
     inPriceRange(i) &&
     (!q || [i.title, i.summary, i.venue, i.source.name, i.city, i.country && countryName(i.country)].join(" ").toLowerCase().includes(q)));
   const sort = $("#sort").value;
-  if (sort !== "newest") {  // by price converted to one currency (price_compare); unpriced items last
+  if (state.tab === "event") {  // always soonest first (grouped by month in renderFeed); undated events last
+    items = items.slice().sort((a, b) => (a.start_date || "9999").localeCompare(b.start_date || "9999"));
+  } else if (sort !== "newest") {  // by price converted to one currency (price_compare); unpriced items last
     const dir = sort === "price-asc" ? 1 : -1;
     items = items.slice().sort((a, b) => (a.price_compare == null) - (b.price_compare == null)
       || dir * (a.price_compare - b.price_compare));
-  } else if (state.tab === "event") {  // soonest first; undated events last
-    items = items.slice().sort((a, b) => (a.start_date || "9999").localeCompare(b.start_date || "9999"));
   }
   return items;
 }
@@ -255,10 +314,30 @@ function card(i) {
   </article>`;
 }
 
+// Events tab groups by month. Keys sort in display order: "0" happening now, "YYYY-MM" months, "~" undated, "~~" ended.
+// e.g. a market on 2027-01-10 -> "2027-01" -> "January 2027"; one that started yesterday and runs a week -> "Happening now".
+function eventMonth(i) {
+  const today = new Date().toLocaleDateString("en-CA"), last = i.end_date || i.start_date;  // local YYYY-MM-DD
+  if (!i.start_date) return "~";
+  if (last < today) return "~~";
+  return i.start_date <= today ? "0" : i.start_date.slice(0, 7);
+}
+const MONTH_TITLES = { "0": "Happening now", "~": "Date to be confirmed", "~~": "Recently ended" };
+const monthTitle = k => MONTH_TITLES[k] || new Date(`${k}-01T00:00`).toLocaleDateString("en", { month: "long", year: "numeric" });
+
 function renderFeed() {
   const items = filtered();
-  $("#feed").innerHTML = items.length ? `<div class="grid">${items.map(card).join("")}</div>`
-    : `<p class="empty">Nothing here yet${state.newOnly ? " since your last visit" : ""}.</p>`;
+  if (!items.length) {
+    $("#feed").innerHTML = `<p class="empty">Nothing here yet${state.newOnly ? " since your last visit" : ""}.</p>`;
+  } else if (state.tab === "event") {  // within a month, the chosen sort order is kept
+    const groups = new Map();
+    for (const i of items) groups.set(eventMonth(i), [...(groups.get(eventMonth(i)) || []), i]);
+    $("#feed").innerHTML = [...groups.keys()].sort().map(k =>
+      `<h3 class="month">${esc(monthTitle(k))} <span class="meta">· ${groups.get(k).length}</span></h3>
+       <div class="grid">${groups.get(k).map(card).join("")}</div>`).join("");
+  } else {
+    $("#feed").innerHTML = `<div class="grid">${items.map(card).join("")}</div>`;
+  }
 }
 
 function renderFilters() {
@@ -317,15 +396,18 @@ $("#tabs").addEventListener("click", async e => {
   document.querySelectorAll("#tabs button").forEach(b => b.classList.toggle("on", b === e.target));
   const onSources = tab === "sources";
   $("#feed").hidden = onSources; $("#filters").hidden = onSources; $("#sources").hidden = !onSources;
+  $("#sort").hidden = state.tab === "event";  // events are always in date order
   if (onSources) { await loadSources(); await renderSources(); } else renderFeed();
 });
 $("#q").addEventListener("input", renderFeed);
 $("#sourceFilter").addEventListener("change", renderFeed);
 $("#sort").value = store.get("sort") || "price-asc";  // default: lowest price at the top
-for (const id of ["minPrice", "maxPrice"]) {
-  $("#" + id).value = store.get(id) || "";
-  $("#" + id).addEventListener("input", e => { store.set(id, e.target.value); renderFeed(); });
-}
+$("#priceLo").addEventListener("input", onPriceInput);
+$("#priceHi").addEventListener("input", onPriceInput);
+$("#priceReset").addEventListener("click", () => {
+  $("#priceLo").value = 0; $("#priceHi").value = $("#priceHi").max;
+  store.set("priceLo", 0); store.set("priceHi", ""); paintPriceSlider(); renderFeed();
+});
 $("#sort").addEventListener("change", () => { store.set("sort", $("#sort").value); renderFeed(); });
 $("#newOnly").addEventListener("click", e => { state.newOnly = !state.newOnly; e.target.classList.toggle("on", state.newOnly); renderFeed(); });
 $("#cityChips").addEventListener("click", e => { if (e.target.dataset.country === undefined) return; state.country = e.target.dataset.country; renderFilters(); renderFeed(); });
