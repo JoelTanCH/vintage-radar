@@ -2,9 +2,9 @@
 Usage: python scraper/run.py [--only instagram|website]   (no flag = both, one after the other)
 GitHub Actions runs `--only website`; the Mac runs `--only instagram` (see scripts/instagram_mac.sh)."""
 import argparse
-from datetime import date, datetime, timedelta, timezone
+from datetime import datetime, timedelta, timezone
 
-from common import (DROP_RETENTION_DAYS, EVENT_GRACE_DAYS, IMG_DIR, SCOPE_FILES, SOURCES_PATH, items_path,
+from common import (IMG_DIR, SCOPE_FILES, SOURCES_PATH, items_path,
                     filtered_out, load_json, now_iso, save_json, source_key, state_path)
 from fetch_instagram import (MIN_RECHECK_HOURS, PROFILES_PER_RUN, InstagramBlocked, fetch_instagram,
                              make_loader)
@@ -14,21 +14,9 @@ from notify import send_alerts
 SEEN_RETENTION_DAYS = 180  # remember handled post/product IDs this long so they never re-alert
 
 
-def _is_expired(item: dict, today: date) -> bool:
-    last_day = item["end_date"] or item["start_date"]
-    if item["kind"] == "event" and last_day:
-        try:
-            return date.fromisoformat(last_day) < today - timedelta(days=EVENT_GRACE_DAYS)
-        except ValueError:
-            pass
-    captured = datetime.fromisoformat(item["captured_at"]).date()
-    return captured < today - timedelta(days=DROP_RETENTION_DAYS)
-
-
 def _prune(items: list[dict], state: dict, scope: str, live_targets: set) -> list[dict]:
     """live_targets: targets of enabled sources; items from switched-off or deleted sources leave the dashboard."""
-    today = date.today()
-    kept = [i for i in items if i["source"]["target"] in live_targets and not (_is_expired(i, today) or filtered_out(i))]
+    kept = [i for i in items if i["source"]["target"] in live_targets and not filtered_out(i)]
     # Thumbnails are shared by all scopes, so only delete images no scope's items still use.
     others = [i for other in SCOPE_FILES if other != scope for i in load_json(items_path(other), {"items": []})["items"]]
     live_images = {i["image"].split("/")[-1] for i in kept + others if i["image"].startswith("img/")}

@@ -9,7 +9,7 @@ from pathlib import Path
 
 import instaloader
 
-from common import HTTP, build_item, save_thumbnail, seen_only, stable_id
+from common import HTTP, MAX_AGE_DAYS, build_item, save_thumbnail, seen_only, stable_id
 from extract import extract_post
 
 # Pacing that holds as profiles are added/removed. The daily visit budget is fixed (that's what Instagram notices);
@@ -21,7 +21,6 @@ PROFILES_PER_RUN = 1
 MIN_RECHECK_HOURS = 12
 POSTS_PER_PROFILE = 6
 FIRST_RUN_POSTS = 3
-MAX_POST_AGE_DAYS = 21
 PAUSE_BETWEEN_PROFILES_S = (8, 20)
 
 
@@ -45,7 +44,7 @@ def make_loader() -> instaloader.Instaloader | None:
 
 def fetch_instagram(loader: instaloader.Instaloader, source: dict, seen: set, first_run: bool) -> list[dict]:
     handle = source["target"].lstrip("@").strip("/").split("/")[-1]
-    cutoff = datetime.now(timezone.utc) - timedelta(days=MAX_POST_AGE_DAYS)
+    cutoff = datetime.now(timezone.utc) - timedelta(days=MAX_AGE_DAYS)  # older posts would be expired() anyway
     items = []
     try:
         profile = instaloader.Profile.from_username(loader.context, handle)

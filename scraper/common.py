@@ -3,7 +3,7 @@ import hashlib
 import io
 import json
 import re
-from datetime import datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 import requests
@@ -29,9 +29,10 @@ def items_path(scope: str) -> Path:
 def state_path(scope: str) -> Path:
     return ROOT / "data" / SCOPE_FILES[scope][1]
 
-# Business rules for how long things stay on the dashboard.
-# e.g. a drop captured 2026-10-01 disappears after 2026-11-30; an event ending 2026-12-01 disappears after 2026-12-08.
-DROP_RETENTION_DAYS = 60
+# Business rules for how long things stay on the dashboard (see expired()).
+# e.g. a product the shop published 2026-10-01 disappears after 2026-10-31, even if first seen later;
+# an event ending 2026-12-01 disappears after 2026-12-08, however long ago it was announced.
+MAX_AGE_DAYS = 30
 EVENT_GRACE_DAYS = 7
 SNAPSHOT_MAX_CHARS = 2000   # captured source text shown in the "verify" panel
 # Budget: drops priced above this (after currency conversion) are dropped; events and unpriced drops are kept.
@@ -131,9 +132,23 @@ def not_an_item(item: dict) -> bool:
     return item["kind"] == "drop" and bool(NON_ITEM.search(item.get("title", "")))
 
 
+def expired(item: dict) -> bool:
+    """Dated events expire EVENT_GRACE_DAYS after their last day; everything else MAX_AGE_DAYS after the source
+    posted it (or after we first saw it, when the source gives no date), e.g. a product published 75 days ago."""
+    last_day = item.get("end_date") or item.get("start_date")
+    if item["kind"] == "event" and last_day:
+        try:
+            return date.fromisoformat(last_day) < date.today() - timedelta(days=EVENT_GRACE_DAYS)
+        except ValueError:
+            pass
+    since = datetime.fromisoformat(item.get("posted_at") or item["captured_at"])
+    since = since if since.tzinfo else since.replace(tzinfo=timezone.utc)
+    return since < datetime.now(timezone.utc) - timedelta(days=MAX_AGE_DAYS)
+
+
 def filtered_out(item: dict) -> bool:
     """The one list of rules that keeps an item off the dashboard and out of alerts."""
-    return over_budget(item) or out_of_area(item) or not_an_item(item)
+    return expired(item) or over_budget(item) or out_of_area(item) or not_an_item(item)
 
 
 def over_budget(item: dict) -> bool:
