@@ -43,6 +43,10 @@ FX_URL = "https://api.frankfurter.dev/v1/latest"   # free daily ECB rates, no ke
 # Events elsewhere are dropped (can't attend a market in France); drops from overseas shops stay, as they ship.
 # Countries are ISO 3166-1 alpha-2, e.g. an event in Saint-Ouen -> "FR" -> dropped; unknown country "" -> kept.
 EVENT_COUNTRIES = {"TH", "SG", "JP"}
+# Kinds of items the buyer doesn't want, matched as whole words in title + product type (case-insensitive).
+# Add to this list to hide more, e.g. "LC4 Tee" (type "Merch") or "Salad Girl T-Shirt" -> hidden.
+UNWANTED_WORDS = ["t-shirt", "t-shirts", "tshirt", "tee", "tees", "merch"]
+UNWANTED = re.compile(r"\b(" + "|".join(map(re.escape, UNWANTED_WORDS)) + r")\b", re.I)
 # Shops also sell things that aren't items, e.g. AEAE's "Terrarium Workshop", Albus Art's "Jewelry Design Camp".
 NON_ITEM = re.compile(r"\b(workshops?|class(es)?|camps?|courses?|program(me)?s?|gift ?(cards?|notes?|wrap(ping)?)|vouchers?|lessons?|"
                       r"trials?|memberships?)\b", re.I)
@@ -147,9 +151,14 @@ def expired(item: dict) -> bool:
     return since < datetime.now(timezone.utc) - timedelta(days=MAX_AGE_DAYS)
 
 
+def unwanted(item: dict) -> bool:
+    """True for a drop matching UNWANTED_WORDS, e.g. "Atomic Daydream T-Shirt"."""
+    return item["kind"] == "drop" and bool(UNWANTED.search(f"{item.get('title', '')} {item.get('summary', '')}"))
+
+
 def filtered_out(item: dict) -> bool:
     """The one list of rules that keeps an item off the dashboard and out of alerts."""
-    return (expired(item) or over_budget(item) or out_of_area(item) or not_an_item(item)
+    return (expired(item) or over_budget(item) or out_of_area(item) or not_an_item(item) or unwanted(item)
             or (item["kind"] == "drop" and item.get("sold_out", False)))
 
 
