@@ -21,7 +21,7 @@ baseline: those items appear on the dashboard but don't trigger alerts.
 3. **Secrets.** Go to Settings → Secrets and variables → Actions and add:
    | Secret | How to get it |
    |---|---|
-   | `ANTHROPIC_API_KEY` | console.anthropic.com → API keys |
+   | `CLAUDE_CODE_OAUTH_TOKEN` | Run `claude setup-token` (uses your Claude Pro/Max subscription; valid 1 year). An API key also works: store it as `ANTHROPIC_API_KEY` and pass that in the workflow instead |
    | `TELEGRAM_BOT_TOKEN` | Message @BotFather on Telegram, send `/newbot`, and copy the token |
    | `TELEGRAM_CHAT_ID` | Send your bot any message, open `https://api.telegram.org/bot<TOKEN>/getUpdates`, and copy `chat.id` |
    | `IG_USERNAME` | The burner Instagram account's username |
@@ -46,8 +46,9 @@ Changes are committed to `docs/sources.json`, which is the single list that both
   profile with pauses in between, and stops all Instagram fetching at the first block. Instagram sometimes challenges
   logins from GitHub's servers. If the Sources tab shows "Instagram blocked", run that part from your Mac instead:
   `python scraper/run.py --only instagram && git add -A && git commit -m ig && git push`.
-- **Cost.** The scraper uses `claude-opus-5-5` at low effort: about 1¢ per Instagram post (caption plus image) and about 3¢ per
-  changed web page. Set the `CLAUDE_MODEL` env var in the workflow to `claude-haiku-5-5` to make it roughly 40× cheaper.
+- **Usage.** Extraction runs Claude Code (`claude -p`) with `claude-opus-5-5` at low effort, about one call per new Instagram post
+  or changed web page, counted against your Claude subscription's usage limits. If runs start hitting those limits, set the
+  `CLAUDE_MODEL` env var in the workflow to `claude-haiku-5-5`. The token from `claude setup-token` expires after a year.
 - **Retention.** Drops stay on the dashboard for 60 days. Events disappear 7 days after they end (`scraper/common.py`).
 - **Local run:** `python -m venv .venv && .venv/bin/pip install -r requirements.txt && .venv/bin/python scraper/run.py`
   (set the same environment variables). Preview the dashboard with `python -m http.server -d docs`.

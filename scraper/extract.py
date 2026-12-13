@@ -1,24 +1,20 @@
-"""Claude-powered extraction: turns a social post or a web page into structured drop/event items."""
-import base64
+"""Claude-powered extraction: turns a social post or a web page into structured drop/event items.
+Runs the Claude Code CLI (`claude -p`) so it can authenticate with a Claude subscription
+(CLAUDE_CODE_OAUTH_TOKEN from `claude setup-token`) as well as an API key (ANTHROPIC_API_KEY)."""
 import json
 import os
+import subprocess
+import tempfile
 from datetime import date
-
-import anthropic
+from pathlib import Path
 
 MODEL = os.environ.get("CLAUDE_MODEL", "claude-opus-5-5")
-# Simple extraction doesn't need deep reasoning; low effort keeps each run to a few cents.
+# Simple extraction doesn't need deep reasoning; low effort keeps each run light on usage.
 EFFORT = os.environ.get("CLAUDE_EFFORT", "low")
 PAGE_TEXT_MAX_CHARS = 60_000  # ~15k tokens; listing pages beyond this are truncated (logged)
-
-_client = None
-
-
-def _claude():
-    global _client
-    if _client is None:
-        _client = anthropic.Anthropic()
-    return _client
+# Turns: optional Read of the flyer image, then the StructuredOutput answer (+1 retry if it fails validation).
+MAX_TURNS = 4
+CLI_TIMEOUT_S = 300
 
 
 ITEM_SCHEMA = {
@@ -50,34 +46,40 @@ RULES = """You extract vintage-shopping info for a buyer tracking Bangkok, Singa
 - confidence "low" when key facts come from guessing or blurry flyer text."""
 
 
-def _ask(content: list, schema: dict) -> dict | None:
-    response = _claude().beta.messages.create(
-        model=MODEL,
-        max_tokens=16000,
-        betas=["server-side-fallback-2026-07-01"],
-        fallbacks="default",   # if a safety classifier declines, the API retries on a fallback model
-        output_config={"effort": EFFORT, "format": {"type": "json_schema", "schema": schema}},
-        system=RULES,
-        messages=[{"role": "user", "content": content}],
-    )
-    if response.stop_reason in ("refusal", "max_tokens"):
-        print(f"  ! extraction stopped: {response.stop_reason}")
+def _ask(prompt: str, schema: dict, image_bytes: bytes | None = None) -> dict | None:
+    """One `claude -p` call returning schema-validated JSON. Runs in an empty temp dir so the only
+    file Claude can see is the flyer image (if any), e.g. <tmp>/flyer.jpg read via the Read tool."""
+    with tempfile.TemporaryDirectory() as workdir:
+        if image_bytes:
+            Path(workdir, "flyer.jpg").write_bytes(image_bytes)
+            prompt = "First Read the image file flyer.jpg (the post's photo/flyer).\n\n" + prompt
+        proc = subprocess.run(
+            ["claude", "-p", "--output-format", "json", "--json-schema", json.dumps(schema),
+             "--system-prompt", RULES, "--model", MODEL, "--effort", EFFORT,
+             "--tools", "Read" if image_bytes else "", "--allowedTools", "Read",
+             "--max-turns", str(MAX_TURNS), "--no-session-persistence"],
+            input=prompt, capture_output=True, text=True, cwd=workdir, timeout=CLI_TIMEOUT_S)
+    try:
+        result = json.loads(proc.stdout)
+    except ValueError:
+        raise RuntimeError(f"claude CLI failed (exit {proc.returncode}): {(proc.stderr or proc.stdout)[-300:]}")
+    if result.get("is_error") or not result.get("structured_output"):
+        # Auth/usage-limit problems fail the whole source (retried next run); anything else just skips this item.
+        msg = f"{result.get('subtype')}: {str(result.get('result', ''))[:300]}"
+        if proc.returncode != 0:
+            raise RuntimeError(f"claude CLI error - {msg}")
+        print(f"  ! extraction gave no result ({msg})")
         return None
-    return json.loads(next(b.text for b in response.content if b.type == "text"))
+    return result["structured_output"]
 
 
 def extract_post(caption: str, posted_on: str, city_hint: str, image_bytes: bytes | None) -> dict | None:
     """Classify one social post (caption + flyer image) into a single item."""
-    content = []
-    if image_bytes:
-        content.append({"type": "image", "source": {
-            "type": "base64", "media_type": "image/jpeg",
-            "data": base64.b64encode(image_bytes).decode()}})
-    content.append({"type": "text", "text": (
+    return _ask(
         f"Post date: {posted_on}\nAccount's usual city: {city_hint or 'unknown'}\n"
         f"Caption:\n{caption or '(no caption)'}\n\n"
-        "Read the caption and any flyer text in the image. Return one item; leave url empty.")})
-    return _ask(content, ITEM_SCHEMA)
+        "Read the caption and any flyer text in the image. Return one item; leave url empty.",
+        ITEM_SCHEMA, image_bytes)
 
 
 def extract_page(page_text: str, page_url: str, city_hint: str) -> list[dict]:
@@ -87,10 +89,10 @@ def extract_page(page_text: str, page_url: str, city_hint: str) -> list[dict]:
         page_text = page_text[:PAGE_TEXT_MAX_CHARS]
     schema = {"type": "object", "properties": {"items": {"type": "array", "items": ITEM_SCHEMA}},
               "required": ["items"], "additionalProperties": False}
-    result = _ask([{"type": "text", "text": (
+    result = _ask((
         f"Today: {date.today().isoformat()}\nPage: {page_url}\nDefault city: {city_hint or 'unknown'}\n\n"
         "List every vintage drop or upcoming/ongoing event on this page. If the page is a shop the buyer follows, "
         "its listed products count as drops even if not labelled vintage. Skip past events and kind 'other'. "
         "Set url to the item's own link (absolute) when the page gives one, else the page URL.\n\n"
-        f"PAGE TEXT:\n{page_text}")}], schema)
+        f"PAGE TEXT:\n{page_text}"), schema)
     return [i for i in (result or {}).get("items", []) if i["kind"] != "other"]
