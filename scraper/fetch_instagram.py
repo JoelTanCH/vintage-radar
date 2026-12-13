@@ -13,8 +13,9 @@ from common import HTTP, build_item, save_thumbnail, seen_only, stable_id
 from extract import extract_post
 
 # Each run checks only the N least-recently-checked profiles, to keep the burner under the radar.
-# e.g. 32 profiles, 6 per run, a run every 4h -> each profile checked about every 21h (~36 profile visits a day).
-PROFILES_PER_RUN = 6
+# Small batches spread out look like casual browsing: e.g. 32 profiles, 1 per run, a run every 40 min (the Mac job,
+# scripts/install_instagram_mac.sh) -> 36 profile visits a day, each profile checked about every 21h.
+PROFILES_PER_RUN = 1
 POSTS_PER_PROFILE = 6
 FIRST_RUN_POSTS = 3
 MAX_POST_AGE_DAYS = 21

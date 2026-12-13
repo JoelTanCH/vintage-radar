@@ -1,5 +1,5 @@
 #!/bin/zsh
-# The Instagram half of the refresh, run every 4h on the Mac by launchd: Instagram logs out GitHub's servers but
+# The Instagram half of the refresh, run every 40 min on the Mac by launchd: Instagram logs out GitHub's servers but
 # trusts this home connection. Installed by scripts/install_instagram_mac.sh. Log: ~/Library/Logs/vintage-radar-instagram.log
 set -eo pipefail
 cd "${0:A:h}/.."

@@ -13,6 +13,7 @@ ENV_FILE=~/.config/vintage-radar/env
 LABEL=com.vintage-radar.instagram
 PLIST=~/Library/LaunchAgents/$LABEL.plist
 LOG=~/Library/Logs/vintage-radar-instagram.log
+RUN_EVERY_S=2400               # 40 min; each run checks PROFILES_PER_RUN profiles (scraper/fetch_instagram.py)
 
 echo "1/5 Telegram"
 TOKEN=$(pbpaste | grep -oE '[0-9]{6,}:[A-Za-z0-9_-]{30,}' | head -1 || true)
@@ -45,7 +46,7 @@ CLAUDE_CONFIG_DIR=${CLAUDE_CONFIG_DIR:-$HOME/.claude}
 DASHBOARD_URL=https://$(git -C "$SRC" remote get-url origin | sed -E 's#.*github.com[:/]([^/]+)/([^/.]+).*#\1.github.io/\2#')/
 EOF
 
-echo "5/5 Background job (every 4h while the Mac is awake; catches up after sleep)"
+echo "5/5 Background job (every $((RUN_EVERY_S / 60)) min while the Mac is awake; catches up after sleep)"
 mkdir -p ~/Library/LaunchAgents
 cat > "$PLIST" <<EOF
 <?xml version="1.0" encoding="UTF-8"?>
@@ -53,7 +54,7 @@ cat > "$PLIST" <<EOF
 <plist version="1.0"><dict>
   <key>Label</key><string>$LABEL</string>
   <key>ProgramArguments</key><array><string>/bin/zsh</string><string>$RUNNER/scripts/instagram_mac.sh</string></array>
-  <key>StartInterval</key><integer>14400</integer>
+  <key>StartInterval</key><integer>$RUN_EVERY_S</integer>
   <key>StandardOutPath</key><string>$LOG</string>
   <key>StandardErrorPath</key><string>$LOG</string>
 </dict></plist>

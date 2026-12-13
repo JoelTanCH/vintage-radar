@@ -6,7 +6,7 @@ refreshes every 4 hours, shows everything on one dashboard (GitHub Pages) and pi
 ```
 docs/sources.json ─┬─► run.py --only website   (GitHub Actions, every 4h) ──► docs/data/items.json ───────────┬─► docs/index.html
                    │     Shopify /products.json, else page diff + Claude extraction                         │   (dashboard)
-                   └─► run.py --only instagram (your Mac, every 4h)        ──► docs/data/items-instagram.json ─┘
+                   └─► run.py --only instagram (your Mac, every 40 min)    ──► docs/data/items-instagram.json ─┘
                          instaloader (burner) + Claude reads caption & flyer image         both runs ──► Telegram alerts
 ```
 
@@ -35,7 +35,7 @@ baseline: those items appear on the dashboard but don't trigger alerts.
 6. **Instagram (on the Mac).** Make the burner the active account on instagram.com in Chrome, quit Chrome, send your
    bot a message, copy the bot token, then run `zsh scripts/install_instagram_mac.sh <burner>`. It keeps its own copy of
    the repo in `~/.vintage-radar`, private settings in `~/.config/vintage-radar/env`, and a launchd job that runs
-   every 4h while the Mac is awake (log: `~/Library/Logs/vintage-radar-instagram.log`). Re-run it to refresh the login.
+   every 40 min while the Mac is awake (log: `~/Library/Logs/vintage-radar-instagram.log`). Re-run it to refresh the login.
    To stop it: `launchctl bootout gui/$(id -u)/com.vintage-radar.instagram`.
 
 ## Managing sources
@@ -49,7 +49,7 @@ Changes are committed to `docs/sources.json`, which is the single list that both
 
 ## Notes
 
-- **Instagram risk.** Only the burner account can get rate-limited or banned. Each run visits 6 profiles (the least recently checked), reads at most 6 posts per
+- **Instagram risk.** Only the burner account can get rate-limited or banned. Each run visits 1 profile (the least recently checked; 36 a day), reads at most 6 posts per
   profile with pauses in between, and stops all Instagram fetching at the first block. If the Sources tab shows "Instagram blocked",
   log in to the burner again in Chrome and re-run `scripts/install_instagram_mac.sh`.
 - **Usage.** Extraction runs Claude Code (`claude -p`) with `claude-opus-5-5` at low effort, about one call per new Instagram post
