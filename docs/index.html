@@ -88,6 +88,10 @@ form.add { display: grid; grid-template-columns: 130px 1fr 1fr 130px auto; gap: 
 <div class="filters" id="filters">
   <input id="q" type="search" placeholder="Search title, venue, shop…" style="flex:1;min-width:180px">
   <select id="sourceFilter"><option value="">All sources</option></select>
+  <span class="row" title="Price range, converted to one currency. Unpriced items are hidden while a range is set.">
+    <input id="minPrice" type="number" min="0" inputmode="numeric" placeholder="Min price" style="width:105px">
+    <input id="maxPrice" type="number" min="0" inputmode="numeric" placeholder="Max price" style="width:105px">
+  </span>
   <select id="sort" title="Sort">
     <option value="newest">Newest first (events: soonest)</option>
     <option value="price-asc">Price: low to high</option>
@@ -166,6 +170,8 @@ async function loadItems() {
   state.items = files.flatMap(d => d.items || []).sort((a, b) => b.captured_at.localeCompare(a.captured_at));
   state.sourceStatus = Object.assign({}, ...files.map(d => d.source_status || {}));
   state.compareCurrency = files.map(d => d.compare_currency).find(Boolean) || "";
+  if (state.compareCurrency) for (const id of ["minPrice", "maxPrice"])
+    $("#" + id).placeholder = `${id === "minPrice" ? "Min" : "Max"} ${state.compareCurrency}`;
   const updated = files.map(d => d.updated_at).filter(Boolean).sort().pop();
   $("#updated").textContent = updated ? `Updated ${ago(updated)}` : "No data yet";
 }
@@ -194,6 +200,12 @@ async function saveSources(message) {
 }
 
 // --- Feed ---
+function inPriceRange(i) {  // compares price_compare (all prices converted to one currency by the scraper)
+  const min = parseFloat($("#minPrice").value), max = parseFloat($("#maxPrice").value);
+  if (isNaN(min) && isNaN(max)) return true;
+  return i.price_compare != null && !(i.price_compare < min) && !(i.price_compare > max);
+}
+
 function filtered() {
   const q = $("#q").value.trim().toLowerCase(), src = $("#sourceFilter").value;
   let items = state.items.filter(i =>
@@ -201,6 +213,7 @@ function filtered() {
     (!state.country || i.country === state.country) &&
     (!src || i.source.name === src) &&
     (!state.newOnly || i.captured_at > previousVisit) &&
+    inPriceRange(i) &&
     (!q || [i.title, i.summary, i.venue, i.source.name, i.city, i.country && countryName(i.country)].join(" ").toLowerCase().includes(q)));
   const sort = $("#sort").value;
   if (sort !== "newest") {  // by price converted to one currency (price_compare); unpriced items last
@@ -308,7 +321,11 @@ $("#tabs").addEventListener("click", async e => {
 });
 $("#q").addEventListener("input", renderFeed);
 $("#sourceFilter").addEventListener("change", renderFeed);
-$("#sort").value = store.get("sort") || "newest";
+$("#sort").value = store.get("sort") || "price-asc";  // default: lowest price at the top
+for (const id of ["minPrice", "maxPrice"]) {
+  $("#" + id).value = store.get(id) || "";
+  $("#" + id).addEventListener("input", e => { store.set(id, e.target.value); renderFeed(); });
+}
 $("#sort").addEventListener("change", () => { store.set("sort", $("#sort").value); renderFeed(); });
 $("#newOnly").addEventListener("click", e => { state.newOnly = !state.newOnly; e.target.classList.toggle("on", state.newOnly); renderFeed(); });
 $("#cityChips").addEventListener("click", e => { if (e.target.dataset.country === undefined) return; state.country = e.target.dataset.country; renderFilters(); renderFeed(); });
