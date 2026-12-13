@@ -66,7 +66,7 @@ def fetch_instagram(loader: instaloader.Instaloader, source: dict, seen: set, fi
                                     post.caption or "", fields, image=image, posted_at=posted.isoformat()))
     except instaloader.exceptions.ProfileNotExistsException:
         print(f"  ! @{handle} not found")
-    except (instaloader.exceptions.LoginRequiredException,
+    except (instaloader.exceptions.LoginRequiredException, instaloader.exceptions.AbortDownloadException,
             instaloader.exceptions.ConnectionException) as e:
         raise InstagramBlocked(str(e)) from e
     time.sleep(random.uniform(*PAUSE_BETWEEN_PROFILES_S))
