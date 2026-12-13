@@ -1,84 +1,6 @@
 {
  "items": [
   {
-   "id": "fbcca361f603",
-   "kind": "drop",
-   "title": "Pegboard",
-   "summary": "Raw-finish plywood pegboard made from low-formaldehyde plywood and finished with natural hardwax oil.",
-   "price": "",
-   "price_value": 0,
-   "price_currency": "",
-   "city": "",
-   "country": "",
-   "venue": "Snug Woodwork",
-   "start_date": "",
-   "end_date": "",
-   "confidence": "low",
-   "image": "img/fbcca361f603.jpg",
-   "link": "https://www.snugwoodwork.com/pegboard",
-   "source": {
-    "name": "Snug Woodwork",
-    "type": "website",
-    "target": "https://www.snugwoodwork.com"
-   },
-   "posted_at": "",
-   "captured_at": "2026-12-13T07:33:53+00:00",
-   "snapshot": " formaldehyde can cause health problems to furniture makers as well as the end user.\nTherefore, at Snug Woodwork, we use plywood with significantly lower formaldehyde emissions than those from traditional plywood boards. \nLow formaldehyde plywood boards are also sometimes referred to as “E0” or “E1” boards, depending on their formaldehyde emission levels.\nWe specialise in raw finish furniture pieces. \nA coat of natural hardwax oil finished is used instead of lacquer. It penetrates into the layer of the wood to keep it water resistant.\n[image https://images.squarespace-cdn.com/content/v1/6594d2781b896301c6c4377f/2dc06902-478a-4c2c-b2cc-0527da3ddced/photo_2024-01-16_10-48-40.jpg?format=2500w]\nPegboard\n </pegboard>\n[image https://images.squarespace-cdn.com/content/v1/6594d2781b896301c6c4377f/4e6f2bf0-98ef-4d84-a61f-d0d24fc33102/photo_2024-01-23_19-52-10.jpg?format=2500w]\n </tables>\nTables\n </tables>\n[image https://images.squarespace-cdn.com/content/v1/6594d2781b896301c6c4377f/6af414ba-ed94-4746-9984-911cb65cf3d3/photo_2024-02-19_11-10-31.jpg?format=2500w]\nVinyl Shelf\n </vinyl>\n[image https://images.squarespace-cdn.com/content/v1/6594d2781b896301c6c4377f/4319bcb3-a1de-4331-b3b7-48a38832fe20/photo_2022-10-17_13-12-29.jpg?format=2500w]\n[image https://images.squarespace-cdn.com/content/v1/6594d2781b896301c6c4377f/9d8c7778-5f42-40ea-8f73-bf8080c91552/photo_2024-01-16_11-40-49.jpg?forma",
-   "price_compare": null
-  },
-  {
-   "id": "635546cb14d1",
-   "kind": "drop",
-   "title": "Tables",
-   "summary": "Raw-finish plywood tables made from low-formaldehyde plywood and finished with natural hardwax oil.",
-   "price": "",
-   "price_value": 0,
-   "price_currency": "",
-   "city": "",
-   "country": "",
-   "venue": "Snug Woodwork",
-   "start_date": "",
-   "end_date": "",
-   "confidence": "low",
-   "image": "img/635546cb14d1.jpg",
-   "link": "https://www.snugwoodwork.com/tables",
-   "source": {
-    "name": "Snug Woodwork",
-    "type": "website",
-    "target": "https://www.snugwoodwork.com"
-   },
-   "posted_at": "",
-   "captured_at": "2026-12-13T07:33:53+00:00",
-   "snapshot": "ose from traditional plywood boards. \nLow formaldehyde plywood boards are also sometimes referred to as “E0” or “E1” boards, depending on their formaldehyde emission levels.\nWe specialise in raw finish furniture pieces. \nA coat of natural hardwax oil finished is used instead of lacquer. It penetrates into the layer of the wood to keep it water resistant.\n[image https://images.squarespace-cdn.com/content/v1/6594d2781b896301c6c4377f/2dc06902-478a-4c2c-b2cc-0527da3ddced/photo_2024-01-16_10-48-40.jpg?format=2500w]\nPegboard\n </pegboard>\n[image https://images.squarespace-cdn.com/content/v1/6594d2781b896301c6c4377f/4e6f2bf0-98ef-4d84-a61f-d0d24fc33102/photo_2024-01-23_19-52-10.jpg?format=2500w]\n </tables>\nTables\n </tables>\n[image https://images.squarespace-cdn.com/content/v1/6594d2781b896301c6c4377f/6af414ba-ed94-4746-9984-911cb65cf3d3/photo_2024-02-19_11-10-31.jpg?format=2500w]\nVinyl Shelf\n </vinyl>\n[image https://images.squarespace-cdn.com/content/v1/6594d2781b896301c6c4377f/4319bcb3-a1de-4331-b3b7-48a38832fe20/photo_2022-10-17_13-12-29.jpg?format=2500w]\n[image https://images.squarespace-cdn.com/content/v1/6594d2781b896301c6c4377f/9d8c7778-5f42-40ea-8f73-bf8080c91552/photo_2024-01-16_11-40-49.jpg?format=2500w]\nFeatured\n[image https://images.squarespace-cdn.com/content/v1/6594d2781b896301c6c4377f/3af91a9f-805a-40b2-a6d4-1fcee1648581/photo_2024-01-08_14-27-02.jpg?format=2500w]\n </shop",
-   "price_compare": null
-  },
-  {
-   "id": "8a3cc2ac7663",
-   "kind": "drop",
-   "title": "Vinyl Shelf",
-   "summary": "Plywood vinyl record shelf with a raw hardwax-oil finish.",
-   "price": "",
-   "price_value": 0,
-   "price_currency": "",
-   "city": "",
-   "country": "",
-   "venue": "Snug Woodwork",
-   "start_date": "",
-   "end_date": "",
-   "confidence": "low",
-   "image": "img/8a3cc2ac7663.jpg",
-   "link": "https://www.snugwoodwork.com/vinyl",
-   "source": {
-    "name": "Snug Woodwork",
-    "type": "website",
-    "target": "https://www.snugwoodwork.com"
-   },
-   "posted_at": "",
-   "captured_at": "2026-12-13T07:33:53+00:00",
-   "snapshot": "se in raw finish furniture pieces. \nA coat of natural hardwax oil finished is used instead of lacquer. It penetrates into the layer of the wood to keep it water resistant.\n[image https://images.squarespace-cdn.com/content/v1/6594d2781b896301c6c4377f/2dc06902-478a-4c2c-b2cc-0527da3ddced/photo_2024-01-16_10-48-40.jpg?format=2500w]\nPegboard\n </pegboard>\n[image https://images.squarespace-cdn.com/content/v1/6594d2781b896301c6c4377f/4e6f2bf0-98ef-4d84-a61f-d0d24fc33102/photo_2024-01-23_19-52-10.jpg?format=2500w]\n </tables>\nTables\n </tables>\n[image https://images.squarespace-cdn.com/content/v1/6594d2781b896301c6c4377f/6af414ba-ed94-4746-9984-911cb65cf3d3/photo_2024-02-19_11-10-31.jpg?format=2500w]\nVinyl Shelf\n </vinyl>\n[image https://images.squarespace-cdn.com/content/v1/6594d2781b896301c6c4377f/4319bcb3-a1de-4331-b3b7-48a38832fe20/photo_2022-10-17_13-12-29.jpg?format=2500w]\n[image https://images.squarespace-cdn.com/content/v1/6594d2781b896301c6c4377f/9d8c7778-5f42-40ea-8f73-bf8080c91552/photo_2024-01-16_11-40-49.jpg?format=2500w]\nFeatured\n[image https://images.squarespace-cdn.com/content/v1/6594d2781b896301c6c4377f/3af91a9f-805a-40b2-a6d4-1fcee1648581/photo_2024-01-08_14-27-02.jpg?format=2500w]\n </shop>\nExplore\nShop Furniture\n[image https://images.squarespace-cdn.com/content/v1/6594d2781b896301c6c4377f/f072212c-72b6-470e-b040-0af798dfc62a/photo_2024-01-04_17-13-05.jpg?format=2500w]\n ",
-   "price_compare": null
-  },
-  {
    "id": "38a126baa327",
    "kind": "drop",
    "title": "Atomic Daydream Postcard Set by Ardhira Putra",
@@ -3539,171 +3461,166 @@
  ],
  "source_status": {
   "475056dec9f6": {
-   "last_ok": "2026-12-13T07:41:05+00:00",
+   "last_ok": "2026-12-13T07:43:17+00:00",
    "last_error": null,
    "mode": "page"
   },
   "2898f0dde304": {
-   "last_ok": "2026-12-13T07:41:06+00:00",
+   "last_ok": "2026-12-13T07:43:17+00:00",
    "last_error": null,
    "mode": "page"
   },
   "c41464d3eb2b": {
-   "last_ok": "2026-12-13T07:41:08+00:00",
+   "last_ok": "2026-12-13T07:43:18+00:00",
    "last_error": null,
    "mode": "page"
   },
   "eaf98306de4f": {
-   "last_ok": "2026-12-13T07:41:08+00:00",
+   "last_ok": "2026-12-13T07:43:18+00:00",
    "last_error": null,
    "mode": "page"
   },
   "2648fb133236": {
    "last_ok": "2026-12-13T07:41:08+00:00",
-   "last_error": null,
+   "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://www.fleamapket.com/",
    "mode": "page"
   },
   "cd522208f00b": {
-   "last_ok": "2026-12-13T07:41:08+00:00",
+   "last_ok": "2026-12-13T07:43:19+00:00",
    "last_error": null,
    "mode": "shopify"
   },
   "909b232af531": {
-   "last_ok": "2026-12-13T07:41:09+00:00",
+   "last_ok": "2026-12-13T07:43:19+00:00",
    "last_error": null,
    "mode": "shopify"
   },
   "2957a1a1a3ab": {
-   "last_ok": "2026-12-13T07:41:09+00:00",
+   "last_ok": "2026-12-13T07:43:19+00:00",
    "last_error": null,
    "mode": "shopify"
   },
   "d2ba0d35b277": {
-   "last_ok": "2026-12-13T07:41:10+00:00",
+   "last_ok": "2026-12-13T07:43:19+00:00",
    "last_error": null,
    "mode": "shopify"
   },
   "1ec840367fa1": {
-   "last_ok": "2026-12-13T07:41:10+00:00",
+   "last_ok": "2026-12-13T07:43:20+00:00",
    "last_error": null,
    "mode": "shopify"
   },
   "d2753be07806": {
-   "last_ok": "2026-12-13T07:41:10+00:00",
+   "last_ok": "2026-12-13T07:43:20+00:00",
    "last_error": null,
    "mode": "shopify"
   },
   "ef6a45f91e38": {
-   "last_ok": "2026-12-13T07:41:10+00:00",
+   "last_ok": "2026-12-13T07:43:21+00:00",
    "last_error": null,
    "mode": "shopify"
   },
   "c54ad4e678a7": {
-   "last_ok": "2026-12-13T07:41:11+00:00",
+   "last_ok": "2026-12-13T07:43:21+00:00",
    "last_error": null,
    "mode": "shopify"
   },
   "26ba9bb9b176": {
-   "last_ok": "2026-12-13T07:41:11+00:00",
+   "last_ok": "2026-12-13T07:43:21+00:00",
    "last_error": null,
    "mode": "shopify"
   },
   "aae0f542adeb": {
-   "last_ok": "2026-12-13T07:41:11+00:00",
+   "last_ok": "2026-12-13T07:43:21+00:00",
    "last_error": null,
    "mode": "shopify"
   },
   "6e38719bddbe": {
-   "last_ok": "2026-12-13T07:41:11+00:00",
+   "last_ok": "2026-12-13T07:43:21+00:00",
    "last_error": null,
    "mode": "shopify"
   },
   "2d895cb5675b": {
-   "last_ok": "2026-12-13T07:41:11+00:00",
+   "last_ok": "2026-12-13T07:43:21+00:00",
    "last_error": null,
    "mode": "shopify"
   },
   "8972a2f3b292": {
-   "last_ok": "2026-12-13T07:41:12+00:00",
+   "last_ok": "2026-12-13T07:43:22+00:00",
    "last_error": null,
    "mode": "shopify"
   },
   "62ff6c46cf51": {
-   "last_ok": "2026-12-13T07:41:12+00:00",
+   "last_ok": "2026-12-13T07:43:22+00:00",
    "last_error": null,
    "mode": "shopify"
   },
   "2079a8008395": {
-   "last_ok": "2026-12-13T07:41:12+00:00",
+   "last_ok": "2026-12-13T07:43:22+00:00",
    "last_error": null,
    "mode": "shopify"
   },
   "09330f56abf6": {
-   "last_ok": "2026-12-13T07:41:13+00:00",
+   "last_ok": "2026-12-13T07:43:22+00:00",
    "last_error": null,
    "mode": "shopify"
   },
   "15cde35e0923": {
-   "last_ok": "2026-12-13T07:41:13+00:00",
+   "last_ok": "2026-12-13T07:43:22+00:00",
    "last_error": null,
    "mode": "page"
   },
   "eb12019317c5": {
-   "last_ok": "2026-12-13T07:41:14+00:00",
+   "last_ok": "2026-12-13T07:43:23+00:00",
    "last_error": null,
    "mode": "page"
   },
   "81029dcadf18": {
-   "last_ok": "2026-12-13T07:41:14+00:00",
+   "last_ok": "2026-12-13T07:43:24+00:00",
    "last_error": null,
    "mode": "shopify"
   },
   "e17751c70bb2": {
-   "last_ok": "2026-12-13T07:41:16+00:00",
+   "last_ok": "2026-12-13T07:43:29+00:00",
    "last_error": null,
    "mode": "page"
   },
   "b644c69de38f": {
-   "last_ok": "2026-12-13T07:41:16+00:00",
+   "last_ok": "2026-12-13T07:43:29+00:00",
    "last_error": null,
    "mode": "page"
   },
   "757de484534b": {
-   "last_ok": "2026-12-13T07:41:17+00:00",
+   "last_ok": "2026-12-13T07:43:29+00:00",
    "last_error": null,
    "mode": "page"
   },
   "4aa0ce0d79ad": {
-   "last_ok": "2026-12-13T07:41:17+00:00",
+   "last_ok": "2026-12-13T07:43:29+00:00",
    "last_error": null,
    "mode": "page"
   },
   "1e4c612fd6e3": {
-   "last_ok": "2026-12-13T07:41:19+00:00",
+   "last_ok": "2026-12-13T07:43:32+00:00",
    "last_error": null,
    "mode": "page"
   },
   "789e4033dfef": {
-   "last_ok": "2026-12-13T07:41:19+00:00",
+   "last_ok": "2026-12-13T07:43:32+00:00",
    "last_error": null,
    "mode": "page"
   },
   "95412679ee32": {
-   "last_ok": "2026-12-13T07:41:20+00:00",
+   "last_ok": "2026-12-13T07:43:32+00:00",
    "last_error": null,
    "mode": "page"
   },
   "55702310b204": {
    "last_ok": "2026-12-13T07:41:20+00:00",
-   "last_error": null,
-   "mode": "page"
-  },
-  "cf984cbf7e7a": {
-   "last_ok": "2026-12-13T07:41:20+00:00",
-   "last_error": null,
+   "last_error": "ConnectionError: HTTPSConnectionPool(host='kinetic.com.sg', port=443): Max retries exceeded with url: /heartwarestore/ (Caused by NewConnectionError(\"HTTPSConnection(host='kinetic.com.sg', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
    "mode": "page"
   }
  },
  "compare_currency": "SGD",
- "updated_at": "2026-12-13T07:41:20+00:00"
+ "updated_at": "2026-12-13T07:44:32+00:00"
 }
