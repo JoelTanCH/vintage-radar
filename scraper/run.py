@@ -4,7 +4,7 @@ GitHub Actions runs `--only website`; the Mac runs `--only instagram` (see scrip
 import argparse
 from datetime import datetime, timedelta, timezone
 
-from common import (IMG_DIR, SCOPE_FILES, SOURCES_PATH, items_path,
+from common import (BUDGET_CURRENCY, IMG_DIR, budget_price, SCOPE_FILES, SOURCES_PATH, items_path,
                     filtered_out, load_json, now_iso, save_json, source_key, state_path)
 from fetch_instagram import (MIN_RECHECK_HOURS, PROFILES_PER_RUN, InstagramBlocked, fetch_instagram,
                              make_loader)
@@ -92,6 +92,9 @@ def run_scope(scope: str) -> None:
               + (f", {dropped} filtered out (over budget, out of area or not an item)" if dropped else ""))
 
     store["items"] = sorted(_prune(store["items"], state, scope, enabled_targets), key=lambda i: i["captured_at"], reverse=True)
+    for item in store["items"]:  # refreshed each run at today's rate; the dashboard sorts and shows "≈ S$" by it
+        item["price_compare"] = budget_price(item)
+    store["compare_currency"] = BUDGET_CURRENCY
     store["source_status"] = {k: {f: v.get(f) for f in ("last_ok", "last_error", "mode")}
                               for k, v in state["sources"].items()}
     store["updated_at"] = now_iso()

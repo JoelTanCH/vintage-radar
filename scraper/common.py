@@ -151,11 +151,16 @@ def filtered_out(item: dict) -> bool:
     return expired(item) or over_budget(item) or out_of_area(item) or not_an_item(item)
 
 
+def budget_price(item: dict) -> float | None:
+    """The price in BUDGET_CURRENCY, e.g. 990 EUR -> 1388.4; None if unpriced or the currency is unknown."""
+    rate = _budget_rates().get((item.get("price_currency") or "").upper())
+    return round(item["price_value"] / rate, 2) if item.get("price_value") and rate else None
+
+
 def over_budget(item: dict) -> bool:
     """True for a drop whose price converts to more than MAX_DROP_PRICE, e.g. 990 EUR ≈ 1,390 SGD -> True."""
-    rate = _budget_rates().get((item.get("price_currency") or "").upper())
-    return item["kind"] == "drop" and bool(item.get("price_value")) and bool(rate) \
-        and item["price_value"] / rate > MAX_DROP_PRICE
+    price = budget_price(item)
+    return item["kind"] == "drop" and price is not None and price > MAX_DROP_PRICE
 
 
 def seen_only(item_id: str) -> dict:

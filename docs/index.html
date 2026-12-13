@@ -88,6 +88,11 @@ form.add { display: grid; grid-template-columns: 130px 1fr 1fr 130px auto; gap: 
 <div class="filters" id="filters">
   <input id="q" type="search" placeholder="Search title, venue, shop…" style="flex:1;min-width:180px">
   <select id="sourceFilter"><option value="">All sources</option></select>
+  <select id="sort" title="Sort">
+    <option value="newest">Newest first (events: soonest)</option>
+    <option value="price-asc">Price: low to high</option>
+    <option value="price-desc">Price: high to low</option>
+  </select>
   <button class="chip" id="newOnly">New since last visit</button>
   <span id="cityChips" class="row"></span>
 </div>
@@ -109,6 +114,9 @@ const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt
 // on a source page can't run in this page and read the GitHub token from localStorage.
 const safeUrl = u => /^https?:\/\//i.test(String(u ?? "").trim()) ? esc(u) : "#";
 const state = { items: [], sourceStatus: {}, sources: [], sourcesSha: null, tab: "all", country: "", newOnly: false };
+// e.g. money(642.4, "SGD") -> "SGD 642"
+const money = (n, cur) => { try { return new Intl.NumberFormat("en", { style: "currency", currency: cur, maximumFractionDigits: 0 }).format(n); }
+  catch { return `${cur} ${Math.round(n)}`; } };
 // Items carry an ISO country code (scraper/common.py build_item), e.g. "SG" -> "Singapore".
 const countryName = (() => { const names = new Intl.DisplayNames(["en"], { type: "region" });
   return code => { try { return names.of(code); } catch { return code; } }; })();
@@ -157,6 +165,7 @@ async function loadItems() {
   }));
   state.items = files.flatMap(d => d.items || []).sort((a, b) => b.captured_at.localeCompare(a.captured_at));
   state.sourceStatus = Object.assign({}, ...files.map(d => d.source_status || {}));
+  state.compareCurrency = files.map(d => d.compare_currency).find(Boolean) || "";
   const updated = files.map(d => d.updated_at).filter(Boolean).sort().pop();
   $("#updated").textContent = updated ? `Updated ${ago(updated)}` : "No data yet";
 }
@@ -193,7 +202,12 @@ function filtered() {
     (!src || i.source.name === src) &&
     (!state.newOnly || i.captured_at > previousVisit) &&
     (!q || [i.title, i.summary, i.venue, i.source.name, i.city, i.country && countryName(i.country)].join(" ").toLowerCase().includes(q)));
-  if (state.tab === "event") {  // soonest first; undated events last
+  const sort = $("#sort").value;
+  if (sort !== "newest") {  // by price converted to one currency (price_compare); unpriced items last
+    const dir = sort === "price-asc" ? 1 : -1;
+    items = items.slice().sort((a, b) => (a.price_compare == null) - (b.price_compare == null)
+      || dir * (a.price_compare - b.price_compare));
+  } else if (state.tab === "event") {  // soonest first; undated events last
     items = items.slice().sort((a, b) => (a.start_date || "9999").localeCompare(b.start_date || "9999"));
   }
   return items;
@@ -215,7 +229,8 @@ function card(i) {
       <div class="title">${esc(i.title)}</div>
       ${when ? `<div class="when">${esc(when)}</div>` : ""}
       ${i.venue ? `<div class="small">📍 ${esc(i.venue)}</div>` : ""}
-      ${i.price ? `<div>${esc(i.price)}</div>` : ""}
+      ${i.price ? `<div>${esc(i.price)}${i.price_compare != null && i.price_currency !== state.compareCurrency
+        ? ` <span class="small">≈ ${esc(money(i.price_compare, state.compareCurrency))}</span>` : ""}</div>` : ""}
       ${i.summary ? `<div class="small">${esc(i.summary)}</div>` : ""}
       <div class="small">${esc(i.source.name)} · ${platform} · ${i.posted_at ? "posted " + ago(i.posted_at) + " · " : ""}found ${ago(i.captured_at)}</div>
       <details class="verify"><summary>Verify: what the source said</summary>
@@ -293,6 +308,8 @@ $("#tabs").addEventListener("click", async e => {
 });
 $("#q").addEventListener("input", renderFeed);
 $("#sourceFilter").addEventListener("change", renderFeed);
+$("#sort").value = store.get("sort") || "newest";
+$("#sort").addEventListener("change", () => { store.set("sort", $("#sort").value); renderFeed(); });
 $("#newOnly").addEventListener("click", e => { state.newOnly = !state.newOnly; e.target.classList.toggle("on", state.newOnly); renderFeed(); });
 $("#cityChips").addEventListener("click", e => { if (e.target.dataset.country === undefined) return; state.country = e.target.dataset.country; renderFilters(); renderFeed(); });
 
