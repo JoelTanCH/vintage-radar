@@ -6,7 +6,8 @@ from datetime import date, datetime, timedelta, timezone
 
 from common import (DROP_RETENTION_DAYS, EVENT_GRACE_DAYS, IMG_DIR, SCOPE_FILES, SOURCES_PATH, items_path,
                     load_json, now_iso, save_json, source_key, state_path)
-from fetch_instagram import PROFILES_PER_RUN, InstagramBlocked, fetch_instagram, make_loader
+from fetch_instagram import (MIN_RECHECK_HOURS, PROFILES_PER_RUN, InstagramBlocked, fetch_instagram,
+                             make_loader)
 from fetch_website import fetch_website
 from notify import send_alerts
 
@@ -47,8 +48,16 @@ def run_scope(scope: str) -> None:
     keys = {source_key(s) for s in all_sources}
     state["sources"] = {k: v for k, v in state["sources"].items() if k in keys}
     last_ok = lambda s: state["sources"].get(source_key(s), {}).get("last_ok") or ""
-    instagram = sorted((s for s in sources if s["type"] == "instagram"), key=last_ok)[:PROFILES_PER_RUN]
+    recheck_before = (datetime.now(timezone.utc).replace(microsecond=0) - timedelta(hours=MIN_RECHECK_HOURS)).isoformat()
+    profiles = [s for s in sources if s["type"] == "instagram"]
+    due = sorted((s for s in profiles if last_ok(s) < recheck_before), key=last_ok)  # never checked ("") sorts first
+    instagram = due[:PROFILES_PER_RUN]
+    if profiles:
+        print(f"Instagram: {len(due)} of {len(profiles)} profiles due, checking {len(instagram)}")
     sources = [s for s in sources if s["type"] != "instagram"] + instagram
+    if not sources:  # e.g. every Instagram profile was checked < MIN_RECHECK_HOURS ago: no requests, no commit
+        print(f"Done ({scope}): nothing due")
+        return
     seen = set(state["seen"])
     loader, ig_blocked = None, False
     to_alert = []

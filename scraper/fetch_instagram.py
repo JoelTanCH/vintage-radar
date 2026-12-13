@@ -12,10 +12,13 @@ import instaloader
 from common import HTTP, build_item, save_thumbnail, seen_only, stable_id
 from extract import extract_post
 
-# Each run checks only the N least-recently-checked profiles, to keep the burner under the radar.
-# Small batches spread out look like casual browsing: e.g. 32 profiles, 1 per run, a run every 40 min (the Mac job,
-# scripts/install_instagram_mac.sh) -> 36 profile visits a day, each profile checked about every 21h.
+# Pacing that holds as profiles are added/removed. The daily visit budget is fixed (that's what Instagram notices);
+# profiles are checked round-robin, least recently checked first, and never more often than MIN_RECHECK_HOURS.
+# With a run every 40 min (the Mac job, scripts/install_instagram_mac.sh) the budget is 36 visits a day, so:
+#   10 profiles -> each checked every 12h (most runs find nothing due and make no Instagram request)
+#   32 profiles -> each checked about every 21h;  72 profiles -> about every 2 days
 PROFILES_PER_RUN = 1
+MIN_RECHECK_HOURS = 12
 POSTS_PER_PROFILE = 6
 FIRST_RUN_POSTS = 3
 MAX_POST_AGE_DAYS = 21
