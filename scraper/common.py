@@ -44,7 +44,7 @@ FX_URL = "https://api.frankfurter.dev/v1/latest"   # free daily ECB rates, no ke
 # Countries are ISO 3166-1 alpha-2, e.g. an event in Saint-Ouen -> "FR" -> dropped; unknown country "" -> kept.
 EVENT_COUNTRIES = {"TH", "SG", "JP"}
 # Shops also sell things that aren't items, e.g. AEAE's "Terrarium Workshop", Albus Art's "Jewelry Design Camp".
-NON_ITEM = re.compile(r"\b(workshops?|class(es)?|camps?|courses?|program(me)?s?|gift ?cards?|vouchers?|lessons?|"
+NON_ITEM = re.compile(r"\b(workshops?|class(es)?|camps?|courses?|program(me)?s?|gift ?(cards?|notes?|wrap(ping)?)|vouchers?|lessons?|"
                       r"trials?|memberships?)\b", re.I)
 
 HTTP = requests.Session()
