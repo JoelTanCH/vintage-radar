@@ -91,6 +91,8 @@ def run_scope(scope: str) -> None:
         print(f"  {len([i for i in found if i['kind'] != 'other']) - dropped} new"
               + (f", {dropped} filtered out (over budget, out of area or not an item)" if dropped else ""))
 
+    sold_out = {i for st in state["sources"].values() for i in st.get("sold_out", [])}  # sold since they were shown
+    store["items"] = [i for i in store["items"] if i["id"] not in sold_out]
     store["items"] = sorted(_prune(store["items"], state, scope, enabled_targets), key=lambda i: i["captured_at"], reverse=True)
     for item in store["items"]:  # refreshed each run at today's rate; the dashboard sorts and shows "≈ S$" by it
         item["price_compare"] = budget_price(item)

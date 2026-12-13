@@ -33,10 +33,11 @@ ITEM_SCHEMA = {
         "end_date": {"type": "string", "description": "YYYY-MM-DD or empty"},
         "url": {"type": "string"},
         "image_url": {"type": "string", "description": "the item's own photo from the page text, else empty"},
+        "sold_out": {"type": "boolean", "description": "true if marked sold, sold out or reserved"},
         "confidence": {"type": "string", "enum": ["high", "medium", "low"]},
     },
     "required": ["kind", "title", "summary", "price", "price_value", "price_currency", "city", "country", "venue",
-                 "start_date", "end_date", "url", "image_url", "confidence"],
+                 "start_date", "end_date", "url", "image_url", "sold_out", "confidence"],
     "additionalProperties": False,
 }
 

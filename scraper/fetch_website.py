@@ -51,11 +51,19 @@ def _shop_meta(base: str) -> dict:
     return {"currency": meta.get("currency") or "", "country": meta.get("country") or ""}
 
 
-def _from_shopify(source: dict, base: str, products: list, seen: set, first_run: bool, shop: dict) -> list[dict]:
+def _is_sold_out(product: dict) -> bool:
+    return not any(v.get("available", True) for v in product.get("variants") or [{}])
+
+
+def _from_shopify(source: dict, base: str, products: list, seen: set, first_run: bool, st: dict) -> list[dict]:
     products = sorted(products, key=lambda p: p.get("published_at") or "", reverse=True)
+    product_id = lambda p: stable_id("shopify", base, str(p["id"]))
+    # Products that sold out since they were shown; run.py takes them off the dashboard.
+    st["sold_out"] = [product_id(p) for p in products if _is_sold_out(p)]
+    shop = st["shop"]
     items = []
     for n, p in enumerate(products):
-        item_id = stable_id("shopify", base, str(p["id"]))
+        item_id = product_id(p)
         if item_id in seen:
             continue
         if first_run and n >= FIRST_RUN_PRODUCT_LIMIT:
@@ -63,11 +71,10 @@ def _from_shopify(source: dict, base: str, products: list, seen: set, first_run:
             continue
         variant = (p.get("variants") or [{}])[0]
         image = (p.get("images") or [{}])[0].get("src", "")
-        sold_out = not any(v.get("available", True) for v in p.get("variants") or [{}])
         items.append(build_item(
             item_id, source, f"{base}/products/{p['handle']}",
             snapshot=f"{p['title']}\n{html_to_text(p.get('body_html') or '')}",
-            fields={"kind": "drop", "title": p["title"] + (" (sold out)" if sold_out else ""),
+            fields={"kind": "drop", "title": p["title"], "sold_out": _is_sold_out(p),
                     "summary": p.get("product_type") or "",
                     "price": f"{shop['currency']} {variant['price']}".strip() if float(variant.get("price") or 0) else "",
                     "price_value": float(variant.get("price") or 0), "price_currency": shop["currency"],
@@ -117,15 +124,18 @@ def _from_page(source: dict, url: str, st: dict, seen: set) -> list[dict]:
     if st.get("page_hash") == digest:
         print("  unchanged")
         return []
-    items = []
+    items, sold_out = [], []
     for f in extract_page(text, url, source.get("city", "")):
         # An item's own link is stable across re-reads; Claude's wording of the title may not be
         # (e.g. "Coral Demetrio 70 Table" vs "... Table, 1960s" would otherwise re-alert as a new item).
         own_link = f["url"] if f["url"] and f["url"].rstrip("/") != url.rstrip("/") else ""
         item_id = stable_id(source["target"], own_link) if own_link else stable_id(source["target"], f["title"], f["start_date"])
-        if item_id not in seen:
+        if f["sold_out"]:
+            sold_out.append(item_id)
+        elif item_id not in seen:
             items.append(build_item(item_id, source, f["url"] or url, _snapshot_around(text, f["title"]), f,
                                     image=_thumbnail(urljoin(url, f["image_url"]), item_id) if f["image_url"] else ""))
+    st["sold_out"] = sold_out  # items the page now marks sold; run.py takes them off the dashboard
     st["page_hash"] = digest  # only after a successful read, so a failed extraction is retried next run
     return items
 
@@ -138,6 +148,6 @@ def fetch_website(source: dict, st: dict, seen: set, first_run: bool) -> list[di
         if products is not None:
             st["mode"] = "shopify"
             st["shop"] = st.get("shop") or _shop_meta(base)
-            return _from_shopify(source, base, products, seen, first_run, st["shop"])
+            return _from_shopify(source, base, products, seen, first_run, st)
         st["mode"] = "page"  # remember, so we don't probe /products.json every run
     return _from_page(source, url, st, seen)

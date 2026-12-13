@@ -96,6 +96,7 @@ def build_item(item_id: str, source: dict, link: str, snapshot: str, fields: dic
         "start_date": fields.get("start_date", ""),
         "end_date": fields.get("end_date", ""),
         "confidence": fields.get("confidence", "high"),
+        "sold_out": bool(fields.get("sold_out")),
         "image": image,
         "link": link,                       # the exact post/product/page to verify against
         "source": {"name": source["name"], "type": source["type"], "target": source["target"]},
@@ -148,7 +149,8 @@ def expired(item: dict) -> bool:
 
 def filtered_out(item: dict) -> bool:
     """The one list of rules that keeps an item off the dashboard and out of alerts."""
-    return expired(item) or over_budget(item) or out_of_area(item) or not_an_item(item)
+    return (expired(item) or over_budget(item) or out_of_area(item) or not_an_item(item)
+            or (item["kind"] == "drop" and item.get("sold_out", False)))
 
 
 def budget_price(item: dict) -> float | None:
