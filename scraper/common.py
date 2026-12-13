@@ -12,9 +12,22 @@ from PIL import Image
 
 ROOT = Path(__file__).resolve().parent.parent
 SOURCES_PATH = ROOT / "docs" / "sources.json"   # read by both scraper and dashboard
-ITEMS_PATH = ROOT / "docs" / "data" / "items.json"
 IMG_DIR = ROOT / "docs" / "img"
-STATE_PATH = ROOT / "data" / "state.json"       # private-ish bookkeeping: seen IDs, page hashes
+# Websites run on GitHub and Instagram runs on the Mac (Instagram logs out data-centre IPs), so each source type
+# keeps its own results + bookkeeping and the two runs never edit the same file. The dashboard merges the item files.
+# e.g. "instagram" -> docs/data/items-instagram.json (shown on dashboard) + data/state-instagram.json (seen IDs, hashes)
+SCOPE_FILES = {
+    "website": ("items.json", "state.json"),
+    "instagram": ("items-instagram.json", "state-instagram.json"),
+}
+
+
+def items_path(scope: str) -> Path:
+    return ROOT / "docs" / "data" / SCOPE_FILES[scope][0]
+
+
+def state_path(scope: str) -> Path:
+    return ROOT / "data" / SCOPE_FILES[scope][1]
 
 # Business rules for how long things stay on the dashboard.
 # e.g. a drop captured 2026-10-01 disappears after 2026-11-30; an event ending 2026-12-01 disappears after 2026-12-08.

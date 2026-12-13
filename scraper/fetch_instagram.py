@@ -1,7 +1,6 @@
 """Instagram sources via instaloader, logged in as a burner account.
 Deliberately slow and shallow: few posts per profile, pauses between profiles,
 and the whole Instagram pass stops at the first sign of rate-limiting to protect the account."""
-import base64
 import os
 import random
 import time
@@ -27,17 +26,16 @@ class InstagramBlocked(Exception):
 
 
 def make_loader() -> instaloader.Instaloader | None:
-    """Logs in from a saved session. Env: IG_USERNAME + IG_SESSION_B64 (base64 of the
-    instaloader session file, see README). Returns None when not configured."""
-    username, session_b64 = os.environ.get("IG_USERNAME"), os.environ.get("IG_SESSION_B64")
-    if not (username and session_b64):
-        print("Instagram not configured (IG_USERNAME / IG_SESSION_B64 missing) - skipping")
+    """Logs in with instaloader's saved session for IG_USERNAME (e.g. ~/.config/instaloader/session-kept_objects,
+    made by scripts/ig_login_from_chrome.py). Returns None when not configured."""
+    username = os.environ.get("IG_USERNAME")
+    session_file = instaloader.instaloader.get_default_session_filename(username or "")
+    if not (username and Path(session_file).exists()):
+        print(f"Instagram not configured (IG_USERNAME unset or no session at {session_file}) - skipping")
         return None
-    session_file = Path(os.environ.get("RUNNER_TEMP", "/tmp")) / f"ig-session-{username}"
-    session_file.write_bytes(base64.b64decode(session_b64))
     loader = instaloader.Instaloader(quiet=True, download_pictures=False, download_videos=False,
                                      save_metadata=False, max_connection_attempts=1)
-    loader.load_session_from_file(username, str(session_file))
+    loader.load_session_from_file(username, session_file)
     return loader
 
 

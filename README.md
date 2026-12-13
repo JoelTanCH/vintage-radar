@@ -1,13 +1,17 @@
 # Vintage radar
 
 Tracks vintage drops and fairs/flea markets/pop-ups (Bangkok, Singapore, Japan) from websites and Instagram,
-refreshes every 4 hours on GitHub Actions, shows everything on one dashboard (GitHub Pages) and pings Telegram.
+refreshes every 4 hours, shows everything on one dashboard (GitHub Pages) and pings Telegram.
 
 ```
-docs/sources.json ──► scraper/run.py (GitHub Actions, every 4h) ──► docs/data/items.json ──► docs/index.html (dashboard)
-                        ├─ website: Shopify /products.json, else page diff + Claude extraction      └─► Telegram alerts
-                        └─ instagram: instaloader (burner) + Claude reads caption & flyer image
+docs/sources.json ─┬─► run.py --only website   (GitHub Actions, every 4h) ──► docs/data/items.json ───────────┬─► docs/index.html
+                   │     Shopify /products.json, else page diff + Claude extraction                         │   (dashboard)
+                   └─► run.py --only instagram (your Mac, every 4h)        ──► docs/data/items-instagram.json ─┘
+                         instaloader (burner) + Claude reads caption & flyer image         both runs ──► Telegram alerts
 ```
+
+Instagram runs on the Mac because Instagram logs the account out when it's used from GitHub's servers. Each half
+keeps its own files (`scraper/common.py` `SCOPE_FILES`), so their commits never conflict.
 
 Each item keeps the exact source link, when it was captured and a snapshot of what the source said. Use
 **Verify** on the dashboard to compare that snapshot with the live post. The first run of a new source only sets a
@@ -24,12 +28,15 @@ baseline: those items appear on the dashboard but don't trigger alerts.
    | `CLAUDE_CODE_OAUTH_TOKEN` | Run `claude setup-token` (uses your Claude Pro/Max subscription; valid 1 year). An API key also works: store it as `ANTHROPIC_API_KEY` and pass that in the workflow instead |
    | `TELEGRAM_BOT_TOKEN` | Message @BotFather on Telegram, send `/newbot`, and copy the token |
    | `TELEGRAM_CHAT_ID` | Send your bot any message, open `https://api.telegram.org/bot<TOKEN>/getUpdates`, and copy `chat.id` |
-   | `IG_USERNAME` | The burner Instagram account's username |
-   | `IG_SESSION_B64` | Run `pip install instaloader && instaloader --login <burner>`, then `base64 -i ~/.config/instaloader/session-<burner> \| pbcopy` |
 4. **Dashboard editing.** Create a fine-grained token at github.com/settings/personal-access-tokens, limited to this repo
    only, with *Contents: Read & write* and *Actions: Read & write*. Paste it into Dashboard → Sources → Settings.
    The token is stored only in that browser.
 5. **First run.** Go to Actions → refresh → Run workflow, or press **Refresh now** on the dashboard.
+6. **Instagram (on the Mac).** Make the burner the active account on instagram.com in Chrome, quit Chrome, send your
+   bot a message, copy the bot token, then run `zsh scripts/install_instagram_mac.sh <burner>`. It keeps its own copy of
+   the repo in `~/.vintage-radar`, private settings in `~/.config/vintage-radar/env`, and a launchd job that runs
+   every 4h while the Mac is awake (log: `~/Library/Logs/vintage-radar-instagram.log`). Re-run it to refresh the login.
+   To stop it: `launchctl bootout gui/$(id -u)/com.vintage-radar.instagram`.
 
 ## Managing sources
 
@@ -43,11 +50,10 @@ Changes are committed to `docs/sources.json`, which is the single list that both
 ## Notes
 
 - **Instagram risk.** Only the burner account can get rate-limited or banned. Each run visits 6 profiles (the least recently checked), reads at most 6 posts per
-  profile with pauses in between, and stops all Instagram fetching at the first block. Instagram sometimes challenges
-  logins from GitHub's servers. If the Sources tab shows "Instagram blocked", run that part from your Mac instead:
-  `python scraper/run.py --only instagram && git add -A && git commit -m ig && git push`.
+  profile with pauses in between, and stops all Instagram fetching at the first block. If the Sources tab shows "Instagram blocked",
+  log in to the burner again in Chrome and re-run `scripts/install_instagram_mac.sh`.
 - **Usage.** Extraction runs Claude Code (`claude -p`) with `claude-opus-5-5` at low effort, about one call per new Instagram post
-  or changed web page, counted against your Claude subscription's usage limits. If runs start hitting those limits, set the
+  or changed web page, counted against your Claude subscription's usage limits (the Mac job uses your local Claude Code login). If runs start hitting those limits, set the
   `CLAUDE_MODEL` env var in the workflow to `claude-haiku-5-5`. The token from `claude setup-token` expires after a year.
 - **Retention.** Drops stay on the dashboard for 60 days. Events disappear 7 days after they end (`scraper/common.py`).
 - **Local run:** `python -m venv .venv && .venv/bin/pip install -r requirements.txt && .venv/bin/python scraper/run.py`

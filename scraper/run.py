@@ -1,10 +1,11 @@
 """One refresh: fetch every enabled source, store new items, prune old ones, send alerts.
-Usage: python scraper/run.py [--only instagram|website]"""
+Usage: python scraper/run.py [--only instagram|website]   (no flag = both, one after the other)
+GitHub Actions runs `--only website`; the Mac runs `--only instagram` (see scripts/instagram_mac.sh)."""
 import argparse
 from datetime import date, datetime, timedelta, timezone
 
-from common import (DROP_RETENTION_DAYS, EVENT_GRACE_DAYS, IMG_DIR, ITEMS_PATH, SOURCES_PATH,
-                    STATE_PATH, load_json, now_iso, save_json, source_key)
+from common import (DROP_RETENTION_DAYS, EVENT_GRACE_DAYS, IMG_DIR, SCOPE_FILES, SOURCES_PATH, items_path,
+                    load_json, now_iso, save_json, source_key, state_path)
 from fetch_instagram import PROFILES_PER_RUN, InstagramBlocked, fetch_instagram, make_loader
 from fetch_website import fetch_website
 from notify import send_alerts
@@ -23,10 +24,12 @@ def _is_expired(item: dict, today: date) -> bool:
     return captured < today - timedelta(days=DROP_RETENTION_DAYS)
 
 
-def _prune(items: list[dict], state: dict) -> list[dict]:
+def _prune(items: list[dict], state: dict, scope: str) -> list[dict]:
     today = date.today()
     kept = [i for i in items if not _is_expired(i, today)]
-    live_images = {i["image"].split("/")[-1] for i in kept if i["image"].startswith("img/")}
+    # Thumbnails are shared by all scopes, so only delete images no scope's items still use.
+    others = [i for other in SCOPE_FILES if other != scope for i in load_json(items_path(other), {"items": []})["items"]]
+    live_images = {i["image"].split("/")[-1] for i in kept + others if i["image"].startswith("img/")}
     for f in IMG_DIR.glob("*.jpg"):
         if f.name not in live_images:
             f.unlink()
@@ -35,12 +38,14 @@ def _prune(items: list[dict], state: dict) -> list[dict]:
     return kept
 
 
-def main(only: str | None) -> None:
-    sources = [s for s in load_json(SOURCES_PATH, {"sources": []})["sources"] if s.get("enabled", True)]
-    if only:
-        sources = [s for s in sources if s["type"] == only]
-    store = load_json(ITEMS_PATH, {"items": [], "source_status": {}})
-    state = load_json(STATE_PATH, {"seen": {}, "sources": {}})
+def run_scope(scope: str) -> None:
+    all_sources = [s for s in load_json(SOURCES_PATH, {"sources": []})["sources"] if s["type"] == scope]
+    sources = [s for s in all_sources if s.get("enabled", True)]
+    store = load_json(items_path(scope), {"items": [], "source_status": {}})
+    state = load_json(state_path(scope), {"seen": {}, "sources": {}})
+    # Drop bookkeeping for deleted sources (and other scopes' leftovers) so the dashboard shows no stale status.
+    keys = {source_key(s) for s in all_sources}
+    state["sources"] = {k: v for k, v in state["sources"].items() if k in keys}
     last_ok = lambda s: state["sources"].get(source_key(s), {}).get("last_ok") or ""
     instagram = sorted((s for s in sources if s["type"] == "instagram"), key=last_ok)[:PROFILES_PER_RUN]
     sources = [s for s in sources if s["type"] != "instagram"] + instagram
@@ -85,17 +90,19 @@ def main(only: str | None) -> None:
                 to_alert.append(item)
         print(f"  {len([i for i in found if i['kind'] != 'other'])} new")
 
-    store["items"] = sorted(_prune(store["items"], state), key=lambda i: i["captured_at"], reverse=True)
+    store["items"] = sorted(_prune(store["items"], state, scope), key=lambda i: i["captured_at"], reverse=True)
     store["source_status"] = {k: {f: v.get(f) for f in ("last_ok", "last_error", "mode")}
                               for k, v in state["sources"].items()}
     store["updated_at"] = now_iso()
-    save_json(ITEMS_PATH, store)
-    save_json(STATE_PATH, state)
+    save_json(items_path(scope), store)
+    save_json(state_path(scope), state)
     send_alerts(to_alert)
-    print(f"Done: {len(to_alert)} alerts, {len(store['items'])} items on dashboard")
+    print(f"Done ({scope}): {len(to_alert)} alerts, {len(store['items'])} items on dashboard")
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("--only", choices=["instagram", "website"])
-    main(parser.parse_args().only)
+    parser.add_argument("--only", choices=list(SCOPE_FILES))
+    only = parser.parse_args().only
+    for scope in [only] if only else SCOPE_FILES:
+        run_scope(scope)

@@ -144,12 +144,18 @@ async function sourceKey(s) {
   return [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2, "0")).join("").slice(0, 12);
 }
 
+// One file per scope, as in scraper/common.py SCOPE_FILES: websites (GitHub run) and Instagram (Mac run).
+const ITEM_FILES = ["items.json", "items-instagram.json"];
+
 async function loadItems() {
-  const r = await fetch(`data/items.json?t=${Date.now()}`);
-  const data = r.ok ? await r.json() : { items: [] };
-  state.items = data.items || [];
-  state.sourceStatus = data.source_status || {};
-  $("#updated").textContent = data.updated_at ? `Updated ${ago(data.updated_at)}` : "No data yet";
+  const files = await Promise.all(ITEM_FILES.map(async f => {
+    const r = await fetch(`data/${f}?t=${Date.now()}`);
+    return r.ok ? r.json() : {};
+  }));
+  state.items = files.flatMap(d => d.items || []).sort((a, b) => b.captured_at.localeCompare(a.captured_at));
+  state.sourceStatus = Object.assign({}, ...files.map(d => d.source_status || {}));
+  const updated = files.map(d => d.updated_at).filter(Boolean).sort().pop();
+  $("#updated").textContent = updated ? `Updated ${ago(updated)}` : "No data yet";
 }
 
 async function loadSources() {
