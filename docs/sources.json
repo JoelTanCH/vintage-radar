@@ -182,7 +182,7 @@
    "target": "https://www.vintageriejaffa.com",
    "city": "Tel Aviv",
    "alert": true,
-   "enabled": true
+   "enabled": false
   },
   {
    "name": "The Millie Vintage",
@@ -222,7 +222,7 @@
    "target": "https://www.raphaelsmidcentury.com",
    "city": "",
    "alert": true,
-   "enabled": true
+   "enabled": false
   },
   {
    "name": "Another Furniture Store",

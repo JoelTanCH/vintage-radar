@@ -4,8 +4,8 @@ GitHub Actions runs `--only website`; the Mac runs `--only instagram` (see scrip
 import argparse
 from datetime import date, datetime, timedelta, timezone
 
-from common import (DROP_RETENTION_DAYS, EVENT_GRACE_DAYS, IMG_DIR, SCOPE_FILES, SOURCES_PATH, items_path,
-                    load_json, now_iso, save_json, source_key, state_path)
+from common import (DROP_RETENTION_DAYS, EVENT_COUNTRIES, EVENT_GRACE_DAYS, IMG_DIR, SCOPE_FILES, SOURCES_PATH, items_path,
+                    load_json, now_iso, out_of_area, over_budget, save_json, source_key, state_path)
 from fetch_instagram import (MIN_RECHECK_HOURS, PROFILES_PER_RUN, InstagramBlocked, fetch_instagram,
                              make_loader)
 from fetch_website import fetch_website
@@ -27,7 +27,7 @@ def _is_expired(item: dict, today: date) -> bool:
 
 def _prune(items: list[dict], state: dict, scope: str) -> list[dict]:
     today = date.today()
-    kept = [i for i in items if not _is_expired(i, today)]
+    kept = [i for i in items if not (_is_expired(i, today) or over_budget(i) or out_of_area(i))]
     # Thumbnails are shared by all scopes, so only delete images no scope's items still use.
     others = [i for other in SCOPE_FILES if other != scope for i in load_json(items_path(other), {"items": []})["items"]]
     live_images = {i["image"].split("/")[-1] for i in kept + others if i["image"].startswith("img/")}
@@ -92,12 +92,14 @@ def run_scope(scope: str) -> None:
         for item in found:
             state["seen"][item["id"]] = item["captured_at"]
             seen.add(item["id"])
-            if item["kind"] == "other":
+            if item["kind"] == "other" or over_budget(item) or out_of_area(item):  # seen, so never comes back
                 continue
             store["items"].append(item)
             if not first_run and source.get("alert", True):
                 to_alert.append(item)
-        print(f"  {len([i for i in found if i['kind'] != 'other'])} new")
+        pricey, away = sum(map(over_budget, found)), sum(map(out_of_area, found))
+        print(f"  {len([i for i in found if i['kind'] != 'other']) - pricey - away} new"
+              + (f", {pricey} over budget" if pricey else "") + (f", {away} events outside {'/'.join(sorted(EVENT_COUNTRIES))}" if away else ""))
 
     store["items"] = sorted(_prune(store["items"], state, scope), key=lambda i: i["captured_at"], reverse=True)
     store["source_status"] = {k: {f: v.get(f) for f in ("last_ok", "last_error", "mode")}

@@ -24,15 +24,19 @@ ITEM_SCHEMA = {
         "title": {"type": "string"},
         "summary": {"type": "string"},
         "price": {"type": "string"},
+        "price_value": {"type": "number", "description": "numeric amount of price, 0 if none"},
+        "price_currency": {"type": "string", "description": "ISO 4217 code, e.g. SGD, THB, JPY; empty if none"},
         "city": {"type": "string"},
+        "country": {"type": "string", "description": "ISO 3166-1 alpha-2, e.g. SG, TH, JP; empty if unknown"},
         "venue": {"type": "string"},
         "start_date": {"type": "string", "description": "YYYY-MM-DD or empty"},
         "end_date": {"type": "string", "description": "YYYY-MM-DD or empty"},
         "url": {"type": "string"},
+        "image_url": {"type": "string", "description": "the item's own photo from the page text, else empty"},
         "confidence": {"type": "string", "enum": ["high", "medium", "low"]},
     },
-    "required": ["kind", "title", "summary", "price", "city", "venue",
-                 "start_date", "end_date", "url", "confidence"],
+    "required": ["kind", "title", "summary", "price", "price_value", "price_currency", "city", "country", "venue",
+                 "start_date", "end_date", "url", "image_url", "confidence"],
     "additionalProperties": False,
 }
 
@@ -43,6 +47,9 @@ RULES = """You extract vintage-shopping info for a buyer tracking Bangkok, Singa
 - Use "" for unknown fields. Never invent dates, prices or venues; only use what the source states.
 - Resolve relative dates ("this Sat") against the post date. Dates are YYYY-MM-DD.
 - city: the city where the event happens or the shop is based (e.g. "Bangkok", "Singapore", "Tokyo", "Osaka").
+- country: ISO alpha-2 code of that place (e.g. Bangkok -> TH, Osaka -> JP, Saint-Ouen -> FR).
+- price_value/price_currency: the price as a number and ISO code, e.g. "990,00 €" -> 990, "EUR". For a bare "$",
+  infer the currency from the shop's country/domain (e.g. a .sg shop -> SGD, .com.au -> AUD).
 - confidence "low" when key facts come from guessing or blurry flyer text."""
 
 
@@ -93,6 +100,7 @@ def extract_page(page_text: str, page_url: str, city_hint: str) -> list[dict]:
         f"Today: {date.today().isoformat()}\nPage: {page_url}\nDefault city: {city_hint or 'unknown'}\n\n"
         "List every vintage drop or upcoming/ongoing event on this page. If the page is a shop the buyer follows, "
         "its listed products count as drops even if not labelled vintage. Skip past events and kind 'other'. "
-        "Set url to the item's own link (absolute) when the page gives one, else the page URL.\n\n"
+        "Set url to the item's own link (absolute) when the page gives one, else the page URL. "
+        "Set image_url to the [image ...] that shows this item (not logos or banners), else empty.\n\n"
         f"PAGE TEXT:\n{page_text}"), schema)
     return [i for i in (result or {}).get("items", []) if i["kind"] != "other"]

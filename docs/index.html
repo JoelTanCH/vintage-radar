@@ -108,7 +108,10 @@ const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt
 // Links come from scraped pages/posts. Only allow http(s), so a "javascript:" link planted
 // on a source page can't run in this page and read the GitHub token from localStorage.
 const safeUrl = u => /^https?:\/\//i.test(String(u ?? "").trim()) ? esc(u) : "#";
-const state = { items: [], sourceStatus: {}, sources: [], sourcesSha: null, tab: "all", city: "", newOnly: false };
+const state = { items: [], sourceStatus: {}, sources: [], sourcesSha: null, tab: "all", country: "", newOnly: false };
+// Items carry an ISO country code (scraper/common.py build_item), e.g. "SG" -> "Singapore".
+const countryName = (() => { const names = new Intl.DisplayNames(["en"], { type: "region" });
+  return code => { try { return names.of(code); } catch { return code; } }; })();
 
 // "New" = captured after the previous visit. The marker advances once per page load.
 const previousVisit = store.get("lastVisit") || "1970-01-01";
@@ -186,10 +189,10 @@ function filtered() {
   const q = $("#q").value.trim().toLowerCase(), src = $("#sourceFilter").value;
   let items = state.items.filter(i =>
     (state.tab === "all" || i.kind === state.tab) &&
-    (!state.city || i.city === state.city) &&
+    (!state.country || i.country === state.country) &&
     (!src || i.source.name === src) &&
     (!state.newOnly || i.captured_at > previousVisit) &&
-    (!q || [i.title, i.summary, i.venue, i.source.name, i.city].join(" ").toLowerCase().includes(q)));
+    (!q || [i.title, i.summary, i.venue, i.source.name, i.city, i.country && countryName(i.country)].join(" ").toLowerCase().includes(q)));
   if (state.tab === "event") {  // soonest first; undated events last
     items = items.slice().sort((a, b) => (a.start_date || "9999").localeCompare(b.start_date || "9999"));
   }
@@ -206,7 +209,7 @@ function card(i) {
       <div class="tags">
         ${isNew ? `<span class="tag new">NEW</span>` : ""}
         <span class="tag ${i.kind}">${i.kind === "event" ? "Event" : "Drop"}</span>
-        ${i.city ? `<span class="tag">${esc(i.city)}</span>` : ""}
+        ${i.city || i.country ? `<span class="tag">${esc(i.city || countryName(i.country))}</span>` : ""}
         ${i.confidence === "low" ? `<span class="tag low" title="Claude was unsure about some details">Check details</span>` : ""}
       </div>
       <div class="title">${esc(i.title)}</div>
@@ -231,9 +234,10 @@ function renderFeed() {
 }
 
 function renderFilters() {
-  const cities = [...new Set(state.items.map(i => i.city).filter(Boolean))].sort();
-  $("#cityChips").innerHTML = ["", ...cities].map(c =>
-    `<button class="chip ${state.city === c ? "on" : ""}" data-city="${esc(c)}">${esc(c || "All cities")}</button>`).join("");
+  const countries = [...new Set(state.items.map(i => i.country).filter(Boolean))]
+    .sort((a, b) => countryName(a).localeCompare(countryName(b)));
+  $("#cityChips").innerHTML = ["", ...countries].map(c =>
+    `<button class="chip ${state.country === c ? "on" : ""}" data-country="${esc(c)}">${esc(c ? countryName(c) : "All countries")}</button>`).join("");
   const names = [...new Set(state.items.map(i => i.source.name))].sort();
   const cur = $("#sourceFilter").value;
   $("#sourceFilter").innerHTML = `<option value="">All sources</option>` + names.map(n => `<option ${n === cur ? "selected" : ""}>${esc(n)}</option>`).join("");
@@ -290,7 +294,7 @@ $("#tabs").addEventListener("click", async e => {
 $("#q").addEventListener("input", renderFeed);
 $("#sourceFilter").addEventListener("change", renderFeed);
 $("#newOnly").addEventListener("click", e => { state.newOnly = !state.newOnly; e.target.classList.toggle("on", state.newOnly); renderFeed(); });
-$("#cityChips").addEventListener("click", e => { if (e.target.dataset.city === undefined) return; state.city = e.target.dataset.city; renderFilters(); renderFeed(); });
+$("#cityChips").addEventListener("click", e => { if (e.target.dataset.country === undefined) return; state.country = e.target.dataset.country; renderFilters(); renderFeed(); });
 
 $("#sources").addEventListener("submit", async e => {
   e.preventDefault();

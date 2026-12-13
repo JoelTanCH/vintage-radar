@@ -34,6 +34,14 @@ def state_path(scope: str) -> Path:
 DROP_RETENTION_DAYS = 60
 EVENT_GRACE_DAYS = 7
 SNAPSHOT_MAX_CHARS = 2000   # captured source text shown in the "verify" panel
+# Budget: drops priced above this (after currency conversion) are dropped; events and unpriced drops are kept.
+# e.g. "¥80,000" ≈ S$640 -> dropped; "THB 9,500" ≈ S$360 -> kept; a price in an unknown currency -> kept.
+MAX_DROP_PRICE = 500
+BUDGET_CURRENCY = "SGD"
+FX_URL = "https://api.frankfurter.dev/v1/latest"   # free daily ECB rates, no key
+# Events elsewhere are dropped (can't attend a market in France); drops from overseas shops stay, as they ship.
+# Countries are ISO 3166-1 alpha-2, e.g. an event in Saint-Ouen -> "FR" -> dropped; unknown country "" -> kept.
+EVENT_COUNTRIES = {"TH", "SG", "JP"}
 
 HTTP = requests.Session()
 HTTP.headers["User-Agent"] = (
@@ -69,14 +77,17 @@ def source_key(source: dict) -> str:
 def build_item(item_id: str, source: dict, link: str, snapshot: str, fields: dict,
                image: str = "", posted_at: str = "") -> dict:
     """Single shape for every dashboard item. `fields` follows extract.ITEM_SCHEMA
-    (kind, title, summary, price, city, venue, start_date, end_date, confidence)."""
+    (kind, title, summary, price, price_value, price_currency, city, country, venue, start_date, end_date, confidence)."""
     return {
         "id": item_id,
         "kind": fields["kind"],
         "title": fields.get("title", ""),
         "summary": fields.get("summary", ""),
         "price": fields.get("price", ""),
+        "price_value": fields.get("price_value") or 0,       # numeric amount, 0 = unknown
+        "price_currency": fields.get("price_currency", ""),  # ISO 4217, e.g. "THB"
         "city": fields.get("city") or source.get("city", ""),
+        "country": (fields.get("country") or "").upper(),  # ISO alpha-2, e.g. "SG"; dashboard filters by it
         "venue": fields.get("venue", ""),
         "start_date": fields.get("start_date", ""),
         "end_date": fields.get("end_date", ""),
@@ -90,24 +101,64 @@ def build_item(item_id: str, source: dict, link: str, snapshot: str, fields: dic
     }
 
 
+_fx_rates: dict | None = None
+
+
+def _budget_rates() -> dict:
+    """Units of each currency per 1 BUDGET_CURRENCY, fetched once per run; {} if the rate service is down."""
+    global _fx_rates
+    if _fx_rates is None:
+        try:
+            r = HTTP.get(FX_URL, params={"base": BUDGET_CURRENCY}, timeout=15)
+            r.raise_for_status()
+            _fx_rates = {**r.json()["rates"], BUDGET_CURRENCY: 1.0}
+        except Exception as e:
+            print(f"  ! exchange rates unavailable ({type(e).__name__}); price filter skipped this run")
+            _fx_rates = {}
+    return _fx_rates
+
+
+def out_of_area(item: dict) -> bool:
+    """True for an event in a country outside EVENT_COUNTRIES, e.g. a flea market in France."""
+    return item["kind"] == "event" and bool(item.get("country")) and item["country"] not in EVENT_COUNTRIES
+
+
+def over_budget(item: dict) -> bool:
+    """True for a drop whose price converts to more than MAX_DROP_PRICE, e.g. 990 EUR ≈ 1,390 SGD -> True."""
+    rate = _budget_rates().get((item.get("price_currency") or "").upper())
+    return item["kind"] == "drop" and bool(item.get("price_value")) and bool(rate) \
+        and item["price_value"] / rate > MAX_DROP_PRICE
+
+
 def seen_only(item_id: str) -> dict:
     """Marks an ID as handled without showing it, e.g. a shop's older products on its first run,
     so they never surface later as 'new'. run.py treats kind 'other' as record-but-hide."""
     return {"id": item_id, "kind": "other", "captured_at": now_iso()}
 
 
-def html_to_text(html: str) -> str:
+def html_to_text(html: str, with_images: bool = False) -> str:
     soup = BeautifulSoup(html, "html.parser")
     for tag in soup(["script", "style", "noscript", "svg", "nav", "footer"]):
         tag.decompose()
     # Keep link targets inline so the LLM can return per-item source URLs.
     for a in soup.find_all("a", href=True):
         a.append(f" <{a['href']}>")
+    if with_images:  # and photo URLs, so it can pick each item's picture, e.g. "[image /cdn/teak-chair.jpg]".
+        # Lazy-loading shops keep the real URL in data-src, often on a wrapper div around a placeholder <img>.
+        for el in soup.find_all(lambda t: t.name == "img" or t.has_attr("data-src")):
+            src = el.get("data-src") or (el.get("src") if el.name == "img" else "") or ""
+            is_photo = src and not src.startswith("data:") and not re.search(r"\.(gif|svg)(\?|$)", src)  # skip spacers/icons
+            marker = f"\n[image {src}]\n" if is_photo else ""
+            if el.name == "img":
+                el.replace_with(marker)
+            else:
+                el.insert(0, marker)
     return re.sub(r"\n\s*\n+", "\n", soup.get_text("\n")).strip()
 
 
 def save_thumbnail(image_bytes: bytes, item_id: str, max_px: int = 480) -> str:
-    """Store a small JPEG copy (Instagram CDN links expire) and return its dashboard-relative path."""
+    """Store a small JPEG copy (Instagram CDN links expire; other sites may block hotlinking)
+    and return its dashboard-relative path."""
     IMG_DIR.mkdir(parents=True, exist_ok=True)
     img = Image.open(io.BytesIO(image_bytes)).convert("RGB")
     img.thumbnail((max_px, max_px))
