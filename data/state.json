@@ -922,42 +922,67 @@
   "fbcca361f603": "2026-12-13T07:33:53+00:00",
   "635546cb14d1": "2026-12-13T07:33:53+00:00",
   "8a3cc2ac7663": "2026-12-13T07:33:53+00:00",
-  "e49938eb94e8": "2026-12-13T07:41:09+00:00"
+  "e49938eb94e8": "2026-12-13T07:41:09+00:00",
+  "e8902cf5e599": "2026-12-13T13:38:42+00:00",
+  "202b91b96822": "2026-12-13T13:38:43+00:00",
+  "9cb8f5ae069e": "2026-12-13T13:38:44+00:00",
+  "d56ce07f9b70": "2026-12-13T13:38:45+00:00",
+  "8583e839a6ed": "2026-12-13T13:38:46+00:00",
+  "ad2354d20cf4": "2026-12-13T13:38:47+00:00",
+  "bbf2edfe2d8f": "2026-12-13T13:38:48+00:00",
+  "5af15f486c22": "2026-12-13T13:38:49+00:00",
+  "996e7cec3806": "2026-12-13T13:38:50+00:00",
+  "2501947f7135": "2026-12-13T13:38:50+00:00",
+  "04c1c592fd57": "2026-12-13T13:38:51+00:00",
+  "3c5d35a8b6c8": "2026-12-13T13:38:52+00:00",
+  "c49b5833371a": "2026-12-13T13:38:53+00:00",
+  "61bc21fd44fc": "2026-12-13T13:38:54+00:00",
+  "baffacd4e922": "2026-12-13T13:38:55+00:00",
+  "0890ecf3b939": "2026-12-13T13:38:56+00:00",
+  "0bc1fdad08cf": "2026-12-13T13:38:57+00:00",
+  "fc8c07f28792": "2026-12-13T13:38:58+00:00",
+  "1c977b758da4": "2026-12-13T13:38:59+00:00",
+  "f873f1936423": "2026-12-13T13:39:00+00:00",
+  "56d698a9f3b4": "2026-12-13T13:39:01+00:00"
  },
  "sources": {
   "475056dec9f6": {
    "mode": "page",
-   "last_ok": "2026-12-13T07:43:17+00:00",
+   "last_ok": "2026-12-13T13:37:40+00:00",
    "last_error": null,
    "sold_out": [],
-   "page_hash": "417b3fbbc207bf15b3b513f92f4006067bf3ef70"
+   "page_hash": "417b3fbbc207bf15b3b513f92f4006067bf3ef70",
+   "fail_count": 0
   },
   "2898f0dde304": {
    "mode": "page",
-   "last_ok": "2026-12-13T07:43:17+00:00",
+   "last_ok": "2026-12-13T13:37:41+00:00",
    "last_error": null,
    "sold_out": [],
-   "page_hash": "e69e84fb4c313727fe33e0ff1168d8bcc2e5d113"
+   "page_hash": "e69e84fb4c313727fe33e0ff1168d8bcc2e5d113",
+   "fail_count": 0
   },
   "c41464d3eb2b": {
    "mode": "page",
-   "last_ok": "2026-12-13T07:43:18+00:00",
-   "last_error": null
+   "last_ok": "2026-12-13T13:37:44+00:00",
+   "last_error": null,
+   "fail_count": 0
   },
   "eaf98306de4f": {
    "mode": "page",
-   "last_ok": "2026-12-13T07:43:18+00:00",
+   "last_ok": "2026-12-13T13:37:44+00:00",
    "last_error": null,
    "sold_out": [],
-   "page_hash": "0db0b223ba4bbf73cbdb31cc594158881e84761f"
+   "page_hash": "0db0b223ba4bbf73cbdb31cc594158881e84761f",
+   "fail_count": 0
   },
   "2648fb133236": {
    "mode": "page",
-   "last_ok": "2026-12-13T07:41:08+00:00",
-   "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://www.fleamapket.com/",
+   "last_ok": "2026-12-13T13:37:44+00:00",
+   "last_error": null,
    "sold_out": [],
    "page_hash": "3e41516ac121f84aa5245b29515e65cda22eab13",
-   "fail_count": 1
+   "fail_count": 0
   },
   "cd522208f00b": {
    "mode": "shopify",
@@ -965,7 +990,7 @@
     "currency": "AUD",
     "country": "AU"
    },
-   "last_ok": "2026-12-13T07:43:19+00:00",
+   "last_ok": "2026-12-13T13:37:45+00:00",
    "last_error": null,
    "sold_out": [
     "554b89bf1e58",
@@ -979,7 +1004,8 @@
     "4ca0ff6b95c8",
     "540f5319e6cc",
     "cd2a1cc5112e"
-   ]
+   ],
+   "fail_count": 0
   },
   "909b232af531": {
    "mode": "shopify",
@@ -987,9 +1013,10 @@
     "currency": "AUD",
     "country": "AU"
    },
-   "last_ok": "2026-12-13T07:43:19+00:00",
+   "last_ok": "2026-12-13T13:37:45+00:00",
    "last_error": null,
    "sold_out": [
+    "e49938eb94e8",
     "5a23af2cbe14",
     "2bd2f89d5017",
     "51be3694e545",
@@ -1039,7 +1066,8 @@
     "74c0118ab8e7",
     "18eca1dfc9ea",
     "98e3c73eccd3"
-   ]
+   ],
+   "fail_count": 0
   },
   "2957a1a1a3ab": {
    "mode": "shopify",
@@ -1047,7 +1075,7 @@
     "currency": "CAD",
     "country": "CA"
    },
-   "last_ok": "2026-12-13T07:43:19+00:00",
+   "last_ok": "2026-12-13T13:37:45+00:00",
    "last_error": null,
    "sold_out": [
     "226198a5d71f",
@@ -1089,7 +1117,8 @@
     "e83920b8c226",
     "21427a37c87d",
     "d1b59395a1a8"
-   ]
+   ],
+   "fail_count": 0
   },
   "d2ba0d35b277": {
    "mode": "shopify",
@@ -1097,7 +1126,7 @@
     "currency": "EUR",
     "country": "NL"
    },
-   "last_ok": "2026-12-13T07:43:19+00:00",
+   "last_ok": "2026-12-13T13:37:46+00:00",
    "last_error": null,
    "sold_out": [
     "4f63e25cf58e",
@@ -1130,7 +1159,8 @@
     "fd225ba7666b",
     "1bc4f231d1df",
     "fc4d0f72ff41"
-   ]
+   ],
+   "fail_count": 0
   },
   "1ec840367fa1": {
    "mode": "shopify",
@@ -1138,7 +1168,7 @@
     "currency": "EUR",
     "country": "DE"
    },
-   "last_ok": "2026-12-13T07:43:20+00:00",
+   "last_ok": "2026-12-13T13:37:46+00:00",
    "last_error": null,
    "sold_out": [
     "09217274219f",
@@ -1174,7 +1204,8 @@
     "e11c418ccb7e",
     "e2d40a3eaaa8",
     "f7a0df3e3d64"
-   ]
+   ],
+   "fail_count": 0
   },
   "d2753be07806": {
    "mode": "shopify",
@@ -1182,7 +1213,7 @@
     "currency": "USD",
     "country": "SG"
    },
-   "last_ok": "2026-12-13T07:43:20+00:00",
+   "last_ok": "2026-12-13T13:37:46+00:00",
    "last_error": null,
    "sold_out": [
     "2a93ed04c083",
@@ -1209,7 +1240,8 @@
     "0a0d8e0c23a2",
     "0a0fc665ebb5",
     "d260af13d0ba"
-   ]
+   ],
+   "fail_count": 0
   },
   "ef6a45f91e38": {
    "mode": "shopify",
@@ -1217,7 +1249,7 @@
     "currency": "USD",
     "country": "US"
    },
-   "last_ok": "2026-12-13T07:43:21+00:00",
+   "last_ok": "2026-12-13T13:37:47+00:00",
    "last_error": null,
    "sold_out": [
     "090e8206e384",
@@ -1240,7 +1272,8 @@
     "25fd495651c5",
     "7ba643a46820",
     "282942286ddf"
-   ]
+   ],
+   "fail_count": 0
   },
   "c54ad4e678a7": {
    "mode": "shopify",
@@ -1248,7 +1281,7 @@
     "currency": "USD",
     "country": "JP"
    },
-   "last_ok": "2026-12-13T07:43:21+00:00",
+   "last_ok": "2026-12-13T13:37:47+00:00",
    "last_error": null,
    "sold_out": [
     "59ff9e62b009",
@@ -1288,7 +1321,8 @@
     "dfe4b3d5c207",
     "067188b00ad2",
     "4de0e1822d67"
-   ]
+   ],
+   "fail_count": 0
   },
   "26ba9bb9b176": {
    "mode": "shopify",
@@ -1296,7 +1330,7 @@
     "currency": "SGD",
     "country": "SG"
    },
-   "last_ok": "2026-12-13T07:43:21+00:00",
+   "last_ok": "2026-12-13T13:37:47+00:00",
    "last_error": null,
    "sold_out": [
     "1d6e318ea8af",
@@ -1322,26 +1356,8 @@
     "051936f3af74",
     "f44f979c441c",
     "04d5ea6a209c"
-   ]
-  },
-  "aae0f542adeb": {
-   "mode": "shopify",
-   "shop": {
-    "currency": "SGD",
-    "country": "SG"
-   },
-   "last_ok": "2026-12-13T07:43:21+00:00",
-   "last_error": null,
-   "sold_out": [
-    "3ed5944a767b",
-    "e8b141b7aa29",
-    "53e97d027d8d",
-    "2153e1cd84e6",
-    "8caad9cc33dd",
-    "1a53547208d2",
-    "ce653ef4251e",
-    "550636b4f7ff"
-   ]
+   ],
+   "fail_count": 0
   },
   "6e38719bddbe": {
    "mode": "shopify",
@@ -1349,7 +1365,7 @@
     "currency": "SGD",
     "country": "SG"
    },
-   "last_ok": "2026-12-13T07:43:21+00:00",
+   "last_ok": "2026-12-13T13:37:48+00:00",
    "last_error": null,
    "sold_out": [
     "504743848ea1",
@@ -1361,7 +1377,8 @@
     "5dadee569629",
     "2d4b6b5662de",
     "6c94834beb49"
-   ]
+   ],
+   "fail_count": 0
   },
   "2d895cb5675b": {
    "mode": "shopify",
@@ -1369,7 +1386,7 @@
     "currency": "USD",
     "country": "US"
    },
-   "last_ok": "2026-12-13T07:43:21+00:00",
+   "last_ok": "2026-12-13T13:37:48+00:00",
    "last_error": null,
    "sold_out": [
     "934be9cdee39",
@@ -1391,7 +1408,8 @@
     "42974255458c",
     "c0d3085bf500",
     "f0aa73a72948"
-   ]
+   ],
+   "fail_count": 0
   },
   "8972a2f3b292": {
    "mode": "shopify",
@@ -1399,7 +1417,7 @@
     "currency": "MYR",
     "country": "MY"
    },
-   "last_ok": "2026-12-13T07:43:22+00:00",
+   "last_ok": "2026-12-13T13:37:48+00:00",
    "last_error": null,
    "sold_out": [
     "bdf01e7c34ce",
@@ -1421,7 +1439,8 @@
     "2f6cff36f9b1",
     "6e9f13f6af9c",
     "3333aaf08e2a"
-   ]
+   ],
+   "fail_count": 0
   },
   "62ff6c46cf51": {
    "mode": "shopify",
@@ -1429,7 +1448,7 @@
     "currency": "SGD",
     "country": "SG"
    },
-   "last_ok": "2026-12-13T07:43:22+00:00",
+   "last_ok": "2026-12-13T13:37:48+00:00",
    "last_error": null,
    "sold_out": [
     "8212231480c4",
@@ -1480,7 +1499,8 @@
     "a3069bdf460f",
     "e9b00c96053b",
     "831543d98fde"
-   ]
+   ],
+   "fail_count": 0
   },
   "2079a8008395": {
    "mode": "shopify",
@@ -1488,7 +1508,7 @@
     "currency": "JPY",
     "country": "JP"
    },
-   "last_ok": "2026-12-13T07:43:22+00:00",
+   "last_ok": "2026-12-13T13:37:49+00:00",
    "last_error": null,
    "sold_out": [
     "f2d328a26db0",
@@ -1541,7 +1561,8 @@
     "010cbf2831fe",
     "07ea4d57e1a2",
     "baf59e6cd435"
-   ]
+   ],
+   "fail_count": 0
   },
   "09330f56abf6": {
    "mode": "shopify",
@@ -1549,20 +1570,22 @@
     "currency": "GBP",
     "country": "GB"
    },
-   "last_ok": "2026-12-13T07:43:22+00:00",
+   "last_ok": "2026-12-13T13:37:49+00:00",
    "last_error": null,
-   "sold_out": []
+   "sold_out": [],
+   "fail_count": 0
   },
   "15cde35e0923": {
    "mode": "page",
-   "last_ok": "2026-12-13T07:43:22+00:00",
+   "last_ok": "2026-12-13T13:37:49+00:00",
    "last_error": null,
    "sold_out": [],
-   "page_hash": "e244661e1ead657cb838d7590c6ba3b85bd23aae"
+   "page_hash": "e244661e1ead657cb838d7590c6ba3b85bd23aae",
+   "fail_count": 0
   },
   "eb12019317c5": {
    "mode": "page",
-   "last_ok": "2026-12-13T07:43:23+00:00",
+   "last_ok": "2026-12-13T13:37:50+00:00",
    "last_error": null,
    "sold_out": [
     "18c493ba0e0f",
@@ -1578,7 +1601,8 @@
     "49ed26d5de6a",
     "3ae33e74a322"
    ],
-   "page_hash": "9456debd2d25ada2908a0e30509ea5defa8037ed"
+   "page_hash": "9456debd2d25ada2908a0e30509ea5defa8037ed",
+   "fail_count": 0
   },
   "81029dcadf18": {
    "mode": "shopify",
@@ -1586,7 +1610,7 @@
     "currency": "SGD",
     "country": "SG"
    },
-   "last_ok": "2026-12-13T07:43:24+00:00",
+   "last_ok": "2026-12-13T13:37:51+00:00",
    "last_error": null,
    "sold_out": [
     "22a79ace3b83",
@@ -1603,49 +1627,56 @@
     "46b896a06391",
     "29e3226faf37",
     "8fcd6a3d13da",
+    "a1205084455e",
     "9554d3b68058",
     "5d5c9fdda9d5",
     "25a84be411b4"
-   ]
+   ],
+   "fail_count": 0
   },
   "e17751c70bb2": {
    "mode": "page",
-   "last_ok": "2026-12-13T07:43:29+00:00",
+   "last_ok": "2026-12-13T13:37:54+00:00",
    "last_error": null,
    "sold_out": [],
-   "page_hash": "ef6bf789fec2e660fabc039769a19184da746ddd"
+   "page_hash": "ef6bf789fec2e660fabc039769a19184da746ddd",
+   "fail_count": 0
   },
   "b644c69de38f": {
    "mode": "page",
-   "last_ok": "2026-12-13T07:43:29+00:00",
+   "last_ok": "2026-12-13T13:37:55+00:00",
    "last_error": null,
    "sold_out": [],
-   "page_hash": "64f6a3fff2041ea9b3b5bb0b7d118a17de7aa10b"
+   "page_hash": "64f6a3fff2041ea9b3b5bb0b7d118a17de7aa10b",
+   "fail_count": 0
   },
   "757de484534b": {
    "mode": "page",
-   "last_ok": "2026-12-13T07:43:29+00:00",
+   "last_ok": "2026-12-13T13:37:55+00:00",
    "last_error": null,
    "sold_out": [],
-   "page_hash": "3c397122638f27bf6f7dbade20f980406cec72b1"
+   "page_hash": "3c397122638f27bf6f7dbade20f980406cec72b1",
+   "fail_count": 0
   },
   "4aa0ce0d79ad": {
    "mode": "page",
-   "last_ok": "2026-12-13T07:43:29+00:00",
+   "last_ok": "2026-12-13T13:37:55+00:00",
    "last_error": null,
    "sold_out": [],
-   "page_hash": "8f59c903bf9f9942c4279341d0b634f32ac94901"
+   "page_hash": "8f59c903bf9f9942c4279341d0b634f32ac94901",
+   "fail_count": 0
   },
   "1e4c612fd6e3": {
    "mode": "page",
-   "last_ok": "2026-12-13T07:43:32+00:00",
+   "last_ok": "2026-12-13T13:37:58+00:00",
    "last_error": null,
    "sold_out": [],
-   "page_hash": "c8bd4bdec86351bae484f93b67679fda058221d7"
+   "page_hash": "c8bd4bdec86351bae484f93b67679fda058221d7",
+   "fail_count": 0
   },
   "789e4033dfef": {
    "mode": "page",
-   "last_ok": "2026-12-13T07:43:32+00:00",
+   "last_ok": "2026-12-13T13:37:58+00:00",
    "last_error": null,
    "sold_out": [
     "592ccf90c052",
@@ -1654,11 +1685,12 @@
     "a3ce760bf9a9",
     "9ce0b6ba824c"
    ],
-   "page_hash": "d3929936cf8e498d50b18f79ecaaa65c7ab93625"
+   "page_hash": "d3929936cf8e498d50b18f79ecaaa65c7ab93625",
+   "fail_count": 0
   },
   "95412679ee32": {
    "mode": "page",
-   "last_ok": "2026-12-13T07:43:32+00:00",
+   "last_ok": "2026-12-13T13:37:58+00:00",
    "last_error": null,
    "sold_out": [
     "ecfc8b70cf97",
@@ -1666,15 +1698,28 @@
     "d140190feb09",
     "2a4ea6e35612"
    ],
-   "page_hash": "010359df0d13d8d27045bc178c10ba178e89cb6b"
+   "page_hash": "010359df0d13d8d27045bc178c10ba178e89cb6b",
+   "fail_count": 0
   },
   "55702310b204": {
    "mode": "page",
-   "last_ok": "2026-12-13T07:41:20+00:00",
-   "last_error": "ConnectionError: HTTPSConnectionPool(host='kinetic.com.sg', port=443): Max retries exceeded with url: /heartwarestore/ (Caused by NewConnectionError(\"HTTPSConnection(host='kinetic.com.sg', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+   "last_ok": "2026-12-13T13:37:58+00:00",
+   "last_error": null,
    "sold_out": [],
    "page_hash": "c520562201fa1211d633b996377948daea2c4731",
-   "fail_count": 1
+   "fail_count": 0
+  },
+  "5670a820a7fe": {
+   "mode": "page",
+   "sold_out": [
+    "3722d0a24570",
+    "d080388efe42",
+    "71d7ca490bec"
+   ],
+   "page_hash": "8cfc819fc2342a220bc04f7405c7fd2d81a6ee6a",
+   "last_ok": "2026-12-13T13:39:01+00:00",
+   "last_error": null,
+   "fail_count": 0
   }
  }
 }
