@@ -29,7 +29,7 @@ baseline: those items appear on the dashboard but don't trigger alerts.
    | `TELEGRAM_BOT_TOKEN` | Message @BotFather on Telegram, send `/newbot`, and copy the token |
    | `TELEGRAM_CHAT_ID` | Send your bot any message, open `https://api.telegram.org/bot<TOKEN>/getUpdates`, and copy `chat.id` |
 4. **Dashboard editing.** Create a fine-grained token at github.com/settings/personal-access-tokens, limited to this repo
-   only, with *Contents: Read & write* and *Actions: Read & write*. Paste it into Dashboard → Sources → Settings.
+   only, with *Contents: Read & write* and *Actions: Read & write*. Paste it into the dashboard's Settings tab.
    The token is stored only in that browser.
 5. **First run.** Go to Actions → refresh → Run workflow, or press **Refresh now** on the dashboard.
 6. **Instagram (on the Mac).** Make the burner the active account on instagram.com in Chrome, quit Chrome, send your
