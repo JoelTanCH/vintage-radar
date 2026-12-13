@@ -162,7 +162,7 @@ const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt
 // Links come from scraped pages/posts. Only allow http(s), so a "javascript:" link planted
 // on a source page can't run in this page and read the GitHub token from localStorage.
 const safeUrl = u => /^https?:\/\//i.test(String(u ?? "").trim()) ? esc(u) : "#";
-const state = { items: [], sourceStatus: {}, sources: [], sourcesSha: null, tab: "all", country: "", newOnly: false };
+const state = { items: [], allItems: [], sourceStatus: {}, sources: [], sourcesSha: null, tab: "all", country: "", newOnly: false };
 // e.g. money(642.4, "SGD") -> "SGD 642"
 const money = (n, cur) => { try { return new Intl.NumberFormat("en", { style: "currency", currency: cur, maximumFractionDigits: 0 }).format(n); }
   catch { return `${cur} ${Math.round(n)}`; } };
@@ -212,12 +212,20 @@ async function loadItems() {
     const r = await fetch(`data/${f}?t=${Date.now()}`);
     return r.ok ? r.json() : {};
   }));
-  state.items = files.flatMap(d => d.items || []).sort((a, b) => b.captured_at.localeCompare(a.captured_at));
+  state.allItems = files.flatMap(d => d.items || []).sort((a, b) => b.captured_at.localeCompare(a.captured_at));
   state.sourceStatus = Object.assign({}, ...files.map(d => d.source_status || {}));
   state.compareCurrency = files.map(d => d.compare_currency).find(Boolean) || "";
-  setupPriceSlider();
   const updated = files.map(d => d.updated_at).filter(Boolean).sort().pop();
   $("#updated").textContent = updated ? `Updated ${ago(updated)}` : "No data yet";
+}
+
+// The scraper deletes a removed/switched-off source's items only on its next run (up to 4h later),
+// so the page hides them at once, e.g. delete "Stacked Store" -> its drops disappear immediately.
+const sourceId = s => `${s.type.trim().toLowerCase()}|${s.target.trim().toLowerCase()}`;  // as in sourceKey()
+function applyLiveSources() {
+  const live = new Set(state.sources.filter(s => s.enabled !== false).map(sourceId));
+  state.items = state.sources.length ? state.allItems.filter(i => live.has(sourceId(i.source))) : state.allItems;
+  setupPriceSlider(); renderFilters();
 }
 
 async function loadSources() {
@@ -239,7 +247,8 @@ async function saveSources(message) {
   const res = await gh.call("/contents/docs/sources.json", { method: "PUT", body: JSON.stringify({
     message, sha: state.sourcesSha, content: btoa(String.fromCharCode(...new TextEncoder().encode(body))) }) });
   state.sourcesSha = res.content.sha;
-  toast("Saved. It applies from the next refresh.");
+  applyLiveSources();
+  toast("Saved. New sources are checked on the next refresh.");
   return true;
 }
 
@@ -478,7 +487,7 @@ $("#runNow").addEventListener("click", async e => {
   setTimeout(() => e.target.disabled = false, 30000);
 });
 
-async function refresh() { await loadItems(); renderFilters(); if (!["sources", "settings"].includes(state.tab)) renderFeed(); }
+async function refresh() { await Promise.all([loadItems(), loadSources()]); applyLiveSources(); if (!["sources", "settings"].includes(state.tab)) renderFeed(); }
 refresh();
 setInterval(refresh, 10 * 60 * 1000);  // keep an open tab current
 </script>
