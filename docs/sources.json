@@ -281,14 +281,6 @@
    "enabled": true
   },
   {
-   "name": "Snug Woodwork",
-   "type": "website",
-   "target": "https://www.snugwoodwork.com",
-   "city": "",
-   "alert": true,
-   "enabled": true
-  },
-  {
    "name": "@theneevintage.store",
    "type": "instagram",
    "target": "theneevintage.store",
