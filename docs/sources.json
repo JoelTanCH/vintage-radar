@@ -174,7 +174,7 @@
    "target": "https://albusart.com",
    "city": "Singapore",
    "alert": true,
-   "enabled": true
+   "enabled": false
   },
   {
    "name": "Vintagerie Jaffa",

@@ -42,6 +42,7 @@ ITEM_SCHEMA = {
 
 RULES = """You extract vintage-shopping info for a buyer tracking Bangkok, Singapore and Japan.
 - kind "drop": new vintage items/stock released or listed for sale (clothing, accessories, furniture, collectibles).
+  Classes, workshops, camps, gift cards and other services are kind "other".
 - kind "event": a vintage fair, flea market, pop-up, swap or market with a date.
 - kind "other": anything else (memes, reposts, general promos without a date or item).
 - Use "" for unknown fields. Never invent dates, prices or venues; only use what the source states.

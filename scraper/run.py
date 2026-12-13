@@ -4,8 +4,8 @@ GitHub Actions runs `--only website`; the Mac runs `--only instagram` (see scrip
 import argparse
 from datetime import date, datetime, timedelta, timezone
 
-from common import (DROP_RETENTION_DAYS, EVENT_COUNTRIES, EVENT_GRACE_DAYS, IMG_DIR, SCOPE_FILES, SOURCES_PATH, items_path,
-                    load_json, now_iso, out_of_area, over_budget, save_json, source_key, state_path)
+from common import (DROP_RETENTION_DAYS, EVENT_GRACE_DAYS, IMG_DIR, SCOPE_FILES, SOURCES_PATH, items_path,
+                    filtered_out, load_json, now_iso, save_json, source_key, state_path)
 from fetch_instagram import (MIN_RECHECK_HOURS, PROFILES_PER_RUN, InstagramBlocked, fetch_instagram,
                              make_loader)
 from fetch_website import fetch_website
@@ -25,9 +25,10 @@ def _is_expired(item: dict, today: date) -> bool:
     return captured < today - timedelta(days=DROP_RETENTION_DAYS)
 
 
-def _prune(items: list[dict], state: dict, scope: str) -> list[dict]:
+def _prune(items: list[dict], state: dict, scope: str, live_targets: set) -> list[dict]:
+    """live_targets: targets of enabled sources; items from switched-off or deleted sources leave the dashboard."""
     today = date.today()
-    kept = [i for i in items if not (_is_expired(i, today) or over_budget(i) or out_of_area(i))]
+    kept = [i for i in items if i["source"]["target"] in live_targets and not (_is_expired(i, today) or filtered_out(i))]
     # Thumbnails are shared by all scopes, so only delete images no scope's items still use.
     others = [i for other in SCOPE_FILES if other != scope for i in load_json(items_path(other), {"items": []})["items"]]
     live_images = {i["image"].split("/")[-1] for i in kept + others if i["image"].startswith("img/")}
@@ -42,6 +43,7 @@ def _prune(items: list[dict], state: dict, scope: str) -> list[dict]:
 def run_scope(scope: str) -> None:
     all_sources = [s for s in load_json(SOURCES_PATH, {"sources": []})["sources"] if s["type"] == scope]
     sources = [s for s in all_sources if s.get("enabled", True)]
+    enabled_targets = {s["target"] for s in sources}  # before `sources` narrows to this run's due profiles
     store = load_json(items_path(scope), {"items": [], "source_status": {}})
     state = load_json(state_path(scope), {"seen": {}, "sources": {}})
     # Drop bookkeeping for deleted sources (and other scopes' leftovers) so the dashboard shows no stale status.
@@ -92,16 +94,16 @@ def run_scope(scope: str) -> None:
         for item in found:
             state["seen"][item["id"]] = item["captured_at"]
             seen.add(item["id"])
-            if item["kind"] == "other" or over_budget(item) or out_of_area(item):  # seen, so never comes back
+            if item["kind"] == "other" or filtered_out(item):  # recorded as seen, so it never comes back
                 continue
             store["items"].append(item)
             if not first_run and source.get("alert", True):
                 to_alert.append(item)
-        pricey, away = sum(map(over_budget, found)), sum(map(out_of_area, found))
-        print(f"  {len([i for i in found if i['kind'] != 'other']) - pricey - away} new"
-              + (f", {pricey} over budget" if pricey else "") + (f", {away} events outside {'/'.join(sorted(EVENT_COUNTRIES))}" if away else ""))
+        dropped = sum(map(filtered_out, found))
+        print(f"  {len([i for i in found if i['kind'] != 'other']) - dropped} new"
+              + (f", {dropped} filtered out (over budget, out of area or not an item)" if dropped else ""))
 
-    store["items"] = sorted(_prune(store["items"], state, scope), key=lambda i: i["captured_at"], reverse=True)
+    store["items"] = sorted(_prune(store["items"], state, scope, enabled_targets), key=lambda i: i["captured_at"], reverse=True)
     store["source_status"] = {k: {f: v.get(f) for f in ("last_ok", "last_error", "mode")}
                               for k, v in state["sources"].items()}
     store["updated_at"] = now_iso()

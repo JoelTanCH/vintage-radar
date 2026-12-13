@@ -42,6 +42,9 @@ FX_URL = "https://api.frankfurter.dev/v1/latest"   # free daily ECB rates, no ke
 # Events elsewhere are dropped (can't attend a market in France); drops from overseas shops stay, as they ship.
 # Countries are ISO 3166-1 alpha-2, e.g. an event in Saint-Ouen -> "FR" -> dropped; unknown country "" -> kept.
 EVENT_COUNTRIES = {"TH", "SG", "JP"}
+# Shops also sell things that aren't items, e.g. AEAE's "Terrarium Workshop", Albus Art's "Jewelry Design Camp".
+NON_ITEM = re.compile(r"\b(workshops?|class(es)?|camps?|courses?|program(me)?s?|gift ?cards?|vouchers?|lessons?|"
+                      r"trials?|memberships?)\b", re.I)
 
 HTTP = requests.Session()
 HTTP.headers["User-Agent"] = (
@@ -121,6 +124,16 @@ def _budget_rates() -> dict:
 def out_of_area(item: dict) -> bool:
     """True for an event in a country outside EVENT_COUNTRIES, e.g. a flea market in France."""
     return item["kind"] == "event" and bool(item.get("country")) and item["country"] not in EVENT_COUNTRIES
+
+
+def not_an_item(item: dict) -> bool:
+    """True for a 'drop' that's really a class/workshop/gift card, e.g. "1-Day Fashion Camp"."""
+    return item["kind"] == "drop" and bool(NON_ITEM.search(item.get("title", "")))
+
+
+def filtered_out(item: dict) -> bool:
+    """The one list of rules that keeps an item off the dashboard and out of alerts."""
+    return over_budget(item) or out_of_area(item) or not_an_item(item)
 
 
 def over_budget(item: dict) -> bool:

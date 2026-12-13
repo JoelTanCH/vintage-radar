@@ -55,6 +55,9 @@ Changes are committed to `docs/sources.json`, which is the single list that both
 - **Usage.** Extraction runs Claude Code (`claude -p`) with `claude-opus-5-5` at low effort, about one call per new Instagram post
   or changed web page, counted against your Claude subscription's usage limits (the Mac job uses your local Claude Code login). If runs start hitting those limits, set the
   `CLAUDE_MODEL` env var in the workflow to `claude-haiku-5-5`. The token from `claude setup-token` expires after a year.
+- **Filters** (`scraper/common.py` `filtered_out`). These are dropped: drops over `MAX_DROP_PRICE` (S$500, converted at daily ECB
+  rates), events outside `EVENT_COUNTRIES` (Thailand, Singapore, Japan), and "drops" that are classes, workshops or gift
+  cards. Switching off or deleting a source removes its items from the dashboard.
 - **Retention.** Drops stay on the dashboard for 60 days. Events disappear 7 days after they end (`scraper/common.py`).
 - **Local run:** `python -m venv .venv && .venv/bin/pip install -r requirements.txt && .venv/bin/python scraper/run.py`
   (set the same environment variables). Preview the dashboard with `python -m http.server -d docs`.
