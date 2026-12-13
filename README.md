@@ -42,7 +42,7 @@ Changes are committed to `docs/sources.json`, which is the single list that both
 
 ## Notes
 
-- **Instagram risk.** Only the burner account can get rate-limited or banned. Each run reads at most 6 posts per
+- **Instagram risk.** Only the burner account can get rate-limited or banned. Each run visits 6 profiles (the least recently checked), reads at most 6 posts per
   profile with pauses in between, and stops all Instagram fetching at the first block. Instagram sometimes challenges
   logins from GitHub's servers. If the Sources tab shows "Instagram blocked", run that part from your Mac instead:
   `python scraper/run.py --only instagram && git add -A && git commit -m ig && git push`.
