@@ -7,6 +7,8 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 import requests
+from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
 from bs4 import BeautifulSoup
 from PIL import Image
 
@@ -52,6 +54,12 @@ NON_ITEM = re.compile(r"\b(workshops?|class(es)?|camps?|courses?|program(me)?s?|
                       r"trials?|memberships?)\b", re.I)
 
 HTTP = requests.Session()
+# Ride out brief blips (dropped connections, 429/5xx) with a few spaced retries; 4xx like 403 are not retried.
+# e.g. "[Errno 101] Network is unreachable" on one GitHub run, fine on the next.
+HTTP.mount("https://", HTTPAdapter(max_retries=Retry(
+    total=3, backoff_factor=3, status_forcelist=(429, 500, 502, 503, 504),
+    allowed_methods={"GET", "HEAD"}, raise_on_status=False)))
+HTTP.mount("http://", HTTP.get_adapter("https://"))
 HTTP.headers["User-Agent"] = (
     "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
     "(KHTML, like Gecko) Chrome/131.0 Safari/537.36"

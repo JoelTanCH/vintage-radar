@@ -372,11 +372,18 @@ function renderFilters() {
 }
 
 // --- Sources ---
+// One failed check is usually a blip (site briefly down, runner network); warn only once it keeps failing.
+// e.g. failed 1 run in a row -> "✓ 4h ago · last check failed, retrying"; 3 in a row (~12h) -> "⚠ <error>".
+const FAILS_BEFORE_WARNING = 3;
+
 async function renderSources() {
   const rows = await Promise.all(state.sources.map(async (s, idx) => {
     const st = state.sourceStatus[await sourceKey(s)] || {};
-    const status = st.last_error ? `<span class="err">⚠ ${esc(st.last_error)}</span>`
-      : st.last_ok ? `<span class="ok">✓ ${ago(st.last_ok)}</span>${st.mode === "shopify" ? " · Shopify feed" : ""}` : `<span class="small">Not checked yet</span>`;
+    const failing = st.last_error && (st.fail_count ?? FAILS_BEFORE_WARNING) >= FAILS_BEFORE_WARNING;  // older data has no count
+    const status = failing || (st.last_error && !st.last_ok) ? `<span class="err">⚠ ${esc(st.last_error)}</span>`
+      : st.last_ok ? `<span class="ok">✓ ${ago(st.last_ok)}</span>${st.mode === "shopify" ? " · Shopify feed" : ""}`
+        + (st.last_error ? `<div class="small" title="${esc(st.last_error)}">last check failed, retrying</div>` : "")
+      : `<span class="small">Not checked yet</span>`;
     const href = s.type === "instagram" ? `https://www.instagram.com/${s.target.replace(/^@/, "")}/` : s.target;
     return `<tr>
       <td><b>${esc(s.name)}</b><div class="target"><a href="${safeUrl(href)}" target="_blank" rel="noopener noreferrer">${esc(s.type === "instagram" ? "@" + s.target.replace(/^@/, "") : s.target)}</a></div></td>

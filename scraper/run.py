@@ -68,14 +68,16 @@ def run_scope(scope: str) -> None:
                 found = fetch_instagram(loader, source, seen, first_run)
             else:
                 found = fetch_website(source, st, seen, first_run)
-            st.update(last_ok=now_iso(), last_error=None)
+            st.update(last_ok=now_iso(), last_error=None, fail_count=0)
         except InstagramBlocked as e:
             ig_blocked = True
             st["last_error"] = f"Instagram blocked/rate-limited: {e}"
+            st["fail_count"] = st.get("fail_count", 0) + 1
             print(f"  ! {st['last_error']} - skipping remaining Instagram sources this run")
             continue
         except Exception as e:  # one broken source must not stop the others
             st["last_error"] = f"{type(e).__name__}: {e}"[:300]
+            st["fail_count"] = st.get("fail_count", 0) + 1  # failed runs in a row; the dashboard warns at 3
             print(f"  ! {st['last_error']}")
             continue
 
@@ -97,7 +99,7 @@ def run_scope(scope: str) -> None:
     for item in store["items"]:  # refreshed each run at today's rate; the dashboard sorts and shows "≈ S$" by it
         item["price_compare"] = budget_price(item)
     store["compare_currency"] = BUDGET_CURRENCY
-    store["source_status"] = {k: {f: v.get(f) for f in ("last_ok", "last_error", "mode")}
+    store["source_status"] = {k: {f: v.get(f) for f in ("last_ok", "last_error", "fail_count", "mode")}
                               for k, v in state["sources"].items()}
     store["updated_at"] = now_iso()
     save_json(items_path(scope), store)

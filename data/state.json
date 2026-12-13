@@ -956,7 +956,8 @@
    "last_ok": "2026-12-13T07:41:08+00:00",
    "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://www.fleamapket.com/",
    "sold_out": [],
-   "page_hash": "3e41516ac121f84aa5245b29515e65cda22eab13"
+   "page_hash": "3e41516ac121f84aa5245b29515e65cda22eab13",
+   "fail_count": 1
   },
   "cd522208f00b": {
    "mode": "shopify",
@@ -1672,7 +1673,8 @@
    "last_ok": "2026-12-13T07:41:20+00:00",
    "last_error": "ConnectionError: HTTPSConnectionPool(host='kinetic.com.sg', port=443): Max retries exceeded with url: /heartwarestore/ (Caused by NewConnectionError(\"HTTPSConnection(host='kinetic.com.sg', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
    "sold_out": [],
-   "page_hash": "c520562201fa1211d633b996377948daea2c4731"
+   "page_hash": "c520562201fa1211d633b996377948daea2c4731",
+   "fail_count": 1
   }
  }
 }
