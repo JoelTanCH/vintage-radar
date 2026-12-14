@@ -22,6 +22,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: ${{ github.ref_name }}   # latest data, not the commit the run was requested at
           sparse-checkout: docs/data/items.json
           sparse-checkout-cone-mode: false
       - id: age
@@ -42,6 +43,10 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+        with:
+          # Latest data, not the commit the run was requested at: a run queued behind another must see what that one
+          # stored, or it re-finds (and re-alerts) the same new items.
+          ref: ${{ github.ref_name }}
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"

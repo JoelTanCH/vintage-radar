@@ -14,18 +14,46 @@ from extract import extract_post
 
 # Pacing that holds as profiles are added/removed. The daily visit budget is fixed (that's what Instagram notices);
 # profiles are checked round-robin, least recently checked first, and never more often than MIN_RECHECK_HOURS.
-# With a run every 40 min (the Mac job, scripts/install_instagram_mac.sh) the budget is 36 visits a day, so:
+# With a run every 40 min (the Mac job, scripts/install_instagram_mac.sh), minus QUIET_HOURS, the budget is
+# ~25 visits a day (if the Mac is awake all day), so:
 #   10 profiles -> each checked every 12h (most runs find nothing due and make no Instagram request)
-#   32 profiles -> each checked about every 21h;  72 profiles -> about every 2 days
+#   32 profiles -> each checked about every 31h;  72 profiles -> about every 3 days
 PROFILES_PER_RUN = 1
 MIN_RECHECK_HOURS = 12
 POSTS_PER_PROFILE = 6
 FIRST_RUN_POSTS = 3
 PAUSE_BETWEEN_PROFILES_S = (8, 20)
+# Account safety: act like a person, and back right off when Instagram pushes back (repeat hits after a
+# warning are what get accounts flagged). Read-only always: never likes, follows or messages.
+QUIET_HOURS = range(1, 8)          # Mac local time: no checks 1:00-7:59, e.g. a 3am run does nothing
+START_JITTER_S = (0, 600)          # random 0-10 min wait before a check, so runs aren't exactly 40 min apart
+COOLDOWN_HOURS = (24, 48, 96)      # pause after pushback: 1st time 1 day, 2nd in a row 2 days, then 4 days
 
 
 class InstagramBlocked(Exception):
     pass
+
+
+def pause_reason(state: dict) -> str | None:
+    """Why Instagram must not be touched this run, if at all. state["ig_pause"] e.g. {"until": iso, "strikes": 2}."""
+    until = state.get("ig_pause", {}).get("until", "")
+    if until > datetime.now(timezone.utc).isoformat():
+        return f"cooling down after Instagram pushback until {until}"
+    if datetime.now().hour in QUIET_HOURS:
+        return "night-time rest"
+    return None
+
+
+def start_cooldown(state: dict) -> None:
+    pause = state.setdefault("ig_pause", {})
+    pause["strikes"] = pause.get("strikes", 0) + 1
+    hours = COOLDOWN_HOURS[min(pause["strikes"], len(COOLDOWN_HOURS)) - 1]
+    pause["until"] = (datetime.now(timezone.utc) + timedelta(hours=hours)).replace(microsecond=0).isoformat()
+    print(f"  Instagram paused for {hours}h (strike {pause['strikes']})")
+
+
+def is_rate_limit(error: Exception) -> bool:
+    return any(s in str(error).lower() for s in ("429", "rate", "wait a few minutes", "too many"))
 
 
 def make_loader() -> instaloader.Instaloader | None:
@@ -36,6 +64,7 @@ def make_loader() -> instaloader.Instaloader | None:
     if not (username and Path(session_file).exists()):
         print(f"Instagram not configured (IG_USERNAME unset or no session at {session_file}) - skipping")
         return None
+    time.sleep(random.uniform(*START_JITTER_S))  # once per run, before the first Instagram request
     loader = instaloader.Instaloader(quiet=True, download_pictures=False, download_videos=False,
                                      save_metadata=False, max_connection_attempts=1)
     loader.load_session_from_file(username, session_file)

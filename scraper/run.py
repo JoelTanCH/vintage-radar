@@ -9,7 +9,7 @@ from common import (BUDGET_CURRENCY, IMG_DIR, budget_price, SCOPE_FILES, SOURCES
 import extract
 from extract import ClaudeLoginError
 from fetch_instagram import (MIN_RECHECK_HOURS, PROFILES_PER_RUN, InstagramBlocked, fetch_instagram,
-                             login_is_dead, make_loader)
+                             is_rate_limit, login_is_dead, make_loader, pause_reason, start_cooldown)
 from fetch_website import fetch_website
 from notify import report_problems, send_alerts
 
@@ -43,9 +43,11 @@ def run_scope(scope: str) -> None:
     recheck_before = (datetime.now(timezone.utc).replace(microsecond=0) - timedelta(hours=MIN_RECHECK_HOURS)).isoformat()
     profiles = [s for s in sources if s["type"] == "instagram"]
     due = sorted((s for s in profiles if last_ok(s) < recheck_before), key=last_ok)  # never checked ("") sorts first
-    instagram = due[:PROFILES_PER_RUN]
+    paused = pause_reason(state) if profiles else None
+    instagram = [] if paused else due[:PROFILES_PER_RUN]
     if profiles:
-        print(f"Instagram: {len(due)} of {len(profiles)} profiles due, checking {len(instagram)}")
+        print(f"Instagram: {len(due)} of {len(profiles)} profiles due, checking {len(instagram)}"
+              + (f" ({paused})" if paused else ""))
     sources = [s for s in sources if s["type"] != "instagram"] + instagram
     if not sources:  # e.g. every Instagram profile was checked < MIN_RECHECK_HOURS ago: no requests, no commit
         print(f"Done ({scope}): nothing due")
@@ -72,6 +74,7 @@ def run_scope(scope: str) -> None:
                     continue
                 found = fetch_instagram(loader, source, seen, first_run)
                 cleared.add("instagram_login")
+                state.pop("ig_pause", None)  # a clean check resets the cooldown ladder
             else:
                 found = fetch_website(source, st, seen, first_run)
             st.update(last_ok=now_iso(), last_error=None, fail_count=0)
@@ -83,7 +86,8 @@ def run_scope(scope: str) -> None:
             break
         except InstagramBlocked as e:
             ig_blocked = True
-            if login_is_dead(loader):
+            start_cooldown(state)
+            if not is_rate_limit(e) and login_is_dead(loader):  # no extra request while rate-limited
                 problems.add("instagram_login")
             st["last_error"] = f"Instagram blocked/rate-limited: {e}"
             st["fail_count"] = st.get("fail_count", 0) + 1
