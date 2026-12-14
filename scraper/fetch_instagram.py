@@ -28,6 +28,9 @@ PAUSE_BETWEEN_PROFILES_S = (8, 20)
 QUIET_HOURS = range(1, 8)          # Mac local time: no checks 1:00-7:59, e.g. a 3am run does nothing
 START_JITTER_S = (0, 600)          # random 0-10 min wait before a check, so runs aren't exactly 40 min apart
 COOLDOWN_HOURS = (24, 48, 96)      # pause after pushback: 1st time 1 day, 2nd in a row 2 days, then 4 days
+# Our own connection failing is not Instagram pushing back (no cooldown, no "log in again" alert), e.g.
+# "SSLError: self-signed certificate in certificate chain" behind Cloudflare WARP, or no Wi-Fi.
+NETWORK_FAILURES = ("SSLError", "NewConnectionError", "NameResolutionError", "ConnectTimeoutError", "ProxyError")
 
 
 class InstagramBlocked(Exception):
@@ -108,6 +111,8 @@ def fetch_instagram(loader: instaloader.Instaloader, source: dict, seen: set, fi
         print(f"  ! @{handle} not found")
     except (instaloader.exceptions.LoginRequiredException, instaloader.exceptions.AbortDownloadException,
             instaloader.exceptions.ConnectionException) as e:
+        if any(failure in str(e) for failure in NETWORK_FAILURES):
+            raise ConnectionError(str(e)) from e  # an ordinary source error in run.py
         raise InstagramBlocked(str(e)) from e
     time.sleep(random.uniform(*PAUSE_BETWEEN_PROFILES_S))
     return items

@@ -7,6 +7,14 @@ set -a; source ~/.config/vintage-radar/env; set +a   # Telegram + Claude + Insta
 export PATH="$HOME/.local/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin"
 echo "=== $(date '+%F %T')"
 git pull -q --rebase
+# Backup for GitHub's unreliable schedule (on 14 Dec it skipped 8 hourly triggers in a row): when the website data
+# is 4.5h+ old and no refresh is queued or running, start one, e.g. data from 09:00 -> refresh started at 13:30.
+if .venv/bin/python -c 'import datetime as d, json, sys
+age = d.datetime.now(d.timezone.utc) - d.datetime.fromisoformat(json.load(open("docs/data/items.json"))["updated_at"])
+sys.exit(age.total_seconds() < 4.5 * 3600)' && [[ $(gh run list -w refresh.yml -L 1 --json status -q '.[0].status') == completed ]]; then
+  echo "Website data is stale - starting the GitHub refresh"
+  gh workflow run refresh.yml || true
+fi
 .venv/bin/python scraper/run.py --only instagram
 git add docs/data docs/img data
 git diff --cached --quiet && exit 0

@@ -45,6 +45,10 @@ IG_USERNAME=$IG_USER
 CLAUDE_CONFIG_DIR=${CLAUDE_CONFIG_DIR:-$HOME/.claude}
 DASHBOARD_URL=https://$(git -C "$SRC" remote get-url origin | sed -E 's#.*github.com[:/]([^/]+)/([^/.]+).*#\1.github.io/\2#')/
 EOF
+# Networks that inspect HTTPS (e.g. Cloudflare WARP) need their certificate bundle, and launchd doesn't read ~/.zshrc
+for var in SSL_CERT_FILE REQUESTS_CA_BUNDLE NODE_EXTRA_CA_CERTS; do
+  if [[ -n ${(P)var} ]]; then echo "$var=${(P)var}" >> "$ENV_FILE"; fi
+done
 
 echo "5/5 Background job (every $((RUN_EVERY_S / 60)) min while the Mac is awake; catches up after sleep)"
 mkdir -p ~/Library/LaunchAgents
