@@ -2,7 +2,9 @@ name: refresh
 
 on:
   schedule:
-    - cron: "17 */4 * * *"   # every 4h at :17 (off the hour, when GitHub's scheduler is less busy)
+    # GitHub often drops scheduled runs (3 of ~15 fired in our first days), so ask hourly and let the `due`
+    # job keep real refreshes ~4h apart: a dropped trigger then costs ~1h instead of 4h.
+    - cron: "17 * * * *"
   workflow_dispatch:          # "Refresh now" button on the dashboard
 
 permissions:
@@ -13,7 +15,29 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  due:   # scheduled runs refresh only if the data is 3.5h+ old (e.g. 2h old -> skip); "Refresh now" always runs
+    runs-on: ubuntu-latest
+    outputs:
+      run: ${{ steps.age.outputs.run }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: docs/data/items.json
+          sparse-checkout-cone-mode: false
+      - id: age
+        run: |
+          python3 - >> "$GITHUB_OUTPUT" <<'PY'
+          import datetime as dt, json, os
+          updated = json.load(open("docs/data/items.json")).get("updated_at") or "2000-01-01T00:00:00+00:00"
+          age_h = (dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(updated)).total_seconds() / 3600
+          print(f"run={'true' if os.environ['EVENT'] != 'schedule' or age_h >= 3.5 else 'false'}")
+          PY
+        env:
+          EVENT: ${{ github.event_name }}
+
   refresh:
+    needs: due
+    if: needs.due.outputs.run == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -38,5 +62,9 @@ jobs:
           git add docs/data docs/img data
           git diff --cached --quiet && exit 0
           git commit -m "refresh $(date -u +%FT%TZ)"
-          git pull --rebase   # sources.json may have been edited from the dashboard mid-run
-          git push
+          # Someone else may push mid-run (dashboard edit, the Mac's Instagram job): rebase and retry.
+          for attempt in 1 2 3 4 5; do
+            git pull --rebase && git push && exit 0
+            sleep $((attempt * 5))
+          done
+          exit 1
