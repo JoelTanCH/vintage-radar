@@ -12,12 +12,16 @@
   },
   "0e6ab1d240fc": {
    "last_error": "Instagram blocked/rate-limited: Page request to https://www.instagram.com/studio.aynofa/: HTTPSConnectionPool(host='www.instagram.com', port=443): Max retries exceeded with url: /studio.aynofa/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1081)')))",
-   "fail_count": 1
+   "fail_count": 2
   },
   "eea4a44eb7ba": {},
   "ab5882975c42": {},
   "9cbe434dd042": {},
   "07aef000d465": {}
  },
- "problems": {}
+ "problems": {},
+ "ig_pause": {
+  "strikes": 1,
+  "until": "2026-12-15T07:23:01+00:00"
+ }
 }
