@@ -8,6 +8,7 @@ from html import escape
 
 from common import HTTP, IMG_DIR
 
+ALERT_KINDS = {"drop"}  # Telegram gets drops only; events show on the dashboard. Add "event" to be alerted too.
 MAX_ALERTS_PER_RUN = 20  # beyond this, one summary message pointing to the dashboard
 PROBLEM_REMINDER_HOURS = 24  # a problem that persists is re-sent once a day, not every run
 

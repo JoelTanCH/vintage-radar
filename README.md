@@ -2,6 +2,7 @@
 
 Tracks vintage drops and fairs/flea markets/pop-ups (Bangkok, Singapore, Japan) from websites and Instagram,
 refreshes every 4 hours, shows everything on one dashboard (GitHub Pages) and pings Telegram.
+Telegram gets drops only (`ALERT_KINDS` in `scraper/notify.py`); events are on the dashboard.
 If a login stops working (Instagram, or Claude on the Mac/GitHub), Telegram also gets the fix steps
 (`PROBLEM_FIXES` in `scraper/notify.py`), once a day until it works again.
 
@@ -58,7 +59,7 @@ Changes are committed to `docs/sources.json`, which is the single list that both
   or changed web page, counted against your Claude subscription's usage limits (the Mac job uses your local Claude Code login). If runs start hitting those limits, set the
   `CLAUDE_MODEL` env var in the workflow to `claude-haiku-5-5`. The token from `claude setup-token` expires after a year.
 - **Filters** (`scraper/common.py` `filtered_out`). These are dropped: drops over `MAX_DROP_PRICE` (S$500, converted at daily ECB
-  rates), any kind not in `WANTED_KINDS` (currently drops only; add "event" for fairs/markets), events outside `EVENT_COUNTRIES` (Thailand, Singapore, Japan), "drops" that are classes, workshops or gift
+  rates), events outside `EVENT_COUNTRIES` (Thailand, Singapore, Japan), "drops" that are classes, workshops or gift
   cards, anything matching `UNWANTED_WORDS` (e.g. T-shirts), and sold-out items (also removed later if they sell out after being shown). Switching off or deleting a source removes its items from the dashboard.
 - **Retention.** Drops stay for 30 days after the shop or account posted them (`MAX_AGE_DAYS`). Events stay until
   7 days after they end (`scraper/common.py` `expired`).

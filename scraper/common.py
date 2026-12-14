@@ -164,15 +164,9 @@ def unwanted(item: dict) -> bool:
     return item["kind"] == "drop" and bool(UNWANTED.search(f"{item.get('title', '')} {item.get('summary', '')}"))
 
 
-# Kinds of items to show and alert on. Add "event" to see fairs, markets and pop-ups again
-# (and switch their sources back on in the dashboard's Sources tab).
-WANTED_KINDS = {"drop"}
-
-
 def filtered_out(item: dict) -> bool:
     """The one list of rules that keeps an item off the dashboard and out of alerts."""
-    return (item["kind"] not in WANTED_KINDS
-            or expired(item) or over_budget(item) or out_of_area(item) or not_an_item(item) or unwanted(item)
+    return (expired(item) or over_budget(item) or out_of_area(item) or not_an_item(item) or unwanted(item)
             or (item["kind"] == "drop" and item.get("sold_out", False)))
 
 

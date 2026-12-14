@@ -11,7 +11,7 @@ from extract import ClaudeLoginError
 from fetch_instagram import (MIN_RECHECK_HOURS, PROFILES_PER_RUN, InstagramBlocked, fetch_instagram,
                              is_rate_limit, login_is_dead, make_loader, pause_reason, start_cooldown)
 from fetch_website import fetch_website
-from notify import report_problems, send_alerts
+from notify import ALERT_KINDS, report_problems, send_alerts
 
 SEEN_RETENTION_DAYS = 180  # remember handled post/product IDs this long so they never re-alert
 
@@ -105,7 +105,7 @@ def run_scope(scope: str) -> None:
             if item["kind"] == "other" or filtered_out(item):  # recorded as seen, so it never comes back
                 continue
             store["items"].append(item)
-            if not first_run and source.get("alert", True):
+            if not first_run and source.get("alert", True) and item["kind"] in ALERT_KINDS:
                 to_alert.append(item)
         dropped = sum(map(filtered_out, found))
         print(f"  {len([i for i in found if i['kind'] != 'other']) - dropped} new"

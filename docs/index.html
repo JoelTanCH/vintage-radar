@@ -371,7 +371,7 @@ function renderFeed() {
 }
 
 function renderFilters() {
-  // Hide kind tabs with nothing in them, e.g. Events while the scraper keeps drops only (WANTED_KINDS).
+  // Hide kind tabs with nothing in them, e.g. Events when no event sources are switched on.
   for (const kind of ["event", "drop"]) $(`#tabs [data-tab=${kind}]`).hidden = !state.items.some(i => i.kind === kind);
   const countries = [...new Set(state.items.map(i => i.country).filter(Boolean))]
     .sort((a, b) => countryName(a).localeCompare(countryName(b)));
