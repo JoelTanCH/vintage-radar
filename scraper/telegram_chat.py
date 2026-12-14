@@ -1,0 +1,114 @@
+"""Chat with Claude Code about vintage radar from Telegram. Mac only, kept running by launchd
+(scripts/install_mac_jobs.sh). Log: ~/Library/Logs/vintage-radar-chat.log
+
+Each text message from your chat (TELEGRAM_CHAT_ID) goes to `claude -p` in the Mac's clone of the repo, continuing
+one conversation, and the reply comes back, e.g. "why no alerts today?" or "hide Kooloo and commit". /new starts a
+fresh conversation. Messages from anyone else are ignored."""
+import json
+import os
+import subprocess
+import threading
+import time
+from html import escape
+from pathlib import Path
+
+from common import HTTP
+from extract import CLAUDE_LOGIN_PROBLEM
+from notify import _telegram, send_message
+
+STATE_FILE = Path.home() / ".config/vintage-radar/chat.json"   # {"offset": 123, "session": "<uuid>"}, not in the repo
+REPLY_MAX = 4000            # Telegram's limit is 4096 characters a message
+CLAUDE_TIMEOUT_S = 20 * 60
+# Nobody is there to approve tool use, so Claude gets: file edits inside the repo (acceptEdits), reading the job logs,
+# git, and starting/inspecting GitHub runs. No general shell: `cat ~/.config/vintage-radar/env` or `gh auth token`
+# would put secrets in Telegram.
+ALLOWED_TOOLS = ["Read(~/Library/Logs/vintage-radar-*)", "WebFetch", "WebSearch",
+                 "Bash(git *)", "Bash(gh run *)", "Bash(gh workflow *)"]
+RULES = f"""You are answering the owner's Telegram messages about vintage radar: this directory is the Mac's clone of
+the public GitHub repo {os.environ.get("GITHUB_REPOSITORY", "JoelTanCH/vintage-radar")} (dashboard:
+{os.environ.get("DASHBOARD_URL", "")}). README.md explains how it works.
+- Replies are read on a phone: short plain text, no tables or headings.
+- Before changing files run `git pull --rebase --autostash`. When asked to commit, commit and push.
+- The repo is public: never commit or print tokens or other secrets.
+- Never contact Instagram (it could get the account blocked).
+- Logs: Mac Instagram job ~/Library/Logs/vintage-radar-instagram.log; website runs: `gh run list -w refresh.yml`."""
+
+
+def main() -> None:
+    state = json.loads(STATE_FILE.read_text()) if STATE_FILE.exists() else {}
+    print("Listening for Telegram messages", flush=True)
+    while True:
+        for update in _new_updates(state.get("offset", 0)):
+            state["offset"] = update["update_id"] + 1
+            STATE_FILE.write_text(json.dumps(state))  # before answering: a crash mid-answer mustn't replay the message
+            message = update.get("message") or {}
+            text = (message.get("text") or "").strip()
+            if str(message.get("chat", {}).get("id")) != os.environ["TELEGRAM_CHAT_ID"] or not text:
+                continue
+            if text == "/new":
+                state.pop("session", None)
+                send_message("Started a fresh conversation.")
+            else:
+                _reply(_ask_claude(text, state))
+            STATE_FILE.write_text(json.dumps(state))
+
+
+def _new_updates(offset: int) -> list[dict]:
+    """Long poll: waits up to 50s for messages. Messages sent while the Mac sleeps arrive when it wakes (Telegram keeps
+    them 24h)."""
+    try:  # the token is in the URL: log only the error type
+        r = HTTP.get(f"https://api.telegram.org/bot{os.environ['TELEGRAM_BOT_TOKEN']}/getUpdates", timeout=70,
+                     params={"offset": offset, "timeout": 50, "allowed_updates": '["message"]'})
+        if r.ok:
+            return r.json()["result"]
+        print(f"! getUpdates: HTTP {r.status_code}", flush=True)
+    except Exception as e:
+        print(f"! getUpdates: {type(e).__name__}", flush=True)
+    time.sleep(30)
+    return []
+
+
+def _ask_claude(text: str, state: dict) -> str:
+    """Continues state["session"] (or starts one) and returns Claude's reply."""
+    print(f"> {text[:80]}", flush=True)
+    typing = threading.Event()
+    threading.Thread(target=_show_typing, args=(typing,), daemon=True).start()
+    try:
+        result = _run_claude(text, state.get("session"))
+        if "No conversation found" in str(result.get("result")):  # the session was deleted: start a fresh one
+            result = _run_claude(text, None)
+    finally:
+        typing.set()
+    state["session"] = result.get("session_id", state.get("session"))
+    return str(result.get("result") or "(no reply)")
+
+
+def _run_claude(text: str, session: str | None) -> dict:
+    try:
+        proc = subprocess.run(
+            ["claude", "-p", "--output-format", "json", *(["--resume", session] if session else []),
+             "--permission-mode", "acceptEdits", "--append-system-prompt", RULES, "--allowedTools", *ALLOWED_TOOLS],
+            input=text, capture_output=True, text=True, cwd=Path(__file__).parent.parent, timeout=CLAUDE_TIMEOUT_S)
+    except subprocess.TimeoutExpired:
+        return {"is_error": True, "result": f"Gave up after {CLAUDE_TIMEOUT_S // 60} min - try a smaller ask."}
+    try:
+        return json.loads(proc.stdout)
+    except ValueError:
+        if CLAUDE_LOGIN_PROBLEM.search(proc.stdout + proc.stderr):
+            return {"is_error": True, "result": "Claude on the Mac is signed out: open Claude Code and run /login."}
+        return {"is_error": True, "result": f"claude failed (exit {proc.returncode}): {(proc.stderr or proc.stdout)[-300:]}"}
+
+
+def _show_typing(done: threading.Event) -> None:
+    while not done.is_set():  # Telegram shows "typing…" for 5s per call
+        _telegram("sendChatAction", {"action": "typing"})
+        done.wait(4)
+
+
+def _reply(text: str) -> None:
+    for start in range(0, len(text), REPLY_MAX):
+        send_message(escape(text[start:start + REPLY_MAX]))
+
+
+if __name__ == "__main__":
+    main()

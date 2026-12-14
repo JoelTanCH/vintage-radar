@@ -10,10 +10,7 @@ IG_USER=${1:-kept_objects}
 SRC=${0:A:h}/..
 RUNNER=~/.vintage-radar          # own clone outside ~/Documents, which macOS blocks for background jobs
 ENV_FILE=~/.config/vintage-radar/env
-LABEL=com.vintage-radar.instagram
-PLIST=~/Library/LaunchAgents/$LABEL.plist
 LOG=~/Library/Logs/vintage-radar-instagram.log
-RUN_EVERY_S=2400               # 40 min; each run checks PROFILES_PER_RUN profiles (scraper/fetch_instagram.py)
 
 echo "1/5 Telegram"
 TOKEN=$(pbpaste | grep -oE '[0-9]{6,}:[A-Za-z0-9_-]{30,}' | head -1 || true)
@@ -50,21 +47,8 @@ for var in SSL_CERT_FILE REQUESTS_CA_BUNDLE NODE_EXTRA_CA_CERTS; do
   if [[ -n ${(P)var} ]]; then echo "$var=${(P)var}" >> "$ENV_FILE"; fi
 done
 
-echo "5/5 Background job (every $((RUN_EVERY_S / 60)) min while the Mac is awake; catches up after sleep)"
-mkdir -p ~/Library/LaunchAgents
-cat > "$PLIST" <<EOF
-<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
-<plist version="1.0"><dict>
-  <key>Label</key><string>$LABEL</string>
-  <key>ProgramArguments</key><array><string>/bin/zsh</string><string>$RUNNER/scripts/instagram_mac.sh</string></array>
-  <key>StartInterval</key><integer>$RUN_EVERY_S</integer>
-  <key>StandardOutPath</key><string>$LOG</string>
-  <key>StandardErrorPath</key><string>$LOG</string>
-</dict></plist>
-EOF
-launchctl bootout "gui/$(id -u)/$LABEL" 2>/dev/null || true
-launchctl bootstrap "gui/$(id -u)" "$PLIST"
+echo "5/5 Background jobs"
+zsh "$RUNNER/scripts/install_mac_jobs.sh"
 
 echo "Installed. First Instagram run now (takes a few minutes)..."
 zsh "$RUNNER/scripts/instagram_mac.sh" 2>&1 | tee -a "$LOG"
