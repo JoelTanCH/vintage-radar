@@ -12,26 +12,32 @@ ALERT_KINDS = {"drop"}  # Telegram gets drops only; events show on the dashboard
 MAX_ALERTS_PER_RUN = 20  # beyond this, one summary message pointing to the dashboard
 PROBLEM_REMINDER_HOURS = 24  # a problem that persists is re-sent once a day, not every run
 
-# Problems only you can fix: (short name, what's wrong, steps), sent to Telegram.
+# Problems only you can fix: (short name, what's wrong, prompt to paste into Claude Code on the Mac), sent to Telegram.
+# The prompt gives Claude where to look and the rules (secrets stay out of chat, Instagram stays gentle).
 _REPO = os.environ.get("GITHUB_REPOSITORY", "JoelTanCH/vintage-radar")
+_MAC_JOB = ("The Mac job runs from ~/.vintage-radar (log: ~/Library/Logs/vintage-radar-instagram.log, "
+            "settings: ~/.config/vintage-radar/env).")
 PROBLEM_FIXES = {
     "instagram_login": (
         "Instagram login",
         "Instagram login (kept_objects) stopped working, so Instagram isn't being checked.",
-        "1. In Chrome, log into Instagram as <b>kept_objects</b> (finish any security check it asks for).\n"
-        "2. In Terminal on your Mac, run:\n"
-        "<code>~/.vintage-radar/.venv/bin/python ~/.vintage-radar/scripts/ig_login_from_chrome.py kept_objects</code>\n"
-        "Checking resumes by itself on the next run."),
+        f"My vintage-radar Instagram check says the kept_objects login stopped working (project: GitHub {_REPO}). "
+        f"{_MAC_JOB} Check the log to confirm it really is a logged-out session, not a network or rate-limit "
+        "problem, then help me restore the login (scripts/ig_login_from_chrome.py copies it from Chrome). Keep my "
+        "Instagram account safe: no Instagram requests beyond the one needed to verify the fix."),
     "claude_login_mac": (
         "Claude on your Mac",
         "Claude on your Mac is signed out, so Instagram posts can't be read.",
-        "Open Claude Code on your Mac and run <code>/login</code>. Checking resumes by itself on the next run."),
+        f"My vintage-radar Mac job says Claude is signed out (project: GitHub {_REPO}). {_MAC_JOB} It runs claude "
+        "with the CLAUDE_CONFIG_DIR in that settings file. Confirm from the log, tell me exactly what to run to sign "
+        "that config back in, then check it works with a short claude -p test. Never print secrets."),
     "claude_login_github": (
         "Claude on GitHub",
         "The Claude token used by GitHub expired or was revoked, so websites can't be read.",
-        "1. In Terminal on your Mac, run <code>claude setup-token</code> and copy the token it prints.\n"
-        f"2. Then run <code>pbpaste | gh secret set CLAUDE_CODE_OAUTH_TOKEN -R {_REPO}</code>\n"
-        "Never paste the token into a chat. Checking resumes on the next run (or press Refresh now)."),
+        f"My vintage-radar GitHub refresh says its Claude token (secret CLAUDE_CODE_OAUTH_TOKEN on {_REPO}) expired "
+        "or was revoked. Confirm from the latest refresh run's log, then walk me through replacing it: I run claude "
+        "setup-token myself and the token goes from my clipboard straight into gh secret set, never into this chat. "
+        "Then start a refresh and check it succeeds."),
 }
 
 
@@ -132,9 +138,10 @@ def report_problems(state: dict, found: set, cleared: set) -> None:
     remind_before = (datetime.now(timezone.utc) - timedelta(hours=PROBLEM_REMINDER_HOURS)).isoformat()
     for key in found:
         if sent.get(key, "") < remind_before:
-            _, problem, steps = PROBLEM_FIXES[key]
+            _, problem, prompt = PROBLEM_FIXES[key]
             print(f"  ! problem: {key}")
-            if send_message(f"⚠️ <b>Vintage radar needs you</b>\n{problem}\n\n<b>To fix:</b>\n{steps}"):
+            if send_message(f"⚠️ <b>Vintage radar needs you</b>\n{problem}\n\n<b>To fix</b>, paste this into Claude "
+                            f"Code on your Mac (new or existing session):\n<pre>{escape(prompt)}</pre>"):
                 sent[key] = datetime.now(timezone.utc).replace(microsecond=0).isoformat()
     for key in cleared - found:
         if sent.pop(key, None):

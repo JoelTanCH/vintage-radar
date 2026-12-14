@@ -3,8 +3,8 @@
 Tracks vintage drops and fairs/flea markets/pop-ups (Bangkok, Singapore, Japan) from websites and Instagram,
 refreshes every 4 hours, shows everything on one dashboard (GitHub Pages) and pings Telegram.
 Telegram gets drops only (`ALERT_KINDS` in `scraper/notify.py`); events are on the dashboard.
-If a login stops working (Instagram, or Claude on the Mac/GitHub), Telegram also gets the fix steps
-(`PROBLEM_FIXES` in `scraper/notify.py`), once a day until it works again.
+If a login stops working (Instagram, or Claude on the Mac/GitHub), Telegram also gets a prompt to paste into
+Claude Code to fix it (`PROBLEM_FIXES` in `scraper/notify.py`), once a day until it works again.
 
 ```
 docs/sources.json ─┬─► run.py --only website   (GitHub Actions, every 4h) ──► docs/data/items.json ───────────┬─► docs/index.html
