@@ -6,10 +6,12 @@ from datetime import datetime, timedelta, timezone
 
 from common import (BUDGET_CURRENCY, IMG_DIR, budget_price, SCOPE_FILES, SOURCES_PATH, items_path,
                     filtered_out, load_json, now_iso, save_json, source_key, state_path)
+import extract
+from extract import ClaudeLoginError
 from fetch_instagram import (MIN_RECHECK_HOURS, PROFILES_PER_RUN, InstagramBlocked, fetch_instagram,
-                             make_loader)
+                             login_is_dead, make_loader)
 from fetch_website import fetch_website
-from notify import send_alerts
+from notify import report_problems, send_alerts
 
 SEEN_RETENTION_DAYS = 180  # remember handled post/product IDs this long so they never re-alert
 
@@ -51,6 +53,8 @@ def run_scope(scope: str) -> None:
     seen = set(state["seen"])
     loader, ig_blocked = None, False
     to_alert = []
+    claude_problem = "claude_login_mac" if scope == "instagram" else "claude_login_github"  # where claude runs
+    problems, cleared = set(), set()
 
     for source in sources:
         key = source_key(source)
@@ -64,13 +68,23 @@ def run_scope(scope: str) -> None:
                 loader = loader or make_loader()
                 if loader is None:
                     ig_blocked = True
+                    problems |= {"instagram_login"} if login_is_dead(None) else set()
                     continue
                 found = fetch_instagram(loader, source, seen, first_run)
+                cleared.add("instagram_login")
             else:
                 found = fetch_website(source, st, seen, first_run)
             st.update(last_ok=now_iso(), last_error=None, fail_count=0)
+        except ClaudeLoginError as e:  # every later source would fail the same way
+            st["last_error"] = str(e)
+            st["fail_count"] = st.get("fail_count", 0) + 1
+            problems.add(claude_problem)
+            print(f"  ! {e} - stopping this run")
+            break
         except InstagramBlocked as e:
             ig_blocked = True
+            if login_is_dead(loader):
+                problems.add("instagram_login")
             st["last_error"] = f"Instagram blocked/rate-limited: {e}"
             st["fail_count"] = st.get("fail_count", 0) + 1
             print(f"  ! {st['last_error']} - skipping remaining Instagram sources this run")
@@ -103,6 +117,9 @@ def run_scope(scope: str) -> None:
                               for k, v in state["sources"].items()}
     store["updated_at"] = now_iso()
     save_json(items_path(scope), store)
+    if extract.calls_ok:
+        cleared.add(claude_problem)
+    report_problems(state, problems, cleared)
     save_json(state_path(scope), state)
     send_alerts(to_alert)
     print(f"Done ({scope}): {len(to_alert)} alerts, {len(store['items'])} items on dashboard")

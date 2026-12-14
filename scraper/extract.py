@@ -3,6 +3,7 @@ Runs the Claude Code CLI (`claude -p`) so it can authenticate with a Claude subs
 (CLAUDE_CODE_OAUTH_TOKEN from `claude setup-token`) as well as an API key (ANTHROPIC_API_KEY)."""
 import json
 import os
+import re
 import subprocess
 import tempfile
 from datetime import date
@@ -55,6 +56,14 @@ RULES = """You extract vintage-shopping info for a buyer tracking Bangkok, Singa
 - confidence "low" when key facts come from guessing or blurry flyer text."""
 
 
+class ClaudeLoginError(RuntimeError):
+    """The claude CLI isn't signed in or its token expired, e.g. "Invalid API key · Please run /login"."""
+
+
+CLAUDE_LOGIN_PROBLEM = re.compile(r"/login|invalid api key|invalid bearer|oauth token|authenticat|not logged in", re.I)
+calls_ok = 0  # successful extractions this run; one proves the Claude login works
+
+
 def _ask(prompt: str, schema: dict, image_bytes: bytes | None = None) -> dict | None:
     """One `claude -p` call returning schema-validated JSON. Runs in an empty temp dir so the only
     file Claude can see is the flyer image (if any), e.g. <tmp>/flyer.jpg read via the Read tool."""
@@ -68,6 +77,9 @@ def _ask(prompt: str, schema: dict, image_bytes: bytes | None = None) -> dict | 
              "--tools", "Read" if image_bytes else "", "--allowedTools", "Read",
              "--max-turns", str(MAX_TURNS), "--no-session-persistence"],
             input=prompt, capture_output=True, text=True, cwd=workdir, timeout=CLI_TIMEOUT_S)
+    global calls_ok
+    if CLAUDE_LOGIN_PROBLEM.search(f"{proc.stdout[-500:]} {proc.stderr[-500:]}") and proc.returncode != 0:
+        raise ClaudeLoginError(f"claude CLI not signed in (exit {proc.returncode})")
     try:
         result = json.loads(proc.stdout)
     except ValueError:
@@ -79,6 +91,7 @@ def _ask(prompt: str, schema: dict, image_bytes: bytes | None = None) -> dict | 
             raise RuntimeError(f"claude CLI error - {msg}")
         print(f"  ! extraction gave no result ({msg})")
         return None
+    calls_ok += 1
     return result["structured_output"]
 
 

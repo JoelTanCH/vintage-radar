@@ -42,6 +42,16 @@ def make_loader() -> instaloader.Instaloader | None:
     return loader
 
 
+def login_is_dead(loader: instaloader.Instaloader | None) -> bool:
+    """After a block: one request to ask Instagram who we are. None = logged out; errors = can't tell (e.g. 429)."""
+    if loader is None:
+        return bool(os.environ.get("IG_USERNAME"))  # configured, but the session file is missing
+    try:
+        return loader.test_login() is None
+    except Exception:
+        return False
+
+
 def fetch_instagram(loader: instaloader.Instaloader, source: dict, seen: set, first_run: bool) -> list[dict]:
     handle = source["target"].lstrip("@").strip("/").split("/")[-1]
     cutoff = datetime.now(timezone.utc) - timedelta(days=MAX_AGE_DAYS)  # older posts would be expired() anyway
