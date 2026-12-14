@@ -42,7 +42,7 @@ baseline: those items appear on the dashboard but don't trigger alerts.
 7. **Telegram chat (on the Mac, installed with step 6).** Anything you send the bot goes to Claude Code in
    `~/.vintage-radar` and the reply comes back, e.g. "why no alerts today?" or "hide Kooloo and commit". One ongoing
    conversation; send `/new` to start over. Only your chat is answered. Claude may edit the repo, use git and start
-   GitHub runs, but has no general shell, so it can't read your secrets (`scraper/telegram_chat.py`; log:
+   GitHub syncing is done for it; its shell is sandboxed and it can't read your private settings or Instagram login (`scraper/telegram_chat.py`; log:
    `~/Library/Logs/vintage-radar-chat.log`). Answers only while the Mac is awake; messages sent while it sleeps are
    answered when it wakes (within 24h). After changing a Mac job, run `zsh scripts/install_mac_jobs.sh`.
    To stop it: `launchctl bootout gui/$(id -u)/com.vintage-radar.instagram`.

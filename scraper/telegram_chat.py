@@ -19,19 +19,24 @@ from notify import _telegram, send_message
 STATE_FILE = Path.home() / ".config/vintage-radar/chat.json"   # {"offset": 123, "session": "<uuid>"}, not in the repo
 REPLY_MAX = 4000            # Telegram's limit is 4096 characters a message
 CLAUDE_TIMEOUT_S = 20 * 60
-# Nobody is there to approve tool use, so Claude gets: file edits inside the repo (acceptEdits), reading the job logs,
-# git, and starting/inspecting GitHub runs. No general shell: `cat ~/.config/vintage-radar/env` or `gh auth token`
-# would put secrets in Telegram.
-ALLOWED_TOOLS = ["Read(~/Library/Logs/vintage-radar-*)", "WebFetch", "WebSearch",
-                 "Bash(git *)", "Bash(gh run *)", "Bash(gh workflow *)"]
+REPO = Path(__file__).parent.parent
+# Claude Code's sandbox runs Claude's shell commands (no network, writes only inside the repo); on top of that its
+# shell and Read tool may not read the private settings or the Instagram login. GitHub pull/push happen here instead,
+# outside Claude: pull before each message, push any commits Claude made after it.
+SECRET_DIRS = ["~/.config/vintage-radar", "~/.config/instaloader"]
+CLAUDE_SETTINGS = json.dumps({"sandbox": {"filesystem": {"denyRead": SECRET_DIRS}},
+                              "permissions": {"deny": [f"Read({d}/**)" for d in SECRET_DIRS]}})
+ALLOWED_TOOLS = ["Read(~/Library/Logs/vintage-radar-*)", "WebFetch", "WebSearch"]
 RULES = f"""You are answering the owner's Telegram messages about vintage radar: this directory is the Mac's clone of
 the public GitHub repo {os.environ.get("GITHUB_REPOSITORY", "JoelTanCH/vintage-radar")} (dashboard:
 {os.environ.get("DASHBOARD_URL", "")}). README.md explains how it works.
 - Replies are read on a phone: short plain text, no tables or headings.
-- Before changing files run `git pull --rebase --autostash`. When asked to commit, commit and push.
+- The repo is pulled before each message. When asked to commit, just commit: the push to GitHub happens
+  automatically after your reply. You can't reach GitHub yourself, e.g. for run logs use data/state.json
+  (each source's last_error) and docs/data/items.json (updated_at).
 - The repo is public: never commit or print tokens or other secrets.
 - Never contact Instagram (it could get the account blocked).
-- Logs: Mac Instagram job ~/Library/Logs/vintage-radar-instagram.log; website runs: `gh run list -w refresh.yml`."""
+- Mac Instagram job log: ~/Library/Logs/vintage-radar-instagram.log."""
 
 
 def main() -> None:
@@ -49,7 +54,8 @@ def main() -> None:
                 state.pop("session", None)
                 send_message("Started a fresh conversation.")
             else:
-                _reply(_ask_claude(text, state))
+                _git("pull", "-q", "--rebase", "--autostash")
+                _reply(_ask_claude(text, state) + _push_new_commits())
             STATE_FILE.write_text(json.dumps(state))
 
 
@@ -87,8 +93,9 @@ def _run_claude(text: str, session: str | None) -> dict:
     try:
         proc = subprocess.run(
             ["claude", "-p", "--output-format", "json", *(["--resume", session] if session else []),
-             "--permission-mode", "acceptEdits", "--append-system-prompt", RULES, "--allowedTools", *ALLOWED_TOOLS],
-            input=text, capture_output=True, text=True, cwd=Path(__file__).parent.parent, timeout=CLAUDE_TIMEOUT_S)
+             "--permission-mode", "acceptEdits", "--settings", CLAUDE_SETTINGS, "--append-system-prompt", RULES,
+             "--allowedTools", *ALLOWED_TOOLS],
+            input=text, capture_output=True, text=True, cwd=REPO, timeout=CLAUDE_TIMEOUT_S)
     except subprocess.TimeoutExpired:
         return {"is_error": True, "result": f"Gave up after {CLAUDE_TIMEOUT_S // 60} min - try a smaller ask."}
     try:
@@ -97,6 +104,22 @@ def _run_claude(text: str, session: str | None) -> dict:
         if CLAUDE_LOGIN_PROBLEM.search(proc.stdout + proc.stderr):
             return {"is_error": True, "result": "Claude on the Mac is signed out: open Claude Code and run /login."}
         return {"is_error": True, "result": f"claude failed (exit {proc.returncode}): {(proc.stderr or proc.stdout)[-300:]}"}
+
+
+def _git(*args: str) -> subprocess.CompletedProcess:
+    return subprocess.run(["git", *args], capture_output=True, text=True, cwd=REPO)
+
+
+def _push_new_commits() -> str:
+    """Pushes commits Claude made; returns a note for the reply, e.g. "\n\n(Pushed 1 commit to GitHub.)"."""
+    ahead = _git("rev-list", "--count", "@{u}..HEAD").stdout.strip()
+    if ahead in ("", "0"):
+        return ""
+    for _ in range(3):  # the Mac Instagram job or a GitHub run may push in between
+        if _git("pull", "-q", "--rebase", "--autostash").returncode == 0 and _git("push", "-q").returncode == 0:
+            return f"\n\n(Pushed {ahead} commit{'s' * (ahead != '1')} to GitHub.)"
+        time.sleep(10)
+    return "\n\n(Committed, but the push to GitHub failed - it'll go out with the next Instagram run.)"
 
 
 def _show_typing(done: threading.Event) -> None:
