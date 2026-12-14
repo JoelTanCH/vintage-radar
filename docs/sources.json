@@ -6,7 +6,7 @@
    "target": "https://www.timeout.com/bangkok/shopping/flea-markets-in-bangkok",
    "city": "Bangkok",
    "alert": true,
-   "enabled": true
+   "enabled": false
   },
   {
    "name": "Time Out Bangkok – things to do",
@@ -14,7 +14,7 @@
    "target": "https://www.timeout.com/bangkok/things-to-do",
    "city": "Bangkok",
    "alert": true,
-   "enabled": true
+   "enabled": false
   },
   {
    "name": "Honeycombers SG – events",
@@ -22,7 +22,7 @@
    "target": "https://thehoneycombers.com/singapore/event/",
    "city": "Singapore",
    "alert": true,
-   "enabled": true
+   "enabled": false
   },
   {
    "name": "Tokyo Cheapo – events",
@@ -30,7 +30,7 @@
    "target": "https://tokyocheapo.com/events/",
    "city": "Tokyo",
    "alert": true,
-   "enabled": true
+   "enabled": false
   },
   {
    "name": "Fleamapket – Tokyo",
@@ -38,7 +38,7 @@
    "target": "https://www.fleamapket.com/",
    "city": "Tokyo",
    "alert": true,
-   "enabled": true
+   "enabled": false
   },
   {
    "name": "Found Wares",
@@ -406,7 +406,7 @@
    "target": "finddesignfairasia",
    "city": "Singapore",
    "alert": true,
-   "enabled": true
+   "enabled": false
   },
   {
    "name": "@designsingapore",
@@ -414,7 +414,7 @@
    "target": "designsingapore",
    "city": "Singapore",
    "alert": true,
-   "enabled": true
+   "enabled": false
   },
   {
    "name": "@membo_vintage",
