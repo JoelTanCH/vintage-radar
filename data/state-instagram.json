@@ -1,8 +1,14 @@
 {
- "seen": {},
+ "seen": {
+  "9fa6c00774c2": "2026-12-14T05:58:00+00:00",
+  "cf661afa59f5": "2026-12-14T05:58:00+00:00",
+  "eb3b7327159f": "2026-12-14T05:58:00+00:00"
+ },
  "sources": {
   "3de05eeaaae4": {
-   "last_error": "Instagram blocked/rate-limited: Redirected to login page. You've been logged out, please wait some time, recreate the session and try again"
+   "last_error": null,
+   "last_ok": "2026-12-14T05:58:19+00:00",
+   "fail_count": 0
   },
   "0e6ab1d240fc": {},
   "eea4a44eb7ba": {},
