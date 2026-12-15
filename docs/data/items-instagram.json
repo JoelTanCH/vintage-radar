@@ -1,6 +1,60 @@
 {
  "items": [
   {
+   "id": "53bae02eba6b",
+   "kind": "drop",
+   "title": "Pine Tree Stem Coupe Glasses and Decanter",
+   "summary": "1970s-80s German hand-blown glass set: coupe glasses with green and brown pine tree stems (six visible in the photo) and a matching decanter with a tree inside and a green twisted stopper. Available from @pekberlin; no price stated.",
+   "price": "",
+   "price_value": 0,
+   "price_currency": "",
+   "city": "Berlin",
+   "country": "DE",
+   "venue": "",
+   "start_date": "",
+   "end_date": "",
+   "confidence": "high",
+   "sold_out": false,
+   "image": "img/53bae02eba6b.jpg",
+   "link": "https://www.instagram.com/p/Dgr5yABMWT6/",
+   "source": {
+    "name": "@pekberlin",
+    "type": "instagram",
+    "target": "pekberlin"
+   },
+   "posted_at": "2026-12-08T11:58:43+00:00",
+   "captured_at": "2026-12-15T03:30:26+00:00",
+   "snapshot": "Pine Tree Stem Coupe Glasses and Decanter\n1970s 80s German Hand Blown Glass\nAvailable @pekberlin \n#vintageglass #christmastablescape #70sdesign #pinetreeglasses #vintagebarware",
+   "price_compare": null
+  },
+  {
+   "id": "7fe0623e0044",
+   "kind": "drop",
+   "title": "Hertha Bengtson crystal candle holders for Rosenthal Studio Line, 1970s",
+   "summary": "Pair of clear crystal candle holders with a lobed, petal-like form, designed by Hertha Bengtson for Rosenthal Studio Line in the 1970s. Shown with green twisted candles. The post gives no price and does not explicitly say the items are for sale.",
+   "price": "",
+   "price_value": 0,
+   "price_currency": "",
+   "city": "Berlin",
+   "country": "DE",
+   "venue": "",
+   "start_date": "",
+   "end_date": "",
+   "confidence": "medium",
+   "sold_out": false,
+   "image": "img/7fe0623e0044.jpg",
+   "link": "https://www.instagram.com/p/Dgr4rkws2Np/",
+   "source": {
+    "name": "@pekberlin",
+    "type": "instagram",
+    "target": "pekberlin"
+   },
+   "posted_at": "2026-12-08T11:58:49+00:00",
+   "captured_at": "2026-12-15T03:30:18+00:00",
+   "snapshot": "Hertha Bengtson for Rosenthal Studio Line, 1970s\n\n#rosenthalstudioline #herthabengtson #scandinaviandesign #christmastablescape #crystalcandleholders",
+   "price_compare": null
+  },
+  {
    "id": "1a53649fbc9e",
    "kind": "drop",
    "title": "Pre-loved folk horse painting",
@@ -48,9 +102,9 @@
    "mode": null
   },
   "ab5882975c42": {
-   "last_ok": null,
+   "last_ok": "2026-12-15T03:30:46+00:00",
    "last_error": null,
-   "fail_count": null,
+   "fail_count": 0,
    "mode": null
   },
   "9cbe434dd042": {
@@ -66,6 +120,6 @@
    "mode": null
   }
  },
- "updated_at": "2026-12-15T02:47:04+00:00",
+ "updated_at": "2026-12-15T03:30:46+00:00",
  "compare_currency": "SGD"
 }
