@@ -1,6 +1,87 @@
 {
  "items": [
   {
+   "id": "f300688c149d",
+   "kind": "event",
+   "title": "Open Studio weekend (pre-drop preview)",
+   "summary": "Open studio ahead of the shop's next drop, with its largest collection of smalls and books so far. Photo shows a studio with furniture and lighting. Thu Dec 10 and Fri Dec 11, 12pm-8pm; Sat Dec 12, 10am-6pm. Everyone welcome, dogs included. Location is not stated in the caption or this image; the caption says more info is on the post's last slide.",
+   "price": "",
+   "price_value": 0,
+   "price_currency": "",
+   "city": "",
+   "country": "",
+   "venue": "",
+   "start_date": "2026-12-10",
+   "end_date": "2026-12-12",
+   "confidence": "medium",
+   "sold_out": false,
+   "image": "img/f300688c149d.jpg",
+   "link": "https://www.instagram.com/p/DgtIcFhjemD/",
+   "source": {
+    "name": "@postdesigncollective",
+    "type": "instagram",
+    "target": "postdesigncollective"
+   },
+   "posted_at": "2026-12-08T22:58:52+00:00",
+   "captured_at": "2026-12-15T14:32:36+00:00",
+   "snapshot": "Open Studio this weekend before our next drop, it’s going to be a good one. Largest collection of smalls and books we’ve ever done - perfect for those last minute gifts. Here is a little preview 😮‍💨\n\nEveryone welcome, 🐶 included. \n\nThurs, Dec 10th, 12pm-8pm\nFri, Dec 11th, 12pm-8pm\nSat, Dec 12th, 10am-6pm\n\n+ more info on last slide.",
+   "price_compare": null
+  },
+  {
+   "id": "ad3dd75b7ff3",
+   "kind": "drop",
+   "title": "Full Catalogue online launch (with Open Studio)",
+   "summary": "Full catalogue launches on the seller's site Wednesday, December 16 at 6pm (time zone not stated). The photo shows a studio of design furniture, lighting and objects. Open Studio preview runs until 8pm on the post date (Dec 10), then continues tomorrow and Saturday (Dec 11-12), 10am-6pm. Location is not stated, and the post does not explicitly say the pieces are vintage.",
+   "price": "",
+   "price_value": 0,
+   "price_currency": "",
+   "city": "",
+   "country": "",
+   "venue": "",
+   "start_date": "2026-12-16",
+   "end_date": "",
+   "confidence": "medium",
+   "sold_out": false,
+   "image": "img/ad3dd75b7ff3.jpg",
+   "link": "https://www.instagram.com/p/Dgx_HdGTqhb/",
+   "source": {
+    "name": "@postdesigncollective",
+    "type": "instagram",
+    "target": "postdesigncollective"
+   },
+   "posted_at": "2026-12-10T20:14:00+00:00",
+   "captured_at": "2026-12-15T14:32:24+00:00",
+   "snapshot": "Another great start to our Open Studio. We’re open until 8pm tonight, tomorrow and Saturday from 10am-6pm. See you soon.\n\nFull Catalogue officially launches Wednesday, December 16th at 6pm on our site 🤝",
+   "price_compare": null
+  },
+  {
+   "id": "812079c7381e",
+   "kind": "drop",
+   "title": "Next collection launch – Wed Dec 16, 6pm",
+   "summary": "Recap of a past open studio, announcing that the next collection launches Wednesday Dec 16 at 6pm (timezone not stated). The photo shows a loft studio with design furniture and lighting; the caption does not say what the collection contains or whether it is vintage. No location or prices given.",
+   "price": "",
+   "price_value": 0,
+   "price_currency": "",
+   "city": "",
+   "country": "",
+   "venue": "",
+   "start_date": "2026-12-16",
+   "end_date": "",
+   "confidence": "medium",
+   "sold_out": false,
+   "image": "img/812079c7381e.jpg",
+   "link": "https://www.instagram.com/p/Dg8zL_9DaSZ/",
+   "source": {
+    "name": "@postdesigncollective",
+    "type": "instagram",
+    "target": "postdesigncollective"
+   },
+   "posted_at": "2026-12-15T01:01:01+00:00",
+   "captured_at": "2026-12-15T14:32:13+00:00",
+   "snapshot": "POV: you visited our open studio 🤝\n\nThank you all for coming out - great conversations, new friends, and an amazing community. Next collection launches Wednesday Dec 16th, 6pm.",
+   "price_compare": null
+  },
+  {
    "id": "32d21cc8f6c9",
    "kind": "drop",
    "title": "Online shop update incl. carved and painted wooden folk art figure",
@@ -469,8 +550,14 @@
    "last_error": null,
    "fail_count": 0,
    "mode": null
+  },
+  "d0be7142c136": {
+   "last_ok": "2026-12-15T14:32:56+00:00",
+   "last_error": null,
+   "fail_count": 0,
+   "mode": null
   }
  },
- "updated_at": "2026-12-15T13:47:39+00:00",
+ "updated_at": "2026-12-15T14:32:56+00:00",
  "compare_currency": "SGD"
 }
