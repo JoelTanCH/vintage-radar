@@ -1,6 +1,87 @@
 {
  "items": [
   {
+   "id": "32d21cc8f6c9",
+   "kind": "drop",
+   "title": "Online shop update incl. carved and painted wooden folk art figure",
+   "summary": "Updated site goes live 13 Dec 2026 at noon US Central time with the pictured items and many more. The photo shows a hand-carved, painted wooden figure of a man with a goatee, red top and dark trousers. Items ship as soon as they sell, to arrive before Christmas. No prices given.",
+   "price": "",
+   "price_value": 0,
+   "price_currency": "",
+   "city": "Los Angeles",
+   "country": "US",
+   "venue": "",
+   "start_date": "2026-12-13",
+   "end_date": "",
+   "confidence": "medium",
+   "sold_out": false,
+   "image": "img/32d21cc8f6c9.jpg",
+   "link": "https://www.instagram.com/p/Dg3C9GuFiO4/",
+   "source": {
+    "name": "@_____trinket_____",
+    "type": "instagram",
+    "target": "_____trinket_____"
+   },
+   "posted_at": "2026-12-12T19:23:21+00:00",
+   "captured_at": "2026-12-15T12:59:42+00:00",
+   "snapshot": "These items and many more available tomorrow when the updated site goes live at noon central time ! Thank you for your patience :) items will ship as soon is they’re sold to get to you in time for Xmas. !🎅",
+   "price_compare": null
+  },
+  {
+   "id": "ea5e30adf367",
+   "kind": "drop",
+   "title": "Carved Portrait of a Woman",
+   "summary": "Carved wooden portrait head of a woman, 1930s-40s, listed on the seller's site along with other available items (link in bio). Photo shows visible cracks in the base and forehead.",
+   "price": "",
+   "price_value": 0,
+   "price_currency": "",
+   "city": "Los Angeles",
+   "country": "US",
+   "venue": "",
+   "start_date": "",
+   "end_date": "",
+   "confidence": "high",
+   "sold_out": false,
+   "image": "img/ea5e30adf367.jpg",
+   "link": "https://www.instagram.com/p/Dg5kyWxI_Dm/",
+   "source": {
+    "name": "@_____trinket_____",
+    "type": "instagram",
+    "target": "_____trinket_____"
+   },
+   "posted_at": "2026-12-13T18:57:28+00:00",
+   "captured_at": "2026-12-15T12:59:34+00:00",
+   "snapshot": "Site is ready for shopping. Link in bio this and more available :)\nCarved Portrait of a Woman\n1930s-40s. Wood.",
+   "price_compare": null
+  },
+  {
+   "id": "a10ae05a9e02",
+   "kind": "drop",
+   "title": "19th century spiral storefront bell",
+   "summary": "Antique 19th-century storefront bell hanging from a spiral metal spring, described as in good spiral shape. Available via the shop's link in bio; no price stated.",
+   "price": "",
+   "price_value": 0,
+   "price_currency": "",
+   "city": "Los Angeles",
+   "country": "US",
+   "venue": "",
+   "start_date": "",
+   "end_date": "",
+   "confidence": "high",
+   "sold_out": false,
+   "image": "img/a10ae05a9e02.jpg",
+   "link": "https://www.instagram.com/p/Dg7_0XZljjr/",
+   "source": {
+    "name": "@_____trinket_____",
+    "type": "instagram",
+    "target": "_____trinket_____"
+   },
+   "posted_at": "2026-12-14T17:32:09+00:00",
+   "captured_at": "2026-12-15T12:59:25+00:00",
+   "snapshot": "Coolest storefront bell in good spiral shape. Swipe for 🛎️ 19th century \nAvail at link in bio",
+   "price_compare": null
+  },
+  {
    "id": "0dea106cec9e",
    "kind": "drop",
    "title": "Furniture clearance sale",
@@ -376,8 +457,14 @@
    "last_error": null,
    "fail_count": 0,
    "mode": null
+  },
+  "6061df063b52": {
+   "last_ok": "2026-12-15T12:59:53+00:00",
+   "last_error": null,
+   "fail_count": 0,
+   "mode": null
   }
  },
- "updated_at": "2026-12-15T12:12:00+00:00",
+ "updated_at": "2026-12-15T12:59:53+00:00",
  "compare_currency": "SGD"
 }
