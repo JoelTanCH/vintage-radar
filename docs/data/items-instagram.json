@@ -310,8 +310,14 @@
    "last_error": null,
    "fail_count": 0,
    "mode": null
+  },
+  "313c6c10809f": {
+   "last_ok": "2026-12-15T10:14:36+00:00",
+   "last_error": null,
+   "fail_count": 0,
+   "mode": null
   }
  },
- "updated_at": "2026-12-15T09:31:40+00:00",
+ "updated_at": "2026-12-15T10:14:36+00:00",
  "compare_currency": "SGD"
 }
