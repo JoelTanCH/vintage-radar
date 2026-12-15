@@ -49,7 +49,11 @@
    "last_error": null,
    "fail_count": 0
   },
-  "07aef000d465": {}
+  "07aef000d465": {
+   "last_ok": "2026-12-15T05:30:30+00:00",
+   "last_error": null,
+   "fail_count": 0
+  }
  },
  "problems": {}
 }
