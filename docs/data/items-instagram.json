@@ -1,6 +1,87 @@
 {
  "items": [
   {
+   "id": "a28e0efbc704",
+   "kind": "drop",
+   "title": "Set of 3 Meander wall lamps by Cesare Casati & Emanuele Ponzio for Raak",
+   "summary": "Set of three white, tiered semicircular Meander wall lamps by Cesare Casati & Emanuele Ponzio for Raak, listed for sale on VNTG by an independent seller. Pricing and seller contact are on the VNTG listing (www.vntg.com/384188/).",
+   "price": "",
+   "price_value": 0,
+   "price_currency": "",
+   "city": "",
+   "country": "",
+   "venue": "",
+   "start_date": "",
+   "end_date": "",
+   "confidence": "high",
+   "sold_out": false,
+   "image": "img/a28e0efbc704.jpg",
+   "link": "https://www.instagram.com/p/Dgzmvy-tsAa/",
+   "source": {
+    "name": "@vntg.design",
+    "type": "instagram",
+    "target": "vntg.design"
+   },
+   "posted_at": "2026-12-11T19:17:01+00:00",
+   "captured_at": "2026-12-15T07:51:40+00:00",
+   "snapshot": "For sale: Set of 3 Meander wall lamps by Cesare Casati & Emanuele Ponzio for Raak\n\n🔗 Find pricing and contact the seller directly via the clickable link in our bio, or visit:\nwww.vntg.com/384188/\n\n👉 Discover curated vintage design on VNTG. Connect with independent sellers, no hidden fees, no commission!\n\n#vntg #vintage #vintageinterior #vintagedesign #nocommission",
+   "price_compare": null
+  },
+  {
+   "id": "8d2279fe0d5a",
+   "kind": "drop",
+   "title": "Orange Space Age Telescopic Desk Lamp by Eichhoff-Werke",
+   "summary": "Vintage orange Space Age telescopic desk lamp by Eichhoff-Werke, with a spherical orange and chrome head on a folding metal arm. Listed for sale by an independent seller on VNTG; pricing and seller contact are on the listing page.",
+   "price": "",
+   "price_value": 0,
+   "price_currency": "",
+   "city": "",
+   "country": "",
+   "venue": "",
+   "start_date": "",
+   "end_date": "",
+   "confidence": "high",
+   "sold_out": false,
+   "image": "img/8d2279fe0d5a.jpg",
+   "link": "https://www.instagram.com/p/DgznCu1gWqh/",
+   "source": {
+    "name": "@vntg.design",
+    "type": "instagram",
+    "target": "vntg.design"
+   },
+   "posted_at": "2026-12-12T01:17:03+00:00",
+   "captured_at": "2026-12-15T07:51:30+00:00",
+   "snapshot": "For sale: Orange Space Age Telescopic Desk Lamp by Eichhoff-Werke\n\n🔗 Find pricing and contact the seller directly via the clickable link in our bio, or visit:\nwww.vntg.com/384375/\n\n👉 Discover curated vintage design on VNTG. Connect with independent sellers, no hidden fees, no commission!\n\n#vntg #vintage #vintageinterior #vintagedesign #nocommission",
+   "price_compare": null
+  },
+  {
+   "id": "4774291a43fb",
+   "kind": "drop",
+   "title": "Italian glass napkin-shaped coffee table, 1970s",
+   "summary": "1970s Italian coffee table in clear glass, shaped like a draped napkin with a textured top. Listed for sale on VNTG by an independent seller; pricing and seller contact are on the VNTG listing. Seller location not stated.",
+   "price": "",
+   "price_value": 0,
+   "price_currency": "",
+   "city": "",
+   "country": "",
+   "venue": "",
+   "start_date": "",
+   "end_date": "",
+   "confidence": "high",
+   "sold_out": false,
+   "image": "img/4774291a43fb.jpg",
+   "link": "https://www.instagram.com/p/DgznMmyMWbN/",
+   "source": {
+    "name": "@vntg.design",
+    "type": "instagram",
+    "target": "vntg.design"
+   },
+   "posted_at": "2026-12-12T06:17:03+00:00",
+   "captured_at": "2026-12-15T07:51:21+00:00",
+   "snapshot": "For sale: Italian glass napkin shaped coffee table, 1970s\n\n🔗 Find pricing and contact the seller directly via the clickable link in our bio, or visit:\nwww.vntg.com/384017/\n\n👉 Discover curated vintage design on VNTG. Connect with independent sellers, no hidden fees, no commission!\n\n#vntg #vintage #vintageinterior #vintagedesign #nocommission",
+   "price_compare": null
+  },
+  {
    "id": "694a70d84b86",
    "kind": "drop",
    "title": "Scheurich Mid Century white relief ceramic vase, West Germany, 1960s",
@@ -211,8 +292,14 @@
    "last_error": null,
    "fail_count": 0,
    "mode": null
+  },
+  "88d9ca587c92": {
+   "last_ok": "2026-12-15T07:51:55+00:00",
+   "last_error": null,
+   "fail_count": 0,
+   "mode": null
   }
  },
- "updated_at": "2026-12-15T07:08:30+00:00",
+ "updated_at": "2026-12-15T07:51:55+00:00",
  "compare_currency": "SGD"
 }
