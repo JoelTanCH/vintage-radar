@@ -205,8 +205,14 @@
    "last_error": null,
    "fail_count": 0,
    "mode": null
+  },
+  "e84619e44040": {
+   "last_ok": "2026-12-15T07:08:30+00:00",
+   "last_error": null,
+   "fail_count": 0,
+   "mode": null
   }
  },
- "updated_at": "2026-12-15T06:18:19+00:00",
+ "updated_at": "2026-12-15T07:08:30+00:00",
  "compare_currency": "SGD"
 }
