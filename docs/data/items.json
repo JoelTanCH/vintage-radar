@@ -1,33 +1,6 @@
 {
  "items": [
   {
-   "id": "44b38a0d7321",
-   "kind": "drop",
-   "title": "Brass and Lucite Vanity Mirror made in France c.1970",
-   "summary": "",
-   "price": "CAD 129.00",
-   "price_value": 129.0,
-   "price_currency": "CAD",
-   "city": "Canada",
-   "country": "CA",
-   "venue": "",
-   "start_date": "",
-   "end_date": "",
-   "confidence": "high",
-   "sold_out": false,
-   "image": "https://cdn.shopify.com/s/files/1/0613/0889/5341/files/IMG_1144.jpg?v=1797365909",
-   "link": "https://brentmurphy.ca/products/brass-and-lucite-vanity-mirror-made-in-france-c-1970",
-   "source": {
-    "name": "Brent Murphy",
-    "type": "website",
-    "target": "https://brentmurphy.ca"
-   },
-   "posted_at": "2026-12-15T15:20:02-05:00",
-   "captured_at": "2026-12-16T00:21:29+00:00",
-   "snapshot": "Brass and Lucite Vanity Mirror made in France c.1970\nDarling French footed vanity mirror. Trapezoidal mirror in perfect condition with no scratching or loss. Brass and lucite are structurally sound with a light patina. Overall, displays beautifully.\n12” tall.",
-   "price_compare": 116.28
-  },
-  {
    "id": "0c8ac0b4f62a",
    "kind": "event",
    "title": "Komazawa Olympic Park Flea Market",
@@ -3835,198 +3808,198 @@
  ],
  "source_status": {
   "475056dec9f6": {
-   "last_ok": "2026-12-16T00:21:03+00:00",
+   "last_ok": "2026-12-16T06:12:15+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "2898f0dde304": {
-   "last_ok": "2026-12-16T00:21:03+00:00",
+   "last_ok": "2026-12-16T06:12:16+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "c41464d3eb2b": {
-   "last_ok": "2026-12-16T00:21:05+00:00",
+   "last_ok": "2026-12-16T06:12:17+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "eaf98306de4f": {
-   "last_ok": "2026-12-16T00:21:23+00:00",
+   "last_ok": "2026-12-16T06:12:17+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "2648fb133236": {
-   "last_ok": "2026-12-16T00:21:27+00:00",
+   "last_ok": "2026-12-16T06:12:18+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "cd522208f00b": {
-   "last_ok": "2026-12-16T00:21:28+00:00",
+   "last_ok": "2026-12-16T06:12:18+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "909b232af531": {
-   "last_ok": "2026-12-16T00:21:28+00:00",
+   "last_ok": "2026-12-16T06:12:19+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "2957a1a1a3ab": {
-   "last_ok": "2026-12-16T00:21:29+00:00",
+   "last_ok": "2026-12-16T06:12:19+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "d2ba0d35b277": {
-   "last_ok": "2026-12-16T00:21:29+00:00",
+   "last_ok": "2026-12-16T06:12:19+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "1ec840367fa1": {
-   "last_ok": "2026-12-16T00:21:30+00:00",
+   "last_ok": "2026-12-16T06:12:20+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "d2753be07806": {
-   "last_ok": "2026-12-16T00:21:30+00:00",
+   "last_ok": "2026-12-16T06:12:20+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "ef6a45f91e38": {
-   "last_ok": "2026-12-16T00:21:31+00:00",
+   "last_ok": "2026-12-16T06:12:20+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "c54ad4e678a7": {
-   "last_ok": "2026-12-16T00:21:31+00:00",
+   "last_ok": "2026-12-16T06:12:21+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "26ba9bb9b176": {
-   "last_ok": "2026-12-16T00:21:31+00:00",
+   "last_ok": "2026-12-16T06:12:21+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "6e38719bddbe": {
-   "last_ok": "2026-12-16T00:21:32+00:00",
+   "last_ok": "2026-12-16T06:12:21+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "2d895cb5675b": {
-   "last_ok": "2026-12-16T00:21:32+00:00",
+   "last_ok": "2026-12-16T06:12:21+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "8972a2f3b292": {
-   "last_ok": "2026-12-16T00:21:33+00:00",
+   "last_ok": "2026-12-16T06:12:22+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "62ff6c46cf51": {
-   "last_ok": "2026-12-16T00:21:33+00:00",
+   "last_ok": "2026-12-16T06:12:22+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "2079a8008395": {
-   "last_ok": "2026-12-16T00:21:34+00:00",
+   "last_ok": "2026-12-16T06:12:22+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "09330f56abf6": {
-   "last_ok": "2026-12-16T00:21:34+00:00",
+   "last_ok": "2026-12-16T06:12:23+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "15cde35e0923": {
-   "last_ok": "2026-12-16T00:21:34+00:00",
+   "last_ok": "2026-12-16T06:12:23+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "eb12019317c5": {
-   "last_ok": "2026-12-16T00:21:35+00:00",
+   "last_ok": "2026-12-16T06:12:24+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "81029dcadf18": {
-   "last_ok": "2026-12-16T00:21:36+00:00",
+   "last_ok": "2026-12-16T06:12:24+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "e17751c70bb2": {
-   "last_ok": "2026-12-16T00:21:40+00:00",
+   "last_ok": "2026-12-16T06:12:27+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "b644c69de38f": {
-   "last_ok": "2026-12-16T00:21:40+00:00",
+   "last_ok": "2026-12-16T06:12:27+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "757de484534b": {
-   "last_ok": "2026-12-16T00:21:40+00:00",
+   "last_ok": "2026-12-16T06:12:27+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "4aa0ce0d79ad": {
-   "last_ok": "2026-12-16T00:21:41+00:00",
+   "last_ok": "2026-12-16T06:12:28+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "1e4c612fd6e3": {
-   "last_ok": "2026-12-16T00:21:43+00:00",
+   "last_ok": "2026-12-16T06:12:30+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "789e4033dfef": {
-   "last_ok": "2026-12-16T00:21:43+00:00",
+   "last_ok": "2026-12-16T06:12:30+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "95412679ee32": {
-   "last_ok": "2026-12-16T00:21:43+00:00",
+   "last_ok": "2026-12-16T06:12:32+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "55702310b204": {
    "last_ok": "2026-12-16T00:21:44+00:00",
-   "last_error": null,
-   "fail_count": 0,
+   "last_error": "ConnectionError: HTTPSConnectionPool(host='kinetic.com.sg', port=443): Max retries exceeded with url: /heartwarestore/ (Caused by NewConnectionError(\"HTTPSConnection(host='kinetic.com.sg', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+   "fail_count": 1,
    "mode": "page"
   },
   "5670a820a7fe": {
-   "last_ok": "2026-12-16T00:21:46+00:00",
+   "last_ok": "2026-12-16T06:16:52+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   }
  },
  "compare_currency": "SGD",
- "updated_at": "2026-12-16T00:21:46+00:00"
+ "updated_at": "2026-12-16T06:16:53+00:00"
 }
