@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "c87f3af7ccc6",
+   "kind": "drop",
+   "title": "20 new vintage items at Collingwood warehouse, incl. pair of 1970's Italian lounge chairs",
+   "summary": "20 new things at the warehouse, including a pair of 1970's Italian lounge chairs in purple fabric. Open Monday to Saturday, 10:30-2:30. Interstate delivery available.",
+   "price": "",
+   "price_value": 0,
+   "price_currency": "",
+   "city": "Melbourne",
+   "country": "AU",
+   "venue": "24 Waterloo Road, Collingwood",
+   "start_date": "",
+   "end_date": "",
+   "confidence": "high",
+   "sold_out": false,
+   "image": "img/c87f3af7ccc6.jpg",
+   "link": "https://www.instagram.com/p/Dg_kCOII_pn/",
+   "source": {
+    "name": "@rexmelbourne",
+    "type": "instagram",
+    "target": "rexmelbourne"
+   },
+   "posted_at": "2026-12-16T02:46:20+00:00",
+   "captured_at": "2026-12-16T07:02:07+00:00",
+   "snapshot": "Best carousel yet \n\n20 new things at the warehouse ❤️\n\n24 Waterloo road, Collingwood \n10:30-2:30\nMonday to Saturday \n\n@rexrugsmelbourne \n@rexartmelbourne \n@reecycled_melbourne \n\nInterstate deliver available ❤️",
+   "price_compare": null
+  },
+  {
    "id": "13fcc429874d",
    "kind": "drop",
    "title": "Vintage brass, aged metals & coastal folk art collection",
@@ -694,8 +721,14 @@
    "last_error": null,
    "fail_count": 0,
    "mode": null
+  },
+  "e13e8273e470": {
+   "last_ok": "2026-12-16T07:02:34+00:00",
+   "last_error": null,
+   "fail_count": 0,
+   "mode": null
   }
  },
- "updated_at": "2026-12-16T06:18:01+00:00",
+ "updated_at": "2026-12-16T07:02:35+00:00",
  "compare_currency": "SGD"
 }
