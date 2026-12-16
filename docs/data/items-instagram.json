@@ -1,6 +1,87 @@
 {
  "items": [
   {
+   "id": "1cdb4433a58c",
+   "kind": "drop",
+   "title": "1982 Mt. Saint Helen Glass Eye Studio handblown art glass paperweight",
+   "summary": "Dome-shaped handblown art glass paperweight with an iridescent finish, by Glass Eye Studio, etched \"MHS 1982\" on the bottom. 2 inches round x 1 inch high. $46 plus shipping, DM to purchase. Seller location and the currency behind \"$\" are not stated.",
+   "price": "$46 (+sh)",
+   "price_value": 46,
+   "price_currency": "",
+   "city": "",
+   "country": "",
+   "venue": "",
+   "start_date": "",
+   "end_date": "",
+   "confidence": "medium",
+   "sold_out": false,
+   "image": "img/1cdb4433a58c.jpg",
+   "link": "https://www.instagram.com/p/Df8VYS9H068/",
+   "source": {
+    "name": "@goodeye_vintage",
+    "type": "instagram",
+    "target": "goodeye_vintage"
+   },
+   "posted_at": "2026-11-20T00:09:10+00:00",
+   "captured_at": "2026-12-16T10:06:38+00:00",
+   "snapshot": "Handblown art glass paperweight made by Mt. Saint Helen Glass Eye Studio. MHS 1982 etched on bottom. Dome shaped. Two inches round x 1 inch high. $46 (+sh) DM to purchase.",
+   "price_compare": null
+  },
+  {
+   "id": "7210b2f20d0c",
+   "kind": "drop",
+   "title": "Austin Productions sculpture of a contemplative woman, attributed to James Barnhill (2002)",
+   "summary": "Decorative impressionistic-style clay durastone sculpture of a barefoot woman in a form-fitting dress, made in 2002 and attributed to James Barnhill for Austin Productions. 21 in high; figure 4 in wide, base 7.25 in wide. $175 plus shipping, DM to purchase. Seller location is not stated; USD is assumed from the bare \"$\" and measurements in inches.",
+   "price": "$175 (+ sh)",
+   "price_value": 175,
+   "price_currency": "USD",
+   "city": "",
+   "country": "",
+   "venue": "",
+   "start_date": "",
+   "end_date": "",
+   "confidence": "medium",
+   "sold_out": false,
+   "image": "img/7210b2f20d0c.jpg",
+   "link": "https://www.instagram.com/p/DgD370cHwWm/",
+   "source": {
+    "name": "@goodeye_vintage",
+    "type": "instagram",
+    "target": "goodeye_vintage"
+   },
+   "posted_at": "2026-11-22T22:25:48+00:00",
+   "captured_at": "2026-12-16T10:06:30+00:00",
+   "snapshot": "Decorative sculpture of a woman in a contemplative pose made in an impressionistic style. Clay durastone made in 2002. Height 21 inches, figure is 4 inches wide and base is 7.25 inches wide. Form fitting dress, bare feet, hand resting on chin. Attributed to James Barnhill for Austin Productions started in Brooklyn, NY in 1952. $175 (+ sh) DM to purchase.",
+   "price_compare": 227.67
+  },
+  {
+   "id": "13284254e35c",
+   "kind": "drop",
+   "title": "Pair of MCM square marble and brass candle holders",
+   "summary": "Pair of mid-century modern (MCM) square candle holders in white marble with grey veining, with cylindrical brass taper cups and felt-lined bottoms. 3 inches square. $28 plus shipping; DM to purchase. Seller location and the currency behind \"$\" are not stated.",
+   "price": "$28 (+sh)",
+   "price_value": 28,
+   "price_currency": "",
+   "city": "",
+   "country": "",
+   "venue": "",
+   "start_date": "",
+   "end_date": "",
+   "confidence": "medium",
+   "sold_out": false,
+   "image": "img/13284254e35c.jpg",
+   "link": "https://www.instagram.com/p/DgWDSnhn83_/",
+   "source": {
+    "name": "@goodeye_vintage",
+    "type": "instagram",
+    "target": "goodeye_vintage"
+   },
+   "posted_at": "2026-11-29T23:51:21+00:00",
+   "captured_at": "2026-12-16T10:06:20+00:00",
+   "snapshot": "Pair of MCM square candle holders. White marble with grey veining and cylindrical brass taper cups. Felt lined bottoms. 3 inches square. $28 (+sh). DM to purchase.",
+   "price_compare": null
+  },
+  {
    "id": "2c16236fda69",
    "kind": "drop",
    "title": "Vintage handmade framed beaded tote (no brand)",
@@ -880,8 +961,14 @@
    "last_error": null,
    "fail_count": 0,
    "mode": null
+  },
+  "456cb3c054be": {
+   "last_ok": "2026-12-16T10:06:46+00:00",
+   "last_error": null,
+   "fail_count": 0,
+   "mode": null
   }
  },
- "updated_at": "2026-12-16T09:21:20+00:00",
+ "updated_at": "2026-12-16T10:06:46+00:00",
  "compare_currency": "SGD"
 }
