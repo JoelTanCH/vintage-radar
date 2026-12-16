@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "2c16236fda69",
+   "kind": "drop",
+   "title": "Vintage handmade framed beaded tote (no brand)",
+   "summary": "Unbranded vintage handmade beaded tote with a floral basket design, matching beaded handle, embossed frame, kiss-lock closure, satin lining and one internal slip pocket. L 23cm x W 5cm x H 16cm, 14.5cm handle drop. Excellent vintage condition with very slight tarnish on hardware. DM to purchase.",
+   "price": "SGD167",
+   "price_value": 167,
+   "price_currency": "SGD",
+   "city": "Singapore",
+   "country": "SG",
+   "venue": "",
+   "start_date": "",
+   "end_date": "",
+   "confidence": "high",
+   "sold_out": false,
+   "image": "img/2c16236fda69.jpg",
+   "link": "https://www.instagram.com/p/DgxexLrEUdn/",
+   "source": {
+    "name": "@wicked_wants",
+    "type": "instagram",
+    "target": "wicked_wants"
+   },
+   "posted_at": "2026-12-10T15:30:57+00:00",
+   "captured_at": "2026-12-16T09:20:45+00:00",
+   "snapshot": "Sometimes you just need ONE.\n\n☔️ No brand\n\nVintage handmade framed beaded tote featuring matching beaded handle, embossed frame, kiss-lock closure, satin lining, and one internal slip pocket\n\nSize: L 23cm x W 5cm x H 16cm, with 14.5cm handle drop\n\nCondition: EXCELLENT vintage - intact structure, no missing or loose beads, clean interior, and vey slight tarnish on hardware\n\nSGD167\n\n📩 DM to enquire/purchase\n\n🔔 A gentle reminder: Vintage and/or preloved items are treasures with a past and may come with flaws or imperfections. We make every effort to include as many details in our description. Kindly inspect all photos to make sure you’re comfortable with the condition before making a purchase.\n•\nwickedwants | vintage | preloved | sgvintage | sgvintageshop | sgpreloved | beadedbag | vintagebeadedbag | sustainablefashion",
+   "price_compare": 167.0
+  },
+  {
    "id": "cd3525961f20",
    "kind": "drop",
    "title": "Orange Plexiglass Cube Table Lamp with Milky Glass and Chrome Tulip Base",
@@ -847,8 +874,14 @@
    "last_error": null,
    "fail_count": 0,
    "mode": null
+  },
+  "304721637396": {
+   "last_ok": "2026-12-16T09:21:20+00:00",
+   "last_error": null,
+   "fail_count": 0,
+   "mode": null
   }
  },
- "updated_at": "2026-12-16T08:30:29+00:00",
+ "updated_at": "2026-12-16T09:21:20+00:00",
  "compare_currency": "SGD"
 }
