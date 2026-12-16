@@ -1,6 +1,60 @@
 {
  "items": [
   {
+   "id": "8d73284b1b81",
+   "kind": "event",
+   "title": "Circular Fashion Hub Gifting Pop-Up (feat. Peppervint Home)",
+   "summary": "Christmas gifting pop-up with vintage trinkets, nostalgic glassware and handcrafted pottery, featuring Peppervint Home. Open Tuesday to Sunday, 11AM–7PM, until 31 January 2027.",
+   "price": "",
+   "price_value": 0,
+   "price_currency": "",
+   "city": "Singapore",
+   "country": "SG",
+   "venue": "Circular Fashion Hub, 298 Jalan Besar, Allenby House, Level 4",
+   "start_date": "2026-12-09",
+   "end_date": "2027-01-31",
+   "confidence": "high",
+   "sold_out": false,
+   "image": "img/8d73284b1b81.jpg",
+   "link": "https://www.instagram.com/p/Dgtx0ADHzcf/",
+   "source": {
+    "name": "@peppervinthome",
+    "type": "instagram",
+    "target": "peppervinthome"
+   },
+   "posted_at": "2026-12-09T05:00:02+00:00",
+   "captured_at": "2026-12-16T03:49:52+00:00",
+   "snapshot": "Some of the best gifts are the ones you can’t find anywhere else. 🏺\n\nExplore vintage trinkets, nostalgic glassware and handcrafted pottery. Perfect for someone who appreciates objects with a little history and character.\n\nFind your Christmas gifts at our Gifting Pop-Up! 🎄\n\n🗓️ Today until 31 January 2027\n🕚 Tuesday – Sunday, 11AM – 7PM\n📍 Circular Fashion Hub, 298 Jalan Besar, Allenby House, Level 4\n\nShop small, support local and gift a little differently this Christmas. 🧡\n\n#CircularFashionHub #CFHGiftingPopup #ChristmasGiftingSG #SupportLocalSG #ChristmasGiftIdeas",
+   "price_compare": null
+  },
+  {
+   "id": "3e88fd38358f",
+   "kind": "event",
+   "title": "December Showroom Openings",
+   "summary": "Vintage/reloved homeware studio open on selected December dates: 10, 13-17, 19 and 21-25 Dec. Hours: 13 & 19 Dec 1-5pm; weekdays 1-5.30pm; Christmas Day 1-4pm. Closed for the year after 25 Dec. Visit by Calendly booking (link in bio) or DM. Complimentary giftwrapping on request.",
+   "price": "",
+   "price_value": 0,
+   "price_currency": "",
+   "city": "Singapore",
+   "country": "SG",
+   "venue": "24 New Industrial Road #04-02, Singapore 536210",
+   "start_date": "2026-12-10",
+   "end_date": "2026-12-25",
+   "confidence": "high",
+   "sold_out": false,
+   "image": "img/3e88fd38358f.jpg",
+   "link": "https://www.instagram.com/p/DguDlsXxQ4B/",
+   "source": {
+    "name": "@peppervinthome",
+    "type": "instagram",
+    "target": "peppervinthome"
+   },
+   "posted_at": "2026-12-09T07:35:47+00:00",
+   "captured_at": "2026-12-16T03:49:43+00:00",
+   "snapshot": "Showroom Openings for Dec!\n\nMissed our recent Christmas market? Fret not, you can still drop by our studio on the following dates below ( please note the different opening times).\n\n13 & 19 Dec: 1-5pm \nWeekdays : 1- 5.30pm\n25 Dec (Christmas) : 1- 4pm\nCLOSED for the year after Christmas Day!\n\n📍 24 New Industrial Road # 04-02, Singapore 536210\n\nChoose vintage / reloved gifting this Christmas ; plus don't hesitate to request for giftwrapping- it's always complimentary! \n\nDo drop us a Calendly booking via the link in our bio or DM if you'd like to drop by! \n\n#sgshopping #sginterior #vintagesg #shoplocalsg christmasSG",
+   "price_compare": null
+  },
+  {
    "id": "1f518fd902e3",
    "kind": "drop",
    "title": "Membo Vintage new showroom: imported vintage decor and collectibles",
@@ -601,8 +655,14 @@
    "last_error": null,
    "fail_count": 0,
    "mode": null
+  },
+  "d9336bef7c03": {
+   "last_ok": "2026-12-16T03:50:20+00:00",
+   "last_error": null,
+   "fail_count": 0,
+   "mode": null
   }
  },
- "updated_at": "2026-12-16T03:00:32+00:00",
+ "updated_at": "2026-12-16T03:50:20+00:00",
  "compare_currency": "SGD"
 }
