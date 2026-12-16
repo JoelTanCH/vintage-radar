@@ -1,6 +1,87 @@
 {
  "items": [
   {
+   "id": "cd3525961f20",
+   "kind": "drop",
+   "title": "Orange Plexiglass Cube Table Lamp with Milky Glass and Chrome Tulip Base",
+   "summary": "Space Age style table lamp with an orange plexiglass cube shade, milky glass globe and chrome tulip base. W20 x D20 x H33 cm. No price or sale status stated; a Weltron stereo cassette recorder also appears in the photo.",
+   "price": "",
+   "price_value": 0,
+   "price_currency": "",
+   "city": "",
+   "country": "",
+   "venue": "",
+   "start_date": "",
+   "end_date": "",
+   "confidence": "medium",
+   "sold_out": false,
+   "image": "img/cd3525961f20.jpg",
+   "link": "https://www.instagram.com/p/Df_mpXginG4/",
+   "source": {
+    "name": "@or_vintage_lamps",
+    "type": "instagram",
+    "target": "or_vintage_lamps"
+   },
+   "posted_at": "2026-11-21T06:37:46+00:00",
+   "captured_at": "2026-12-16T08:30:13+00:00",
+   "snapshot": "Glowing Orange Plexiglass Cube Table Lamp with Milky Glass and Chrome Tulip Base\n\nW20 . D20 . H33 cm \n.\n.\n.\n#plexiglasslamps #spaceage #cubelamp #weltron",
+   "price_compare": null
+  },
+  {
+   "id": "bc81ef60c1a6",
+   "kind": "drop",
+   "title": "Green & Brass Adjustable Swing-Arm Floor Lamp, 1970s",
+   "summary": "1970s adjustable swing-arm floor lamp in brass with a green conical shade. W75 x D26 x H140 cm. No price or location stated.",
+   "price": "",
+   "price_value": 0,
+   "price_currency": "",
+   "city": "",
+   "country": "",
+   "venue": "",
+   "start_date": "",
+   "end_date": "",
+   "confidence": "medium",
+   "sold_out": false,
+   "image": "img/bc81ef60c1a6.jpg",
+   "link": "https://www.instagram.com/p/DgRqKcdDbbL/",
+   "source": {
+    "name": "@or_vintage_lamps",
+    "type": "instagram",
+    "target": "or_vintage_lamps"
+   },
+   "posted_at": "2026-11-28T06:54:49+00:00",
+   "captured_at": "2026-12-16T08:29:48+00:00",
+   "snapshot": "Green & Brass Adjustable Swing-Arm Floor Lamp, 1970s\n\nW75 . D26 . H140 cm\n.\n.\n.\n#swinglamps #brassarmlamp #1970slighting",
+   "price_compare": null
+  },
+  {
+   "id": "051cdcfea33a",
+   "kind": "drop",
+   "title": "Pair of Layered White Plexiglass and Chrome Wall Sconces",
+   "summary": "Pair of space age style wall sconces in layered white plexiglass and chrome, W25 x D16 x H25 cm. No price or location stated.",
+   "price": "",
+   "price_value": 0,
+   "price_currency": "",
+   "city": "",
+   "country": "",
+   "venue": "",
+   "start_date": "",
+   "end_date": "",
+   "confidence": "medium",
+   "sold_out": false,
+   "image": "img/051cdcfea33a.jpg",
+   "link": "https://www.instagram.com/p/Dg93UaqDQ0q/",
+   "source": {
+    "name": "@or_vintage_lamps",
+    "type": "instagram",
+    "target": "or_vintage_lamps"
+   },
+   "posted_at": "2026-12-15T10:56:22+00:00",
+   "captured_at": "2026-12-16T08:29:34+00:00",
+   "snapshot": "Pair of Layered White Plexiglass and Chrome Wall Sconces \n\nW25 . D16 . H25 cm \n.\n.\n.\n#plexiglasslamps #pyramidlamp #spaceagedesign",
+   "price_compare": null
+  },
+  {
    "id": "ede5bf251f2c",
    "kind": "drop",
    "title": "1970s oval mirror with off-white wooden frame",
@@ -760,8 +841,14 @@
    "last_error": null,
    "fail_count": 0,
    "mode": null
+  },
+  "17c6dda95fbc": {
+   "last_ok": "2026-12-16T08:30:29+00:00",
+   "last_error": null,
+   "fail_count": 0,
+   "mode": null
   }
  },
- "updated_at": "2026-12-16T07:44:46+00:00",
+ "updated_at": "2026-12-16T08:30:29+00:00",
  "compare_currency": "SGD"
 }
