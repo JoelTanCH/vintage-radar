@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "ede5bf251f2c",
+   "kind": "drop",
+   "title": "1970s oval mirror with off-white wooden frame",
+   "summary": "1970s oval wall mirror with a wooden frame painted off-white. Excellent condition with only light signs of age; the mirror glass was recently replaced. Height 58 cm, width 47 cm.",
+   "price": "R$1.100",
+   "price_value": 1100,
+   "price_currency": "BRL",
+   "city": "",
+   "country": "BR",
+   "venue": "",
+   "start_date": "",
+   "end_date": "",
+   "confidence": "high",
+   "sold_out": false,
+   "image": "img/ede5bf251f2c.jpg",
+   "link": "https://www.instagram.com/p/Dg0pKgFG47b/",
+   "source": {
+    "name": "@vintagecromo",
+    "type": "instagram",
+    "target": "vintagecromo"
+   },
+   "posted_at": "2026-12-11T20:59:31+00:00",
+   "captured_at": "2026-12-16T07:44:18+00:00",
+   "snapshot": "Espelho 70’s.\n\nMoldura em madeira com acabamento pintado na tonalidade off-white. A peça encontra-se em excelente estado de conservação, apresentando apenas leves sinais naturais do tempo. O espelho foi substituído recentemente.\n\nAltura 58cm | largura 47cm \n\nR$1.100",
+   "price_compare": 247.47
+  },
+  {
    "id": "c87f3af7ccc6",
    "kind": "drop",
    "title": "20 new vintage items at Collingwood warehouse, incl. pair of 1970's Italian lounge chairs",
@@ -727,8 +754,14 @@
    "last_error": null,
    "fail_count": 0,
    "mode": null
+  },
+  "431c2e2f2c11": {
+   "last_ok": "2026-12-16T07:44:46+00:00",
+   "last_error": null,
+   "fail_count": 0,
+   "mode": null
   }
  },
- "updated_at": "2026-12-16T07:02:35+00:00",
+ "updated_at": "2026-12-16T07:44:46+00:00",
  "compare_currency": "SGD"
 }
