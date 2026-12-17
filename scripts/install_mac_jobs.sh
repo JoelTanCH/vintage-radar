@@ -25,7 +25,4 @@ PLIST
 # PROFILES_PER_RUN profiles (scraper/fetch_instagram.py).
 install_job com.vintage-radar.instagram instagram_mac.sh ~/Library/Logs/vintage-radar-instagram.log \
   "<key>StartInterval</key><integer>2400</integer>"
-# Telegram chat: always listening, restarted if it stops.
-install_job com.vintage-radar.chat telegram_chat_mac.sh ~/Library/Logs/vintage-radar-chat.log \
-  "<key>RunAtLoad</key><true/><key>KeepAlive</key><true/>"
-echo "Mac jobs installed: Instagram every 40 min, Telegram chat always on"
+echo "Mac job installed: Instagram every 40 min"

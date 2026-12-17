@@ -5,7 +5,7 @@ set -eo pipefail
 cd "${0:A:h}/.."
 source scripts/mac_env.sh
 echo "=== $(date '+%F %T')"
-git pull -q --rebase --autostash   # the Telegram chat may have uncommitted edits here
+git pull -q --rebase
 # Backup for GitHub's unreliable schedule (on 14 Dec it skipped 8 hourly triggers in a row): when the website data
 # is 4.5h+ old and no refresh is queued or running, start one, e.g. data from 09:00 -> refresh started at 13:30.
 if .venv/bin/python -c 'import datetime as d, json, sys
@@ -19,5 +19,5 @@ git add docs/data docs/img data
 git diff --cached --quiet && exit 0
 git commit -q -m "instagram refresh $(date -u +%FT%TZ)"
 # The GitHub (websites) run may push in between; it never touches the Instagram files, so a rebase is conflict-free.
-for attempt in 1 2 3; do git pull -q --rebase --autostash && git push -q && exit 0; sleep 30; done
+for attempt in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 30; done
 exit 1

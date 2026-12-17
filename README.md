@@ -39,13 +39,7 @@ baseline: those items appear on the dashboard but don't trigger alerts.
    bot a message, copy the bot token, then run `zsh scripts/install_instagram_mac.sh <burner>`. It keeps its own copy of
    the repo in `~/.vintage-radar`, private settings in `~/.config/vintage-radar/env`, and a launchd job that runs
    every 40 min while the Mac is awake (log: `~/Library/Logs/vintage-radar-instagram.log`). Re-run it to refresh the login.
-7. **Telegram chat (on the Mac, installed with step 6).** Anything you send the bot goes to Claude Code in
-   `~/.vintage-radar` and the reply comes back, e.g. "why no alerts today?" or "hide Kooloo and commit". One ongoing
-   conversation; send `/new` to start over. Only your chat is answered. Claude can edit and commit; the chat
-   pulls/pushes GitHub for it. Its shell is sandboxed and can't read your private settings or Instagram login
-   (`scraper/telegram_chat.py`; log:
-   `~/Library/Logs/vintage-radar-chat.log`). Answers only while the Mac is awake; messages sent while it sleeps are
-   answered when it wakes (within 24h). After changing a Mac job, run `zsh scripts/install_mac_jobs.sh`.
+   After changing the job, run `zsh scripts/install_mac_jobs.sh`.
    To stop it: `launchctl bootout gui/$(id -u)/com.vintage-radar.instagram`.
 
 ## Managing sources
