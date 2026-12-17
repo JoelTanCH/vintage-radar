@@ -1,6 +1,60 @@
 {
  "items": [
   {
+   "id": "103bd4514340",
+   "kind": "drop",
+   "title": "Fritz Hansen Lily 3208 chairs, 50th anniversary edition (walnut veneer)",
+   "summary": "Arne Jacobsen-designed Fritz Hansen Lily 3208 armchairs in walnut veneer, special 50th anniversary edition with the anniversary tag under each seat. Comes with removable Fritz Hansen black leather seat pads. DM the seller to view; no price or location stated.",
+   "price": "",
+   "price_value": 0,
+   "price_currency": "",
+   "city": "",
+   "country": "",
+   "venue": "",
+   "start_date": "",
+   "end_date": "",
+   "confidence": "medium",
+   "sold_out": false,
+   "image": "img/103bd4514340.jpg",
+   "link": "https://www.instagram.com/p/DgUvIBLklX3/",
+   "source": {
+    "name": "@objects.re",
+    "type": "instagram",
+    "target": "objects.re"
+   },
+   "posted_at": "2026-11-29T11:35:54+00:00",
+   "captured_at": "2026-12-17T05:26:43+00:00",
+   "snapshot": "Fritz Hansen’s Lily 3208 chairs in walnut veneer, a special 50th anniversary edition. Designed by Arne Jacobsen, each one has the anniversary tag under the seat. Comes with Fritz Hansen black leather removable seat pads.\n\nComfy enough for long dinners, beautiful enough to just look at. Dm me if you’d like to view these sculptural beauties!\n\n#fritzhansen #lilychair",
+   "price_compare": null
+  },
+  {
+   "id": "e711929eea0b",
+   "kind": "drop",
+   "title": "Fritz Hansen Swan 3320 Chair by Arne Jacobsen (two available)",
+   "summary": "Two original Fritz Hansen Swan 3320 chairs designed by Arne Jacobsen, in original mustard fabric with matt brushed aluminium bases. Described as in excellent condition. DM the seller to view; no price stated.",
+   "price": "",
+   "price_value": 0,
+   "price_currency": "",
+   "city": "",
+   "country": "",
+   "venue": "",
+   "start_date": "",
+   "end_date": "",
+   "confidence": "medium",
+   "sold_out": false,
+   "image": "img/e711929eea0b.jpg",
+   "link": "https://www.instagram.com/p/Dghc_oikjr4/",
+   "source": {
+    "name": "@objects.re",
+    "type": "instagram",
+    "target": "objects.re"
+   },
+   "posted_at": "2026-12-04T10:07:36+00:00",
+   "captured_at": "2026-12-17T05:26:35+00:00",
+   "snapshot": "The Fritz Hansen Swan 3320 Chair designed by Arne Jacobsen was one of his most celebrated designs. I have two with the original beautiful mustard fabric and matt brushed aluminium base. In excellent condition.\n\nthis is my first time having original swan chairs and some first impressions: the curves are beautiful from all angles. they are really quite compact and would fit a small apartment without being too loud (compared to something like the egg chair also by arne jacobsen)… they are light and easy to move around yet have a solid construction that’s obvious as soon as you sit in them.\n\ndm me if you wanna see these beauties! 🦢🦢🦢",
+   "price_compare": null
+  },
+  {
    "id": "561c2892137e",
    "kind": "drop",
    "title": "Hand-Turned Wooden Bulbous Vase",
@@ -1072,8 +1126,14 @@
    "last_error": null,
    "fail_count": 0,
    "mode": null
+  },
+  "73c387c60efd": {
+   "last_ok": "2026-12-17T05:26:56+00:00",
+   "last_error": null,
+   "fail_count": 0,
+   "mode": null
   }
  },
- "updated_at": "2026-12-17T04:39:57+00:00",
+ "updated_at": "2026-12-17T05:26:56+00:00",
  "compare_currency": "SGD"
 }
