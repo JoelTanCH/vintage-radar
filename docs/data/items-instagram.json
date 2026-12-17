@@ -1,6 +1,87 @@
 {
  "items": [
   {
+   "id": "561c2892137e",
+   "kind": "drop",
+   "title": "Hand-Turned Wooden Bulbous Vase",
+   "summary": "Hand-turned wooden vase with a bulbous, lobed body from England, maker unknown. H 18cm x W 23.5cm. Product code C095. Listed as available.",
+   "price": "SGD 170",
+   "price_value": 170,
+   "price_currency": "SGD",
+   "city": "Singapore",
+   "country": "SG",
+   "venue": "",
+   "start_date": "",
+   "end_date": "",
+   "confidence": "high",
+   "sold_out": false,
+   "image": "img/561c2892137e.jpg",
+   "link": "https://www.instagram.com/p/DgzNhnLIzJr/",
+   "source": {
+    "name": "@altneusg",
+    "type": "instagram",
+    "target": "altneusg"
+   },
+   "posted_at": "2026-12-11T07:38:46+00:00",
+   "captured_at": "2026-12-17T03:57:29+00:00",
+   "snapshot": "❛ AVAILABLE ❜\n\nBrand: UNKNOWN\nOrigin: England\nItem: Hand-Turned Wooden Bulbous Vase\nPrice: SGD 170\nDimensions: H:18cm x W:23.5cm\nProduct Code: C095",
+   "price_compare": 170.0
+  },
+  {
+   "id": "b3f287c42802",
+   "kind": "drop",
+   "title": "Lilien Porzellen Alice Blue Glüwein Set",
+   "summary": "1970 Austrian porcelain Glüwein set in pale blue with dark blue bands; photo shows a jug and four handleless mugs. Jug H 14.7cm x W 9.2cm, mug H 7.7cm x W 6.7cm. Product code C107. Listed as available.",
+   "price": "SGD 105",
+   "price_value": 105,
+   "price_currency": "SGD",
+   "city": "Singapore",
+   "country": "SG",
+   "venue": "",
+   "start_date": "",
+   "end_date": "",
+   "confidence": "high",
+   "sold_out": false,
+   "image": "img/b3f287c42802.jpg",
+   "link": "https://www.instagram.com/p/DgzP_GVI5nC/",
+   "source": {
+    "name": "@altneusg",
+    "type": "instagram",
+    "target": "altneusg"
+   },
+   "posted_at": "2026-12-11T08:00:16+00:00",
+   "captured_at": "2026-12-17T03:57:21+00:00",
+   "snapshot": "❛ AVAILABLE ❜\n\nBrand: Lilien Porzellen\nOrigin: 1970, Austria\nItem: Alice Blue Glüwein Set\nPrice: SGD 105\nDimensions: Jug: H:14.7cm x W:9.2cm, Mug: H:7.7cm x W:6.7cm\nProduct Code: C107",
+   "price_compare": 105.0
+  },
+  {
+   "id": "ac67da804e67",
+   "kind": "event",
+   "title": "altNEU × Littlebotany at Queer Xmas",
+   "summary": "altNEU and Littlebotany pop up at Queer Xmas on Saturday 12 December, 12-6pm, with vintage treasures, plants and pre-loved vessels, including an exclusive Vintage Plant Merch Combo (plants potted in vintage glassware) available only at the event.",
+   "price": "",
+   "price_value": 0,
+   "price_currency": "",
+   "city": "Singapore",
+   "country": "SG",
+   "venue": "Salud / Slippery Slope",
+   "start_date": "2026-12-12",
+   "end_date": "2026-12-12",
+   "confidence": "high",
+   "sold_out": false,
+   "image": "img/ac67da804e67.jpg",
+   "link": "https://www.instagram.com/p/DgzyWwKS8BE/",
+   "source": {
+    "name": "@altneusg",
+    "type": "instagram",
+    "target": "altneusg"
+   },
+   "posted_at": "2026-12-11T13:01:31+00:00",
+   "captured_at": "2026-12-17T03:57:13+00:00",
+   "snapshot": "🎄✨ A VERY QUEER LITTLE CHRISTMAS COLLAB!\n\nTwo worlds collide this Christmas!\n\naltNEU × Littlebotany are bringing you a little something special for Queer Xmas this Saturday.\n\nThink vintage treasures, leafy companions and pre-loved vessels finding new life. We've put together an exclusive Vintage Plant Merch Combo, available ONLY at Queer Xmas.\n\nBecause Christmas is better with a little character, a little colour and something delightfully unconventional. 😉\n\nCome find us, celebrate love in all its forms, meet some plant babies and perhaps take home a little green companion (or two).\n\n📍 Salud / Slippery Slope\n📅 Saturday, 12 December, 12-6pm\n🎁 Exclusive Vintage Plant Merch Combo\n✨ Only available at Queer Xmas!\n\nCome for the festivities, leave with something a little different.\n\nLove, plants & a little queer Christmas magic. ❤️🌿\n\n#littlebotanysg #altNEU #queerxmas #vintage #plantsplantsplants",
+   "price_compare": null
+  },
+  {
    "id": "1cdb4433a58c",
    "kind": "drop",
    "title": "1982 Mt. Saint Helen Glass Eye Studio handblown art glass paperweight",
@@ -979,8 +1060,14 @@
    "last_error": null,
    "fail_count": 0,
    "mode": null
+  },
+  "9ab03b57faca": {
+   "last_ok": "2026-12-17T03:57:45+00:00",
+   "last_error": null,
+   "fail_count": 0,
+   "mode": null
   }
  },
- "updated_at": "2026-12-17T03:07:00+00:00",
+ "updated_at": "2026-12-17T03:57:45+00:00",
  "compare_currency": "SGD"
 }
