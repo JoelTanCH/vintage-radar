@@ -1,6 +1,60 @@
 {
  "items": [
   {
+   "id": "57c48555c6dd",
+   "kind": "drop",
+   "title": "Marei Keramik Fat Lava vase, West German pottery",
+   "summary": "Vintage West German Fat Lava vase by Marei Keramik with a handle, glossy red glaze and rough charcoal-black volcanic texture. Available in the VintageRetroVases Etsy shop; no price or location stated.",
+   "price": "",
+   "price_value": 0,
+   "price_currency": "",
+   "city": "",
+   "country": "",
+   "venue": "VintageRetroVases (Etsy)",
+   "start_date": "",
+   "end_date": "",
+   "confidence": "high",
+   "sold_out": false,
+   "image": "img/57c48555c6dd.jpg",
+   "link": "https://www.instagram.com/p/Dg-xBvLiM_4/",
+   "source": {
+    "name": "@mier_vintageretrovases",
+    "type": "instagram",
+    "target": "mier_vintageretrovases"
+   },
+   "posted_at": "2026-12-15T19:20:38+00:00",
+   "captured_at": "2026-12-17T09:54:25+00:00",
+   "snapshot": "Bold Fat Lava vase by Marei Keramik West German pottery. The glossy red-glaze creates a dramatic contrast with the rough, charcoal-black volcanic texture. \n\nA piece with a strong personality! \n\nAvailable in my Etsy shop VintageRetroVases — link in bio.\n\n#MareiKeramik #WestGermanPottery #FatLava #FatLavaPottery #WestGermanCeramics #MidCenturyPottery #MidCenturyModern #1970sDesign #1970sCeramics #GermanPottery #VintageCeramics #VintagePottery #SculpturalCeramics #TexturedCeramics #VolcanicGlaze #RedCeramics #CeramicArt #CollectibleCeramics #VintageVase #EuropeanPottery #RetroDesign #MidCenturyInterior #VintageInterior #CeramicCollectors #VintageHomeDecor #VintageRetroVases",
+   "price_compare": null
+  },
+  {
+   "id": "71fe0bb9c319",
+   "kind": "drop",
+   "title": "Junghans Electronic Ato-Mat ceramic wall clock, West Germany, 1960s",
+   "summary": "1960s West German Junghans wall clock with a square ceramic case patterned in warm yellow, cream and blue-grey, and a white dial marked \"Junghans electronic\" and \"Ato-Mat\". Available in the VintageRetroVases Etsy shop; no price or shop location stated.",
+   "price": "",
+   "price_value": 0,
+   "price_currency": "",
+   "city": "",
+   "country": "",
+   "venue": "VintageRetroVases (Etsy)",
+   "start_date": "",
+   "end_date": "",
+   "confidence": "high",
+   "sold_out": false,
+   "image": "img/71fe0bb9c319.jpg",
+   "link": "https://www.instagram.com/p/DhBW4-eiFBP/",
+   "source": {
+    "name": "@mier_vintageretrovases",
+    "type": "instagram",
+    "target": "mier_vintageretrovases"
+   },
+   "posted_at": "2026-12-16T19:29:58+00:00",
+   "captured_at": "2026-12-17T09:54:17+00:00",
+   "snapshot": "Beautiful Junghans ceramic wall clock from West Germany, dating to the 1960s. The square ceramic case features a lovely retro pattern in warm yellow, soft cream and cool blue-grey, paired with a clean white dial and understated numerals.\n\nAvailable in my Etsy shop VintageRetroVases — link in bio.\n\n#Junghans #JunghansClock #JunghansElectronic #MidCenturyClock #MidCenturyDesign #MidCenturyModern #WestGermanDesign #WestGermanPottery #WestGermany #VintageWallClock #CeramicClock #VintageClock #1960sDesign #SixtiesDesign #RetroInteriors #VintageInteriors #MidCenturyInteriors #GermanDesign #GermanCeramics #VintageCeramics #RetroDesign #DesignCollectors #VintageHomeDecor #AuthenticVintage #VintageRetroVases",
+   "price_compare": null
+  },
+  {
    "id": "d6b86b6e70de",
    "kind": "drop",
    "title": "Vintage wood veneer marquetry wall art",
@@ -1026,7 +1080,7 @@
    "mode": null
   },
   "9cbe434dd042": {
-   "last_ok": "2026-12-15T04:27:44+00:00",
+   "last_ok": "2026-12-17T09:54:41+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": null
@@ -1194,6 +1248,6 @@
    "mode": null
   }
  },
- "updated_at": "2026-12-17T09:11:26+00:00",
+ "updated_at": "2026-12-17T09:54:41+00:00",
  "compare_currency": "SGD"
 }
