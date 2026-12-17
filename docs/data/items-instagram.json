@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "d6b86b6e70de",
+   "kind": "drop",
+   "title": "Vintage wood veneer marquetry wall art",
+   "summary": "Newly arrived vintage wood veneer marquetry wall art showing a bouquet of flowers in a diamond-patterned vase, with a light wood border. No price or location stated.",
+   "price": "",
+   "price_value": 0,
+   "price_currency": "",
+   "city": "",
+   "country": "",
+   "venue": "",
+   "start_date": "",
+   "end_date": "",
+   "confidence": "high",
+   "sold_out": false,
+   "image": "img/d6b86b6e70de.jpg",
+   "link": "https://www.instagram.com/p/DhAC8OPPuzq/",
+   "source": {
+    "name": "@nooshavintage",
+    "type": "instagram",
+    "target": "nooshavintage"
+   },
+   "posted_at": "2026-12-16T07:17:03+00:00",
+   "captured_at": "2026-12-17T08:20:53+00:00",
+   "snapshot": "Incredible vintage wood veneer marquetry wall art, new in!",
+   "price_compare": null
+  },
+  {
    "id": "f724a4fa4a5b",
    "kind": "drop",
    "title": "Vintage Cartier watches at Née",
@@ -987,7 +1014,7 @@
    "mode": null
   },
   "eea4a44eb7ba": {
-   "last_ok": "2026-12-15T02:47:04+00:00",
+   "last_ok": "2026-12-17T08:21:12+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": null
@@ -1167,6 +1194,6 @@
    "mode": null
   }
  },
- "updated_at": "2026-12-17T07:38:00+00:00",
+ "updated_at": "2026-12-17T08:21:12+00:00",
  "compare_currency": "SGD"
 }
