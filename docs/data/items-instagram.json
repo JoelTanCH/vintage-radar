@@ -1092,7 +1092,7 @@
    "mode": null
   },
   "eee471182cd2": {
-   "last_ok": "2026-12-15T06:18:19+00:00",
+   "last_ok": "2026-12-17T11:24:13+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": null
@@ -1248,6 +1248,6 @@
    "mode": null
   }
  },
- "updated_at": "2026-12-17T10:41:31+00:00",
+ "updated_at": "2026-12-17T11:24:13+00:00",
  "compare_currency": "SGD"
 }
