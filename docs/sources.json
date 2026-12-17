@@ -535,6 +535,22 @@
    "city": "Tokyo",
    "alert": true,
    "enabled": true
+  },
+  {
+   "name": "Loom + Kiln",
+   "type": "website",
+   "target": "https://loomandkiln.com",
+   "city": "",
+   "alert": true,
+   "enabled": true
+  },
+  {
+   "name": "Oedo Antique Market",
+   "type": "website",
+   "target": "https://www.antique-market.jp/english/",
+   "city": "Tokyo",
+   "alert": true,
+   "enabled": true
   }
  ]
 }
