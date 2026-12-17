@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "f724a4fa4a5b",
+   "kind": "drop",
+   "title": "Vintage Cartier watches at Née",
+   "summary": "Née vintage store is promoting its vintage Cartier watches for Christmas, mentioning Tank and Santos models. The photo shows five gold-toned rectangular watches on leather straps with a red Cartier box. No prices, specific listings or location are given.",
+   "price": "",
+   "price_value": 0,
+   "price_currency": "",
+   "city": "",
+   "country": "",
+   "venue": "Née",
+   "start_date": "",
+   "end_date": "",
+   "confidence": "medium",
+   "sold_out": false,
+   "image": "img/f724a4fa4a5b.jpg",
+   "link": "https://www.instagram.com/p/DhB15Ubkv5Z/",
+   "source": {
+    "name": "@theneevintage.store",
+    "type": "instagram",
+    "target": "theneevintage.store"
+   },
+   "posted_at": "2026-12-17T00:00:01+00:00",
+   "captured_at": "2026-12-17T06:54:58+00:00",
+   "snapshot": "Dear Santa, I’ve been very good this year. Still.\n\nA little more quality time in 2027, please. Preferably in the form of a vintage Cartier. \n\nA Tank, a Santos… surprise me.\n\nFind yours at Née this Christmas. 🎄🎁\n\n#cartierwatch #cartiertank #cartiersantos #vintagecartier #thenéevintagestore",
+   "price_compare": null
+  },
+  {
    "id": "103bd4514340",
    "kind": "drop",
    "title": "Fritz Hansen Lily 3208 chairs, 50th anniversary edition (walnut veneer)",
@@ -948,7 +975,7 @@
  ],
  "source_status": {
   "3de05eeaaae4": {
-   "last_ok": "2026-12-14T05:58:19+00:00",
+   "last_ok": "2026-12-17T06:55:22+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": null
@@ -1140,6 +1167,6 @@
    "mode": null
   }
  },
- "updated_at": "2026-12-17T06:11:57+00:00",
+ "updated_at": "2026-12-17T06:55:22+00:00",
  "compare_currency": "SGD"
 }
