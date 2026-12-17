@@ -1110,7 +1110,7 @@
    "mode": null
   },
   "f26035950b55": {
-   "last_ok": "2026-12-15T08:37:31+00:00",
+   "last_ok": "2026-12-17T13:38:19+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": null
@@ -1248,6 +1248,6 @@
    "mode": null
   }
  },
- "updated_at": "2026-12-17T12:55:48+00:00",
+ "updated_at": "2026-12-17T13:38:19+00:00",
  "compare_currency": "SGD"
 }
