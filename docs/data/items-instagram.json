@@ -1,6 +1,60 @@
 {
  "items": [
   {
+   "id": "1fa01be0c16c",
+   "kind": "drop",
+   "title": "Post Design Collective — Catalogue 14",
+   "summary": "Catalogue 14 of vintage/design furniture now live on postdesigncollective.com. The photo shows a Bertoia diamond chair, an Eames folding screen, a leather safari lounge chair, chrome folding chairs and a rattan stool.",
+   "price": "",
+   "price_value": 0,
+   "price_currency": "",
+   "city": "",
+   "country": "",
+   "venue": "postdesigncollective.com",
+   "start_date": "2026-12-16",
+   "end_date": "",
+   "confidence": "medium",
+   "sold_out": false,
+   "image": "img/1fa01be0c16c.jpg",
+   "link": "https://www.instagram.com/p/DhBu0UcDWSY/",
+   "source": {
+    "name": "@postdesigncollective",
+    "type": "instagram",
+    "target": "postdesigncollective"
+   },
+   "posted_at": "2026-12-16T22:59:02+00:00",
+   "captured_at": "2026-12-18T06:07:53+00:00",
+   "snapshot": "Catalogue 14, live at postdesigncollective.com. Link in Bio, enjoy. ✌️🤝",
+   "price_compare": null
+  },
+  {
+   "id": "de6ed0818c4a",
+   "kind": "drop",
+   "title": "Favourites from recent drop – vintage mugs",
+   "summary": "Highlights from the shop's latest drop: vintage brown ceramic mugs and a white milk-glass cowboy/rodeo mug shown on a metal grid wall shelf.",
+   "price": "",
+   "price_value": 0,
+   "price_currency": "",
+   "city": "",
+   "country": "",
+   "venue": "",
+   "start_date": "",
+   "end_date": "",
+   "confidence": "medium",
+   "sold_out": false,
+   "image": "img/de6ed0818c4a.jpg",
+   "link": "https://www.instagram.com/p/DhEUovuDW-e/",
+   "source": {
+    "name": "@postdesigncollective",
+    "type": "instagram",
+    "target": "postdesigncollective"
+   },
+   "posted_at": "2026-12-17T23:07:59+00:00",
+   "captured_at": "2026-12-18T06:07:44+00:00",
+   "snapshot": "Some of the favourites from our most recent drop ✌️",
+   "price_compare": null
+  },
+  {
    "id": "75c93384bbfe",
    "kind": "drop",
    "title": "Pair of antique engraved shell casings with mirrored nude pinups",
@@ -1173,7 +1227,7 @@
    "mode": null
   },
   "d0be7142c136": {
-   "last_ok": "2026-12-15T14:32:56+00:00",
+   "last_ok": "2026-12-18T06:08:04+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": null
@@ -1275,6 +1329,6 @@
    "mode": null
   }
  },
- "updated_at": "2026-12-18T05:22:56+00:00",
+ "updated_at": "2026-12-18T06:08:04+00:00",
  "compare_currency": "SGD"
 }
