@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "5d4d5b377e75",
+   "kind": "event",
+   "title": "antenna WINTER SALE (30–40% OFF)",
+   "summary": "Online sale: selected Nordic vintage items 30–40% off, Dec 18 1pm – Dec 22 midnight.",
+   "price": "",
+   "price_value": 0,
+   "price_currency": "",
+   "city": "Japan",
+   "country": "JP",
+   "venue": "antenna online shop",
+   "start_date": "2026-12-18",
+   "end_date": "2026-12-22",
+   "confidence": "medium",
+   "sold_out": false,
+   "image": "",
+   "link": "https://antenna.ocnk.net/product-group/581",
+   "source": {
+    "name": "Antenna Vintage",
+    "type": "website",
+    "target": "https://antenna.ocnk.net"
+   },
+   "posted_at": "",
+   "captured_at": "2026-12-18T06:34:27+00:00",
+   "snapshot": "北欧ヴィンテージランプと雑貨のオンラインショップ｜antenna\n北欧ヴィンテージ雑貨とランプ／北欧インテリアのオンラインショップ antenna｜2006年から運営\n北欧ヴィンテージランプと雑貨のオンラインショップ｜antenna\n暮らしにやさしく寄り添える、北欧の手仕事インテリアをお届けします。\n メニュー\n <javascript:void(0);>\na n t e n n a\n <https://antenna.ocnk.net/>\n商品検索\n <javascript:void(0);>\nカート\n <https://antenna.ocnk.net/cart>\n検索\n <javascript:void(0);>\n文字サイズ\n:\nホーム\n <https://antenna.ocnk.net/>\n会員ログイン\n <https://antenna.ocnk.net/member-login>\nマイページ\n <https://antenna.ocnk.net/member>\n新規登録はこちら\n <https://antenna.ocnk.net/register>\nお問い合せ\n <https://antenna.ocnk.net/contact>\n <javascript:void(0);>\n <javascript:void(0);>\n[image https://antenna.ocnk.net/data/antenna/image/high.quality/20261211_970816.jpg]\n <https://antenna.ocnk.net/new>\n[image https://antenna.ocnk.net/data/antenna/image/high.quality/20261208_03c1d9.jpg]\n[image https://antenna.ocnk.net/data/antenna/_/696d6167652f686967682e7175616c6974792f32303236313230385f3033633164392e6a7067003130300000660066.jpg]\n <https://antenna.ocnk.net/new>\n[image https://antenna.ocnk.net/data/antenna/image/high.quality/20261203_45ba4b.jpg]\n[image https://antenna.ocnk.net/data/antenna/_/696d6167652f686967682e7175616c6974792f32303236313230335f3435626134622e6a7067003130300000660066.jpg]\n <https://antenna.ocnk.net/new>\n[image https://antenna.ocnk.net/data/antenna/image/high.quality/20261201_d0d681.jpg]\n[image https://antenna.ocnk.net/data/antenna/_/696d6167652f686967682e7175616c6974792f3230323",
+   "price_compare": null
+  },
+  {
    "id": "49b250e5d3f9",
    "kind": "drop",
    "title": "Royal Copenhagen Tenera Coffee Cup (510/3287)",
@@ -4191,210 +4218,210 @@
  ],
  "source_status": {
   "475056dec9f6": {
-   "last_ok": "2026-12-18T02:22:07+00:00",
+   "last_ok": "2026-12-18T06:33:29+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "2898f0dde304": {
-   "last_ok": "2026-12-18T02:22:07+00:00",
+   "last_ok": "2026-12-18T06:33:30+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "c41464d3eb2b": {
-   "last_ok": "2026-12-18T02:22:10+00:00",
+   "last_ok": "2026-12-18T06:33:32+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "eaf98306de4f": {
-   "last_ok": "2026-12-18T02:22:10+00:00",
+   "last_ok": "2026-12-18T06:33:46+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "2648fb133236": {
-   "last_ok": "2026-12-17T21:11:51+00:00",
-   "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://www.fleamapket.com/",
-   "fail_count": 1,
+   "last_ok": "2026-12-18T06:33:51+00:00",
+   "last_error": null,
+   "fail_count": 0,
    "mode": "page"
   },
   "cd522208f00b": {
-   "last_ok": "2026-12-18T02:22:11+00:00",
+   "last_ok": "2026-12-18T06:33:51+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "909b232af531": {
-   "last_ok": "2026-12-18T02:22:11+00:00",
+   "last_ok": "2026-12-18T06:33:52+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "2957a1a1a3ab": {
-   "last_ok": "2026-12-18T02:22:12+00:00",
+   "last_ok": "2026-12-18T06:33:52+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "d2ba0d35b277": {
-   "last_ok": "2026-12-18T02:22:12+00:00",
+   "last_ok": "2026-12-18T06:33:53+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "1ec840367fa1": {
-   "last_ok": "2026-12-18T02:22:12+00:00",
+   "last_ok": "2026-12-18T06:33:53+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "d2753be07806": {
-   "last_ok": "2026-12-18T02:22:13+00:00",
+   "last_ok": "2026-12-18T06:33:54+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "ef6a45f91e38": {
-   "last_ok": "2026-12-18T02:22:13+00:00",
+   "last_ok": "2026-12-18T06:33:54+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "c54ad4e678a7": {
-   "last_ok": "2026-12-18T02:22:13+00:00",
+   "last_ok": "2026-12-18T06:33:55+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "26ba9bb9b176": {
-   "last_ok": "2026-12-18T02:22:14+00:00",
+   "last_ok": "2026-12-18T06:33:55+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "6e38719bddbe": {
-   "last_ok": "2026-12-18T02:22:14+00:00",
+   "last_ok": "2026-12-18T06:33:56+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "2d895cb5675b": {
-   "last_ok": "2026-12-18T02:22:15+00:00",
+   "last_ok": "2026-12-18T06:33:56+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "8972a2f3b292": {
-   "last_ok": "2026-12-18T02:22:15+00:00",
+   "last_ok": "2026-12-18T06:33:56+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "62ff6c46cf51": {
-   "last_ok": "2026-12-18T02:22:15+00:00",
+   "last_ok": "2026-12-18T06:33:57+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "2079a8008395": {
-   "last_ok": "2026-12-18T02:22:15+00:00",
+   "last_ok": "2026-12-18T06:33:57+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "09330f56abf6": {
-   "last_ok": "2026-12-18T02:22:16+00:00",
+   "last_ok": "2026-12-18T06:33:58+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "15cde35e0923": {
-   "last_ok": "2026-12-18T02:22:16+00:00",
+   "last_ok": "2026-12-18T06:33:58+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "eb12019317c5": {
-   "last_ok": "2026-12-18T02:22:17+00:00",
+   "last_ok": "2026-12-18T06:34:27+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "81029dcadf18": {
-   "last_ok": "2026-12-18T02:22:17+00:00",
+   "last_ok": "2026-12-18T06:34:27+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "e17751c70bb2": {
-   "last_ok": "2026-12-18T02:22:20+00:00",
+   "last_ok": "2026-12-18T06:34:31+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "b644c69de38f": {
-   "last_ok": "2026-12-18T02:22:20+00:00",
+   "last_ok": "2026-12-18T06:34:31+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "757de484534b": {
-   "last_ok": "2026-12-18T02:22:21+00:00",
+   "last_ok": "2026-12-18T06:34:31+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "4aa0ce0d79ad": {
-   "last_ok": "2026-12-18T02:22:21+00:00",
+   "last_ok": "2026-12-18T06:34:31+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "1e4c612fd6e3": {
-   "last_ok": "2026-12-18T02:22:23+00:00",
+   "last_ok": "2026-12-18T06:34:34+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "789e4033dfef": {
-   "last_ok": "2026-12-18T02:22:24+00:00",
+   "last_ok": "2026-12-18T06:34:34+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "95412679ee32": {
-   "last_ok": "2026-12-18T02:22:27+00:00",
+   "last_ok": "2026-12-18T06:35:01+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "55702310b204": {
-   "last_ok": "2026-12-17T21:12:06+00:00",
-   "last_error": "ConnectionError: HTTPSConnectionPool(host='kinetic.com.sg', port=443): Max retries exceeded with url: /heartwarestore/ (Caused by NewConnectionError(\"HTTPSConnection(host='kinetic.com.sg', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-   "fail_count": 1,
+   "last_ok": "2026-12-18T06:35:01+00:00",
+   "last_error": null,
+   "fail_count": 0,
    "mode": "page"
   },
   "5670a820a7fe": {
-   "last_ok": "2026-12-18T02:26:47+00:00",
+   "last_ok": "2026-12-18T06:35:05+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "e9130574b81c": {
-   "last_ok": "2026-12-18T02:26:47+00:00",
+   "last_ok": "2026-12-18T06:35:05+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "ada8fdb3279b": {
-   "last_ok": "2026-12-17T21:12:10+00:00",
-   "last_error": "ConnectionError: HTTPSConnectionPool(host='www.antique-market.jp', port=443): Max retries exceeded with url: /english/ (Caused by NameResolutionError(\"HTTPSConnection(host='www.antique-market.jp', port=443): Failed to resolve 'www.antique-market.jp' ([Errno -3] Temporary failure in name resolution)\"",
-   "fail_count": 1,
+   "last_ok": "2026-12-18T06:35:06+00:00",
+   "last_error": null,
+   "fail_count": 0,
    "mode": "page"
   }
  },
  "compare_currency": "SGD",
- "updated_at": "2026-12-18T02:27:26+00:00"
+ "updated_at": "2026-12-18T06:35:06+00:00"
 }
