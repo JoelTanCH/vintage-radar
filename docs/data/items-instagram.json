@@ -295,7 +295,7 @@
    "posted_at": "2026-11-22T22:25:48+00:00",
    "captured_at": "2026-12-16T10:06:30+00:00",
    "snapshot": "Decorative sculpture of a woman in a contemplative pose made in an impressionistic style. Clay durastone made in 2002. Height 21 inches, figure is 4 inches wide and base is 7.25 inches wide. Form fitting dress, bare feet, hand resting on chin. Attributed to James Barnhill for Austin Productions started in Brooklyn, NY in 1952. $175 (+ sh) DM to purchase.",
-   "price_compare": 227.97
+   "price_compare": 227.79
   },
   {
    "id": "13284254e35c",
@@ -457,7 +457,7 @@
    "posted_at": "2026-12-11T20:59:31+00:00",
    "captured_at": "2026-12-16T07:44:18+00:00",
    "snapshot": "Espelho 70’s.\n\nMoldura em madeira com acabamento pintado na tonalidade off-white. A peça encontra-se em excelente estado de conservação, apresentando apenas leves sinais naturais do tempo. O espelho foi substituído recentemente.\n\nAltura 58cm | largura 47cm \n\nR$1.100",
-   "price_compare": 249.06
+   "price_compare": 250.29
   },
   {
    "id": "c87f3af7ccc6",
@@ -1116,7 +1116,7 @@
    "mode": null
   },
   "b70fc20b5398": {
-   "last_ok": "2026-12-15T09:31:39+00:00",
+   "last_ok": "2026-12-18T02:26:52+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": null
@@ -1248,6 +1248,6 @@
    "mode": null
   }
  },
- "updated_at": "2026-12-17T13:38:19+00:00",
+ "updated_at": "2026-12-18T02:26:52+00:00",
  "compare_currency": "SGD"
 }
