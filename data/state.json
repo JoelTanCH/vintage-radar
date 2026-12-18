@@ -1037,12 +1037,21 @@
   "8474c0fd2aef": "2026-12-17T21:11:56+00:00",
   "f7bb12005d4a": "2026-12-18T02:22:13+00:00",
   "5d4d5b377e75": "2026-12-18T06:34:27+00:00",
-  "ae33a3bef1b1": "2026-12-18T11:10:41+00:00"
+  "ae33a3bef1b1": "2026-12-18T11:10:41+00:00",
+  "5ca5e3482918": "2026-12-18T15:52:11+00:00",
+  "58421cb7c77e": "2026-12-18T15:52:13+00:00",
+  "f4289af47fdc": "2026-12-18T15:52:13+00:00",
+  "b15cccb8f089": "2026-12-18T15:52:13+00:00",
+  "621245d64edb": "2026-12-18T15:52:13+00:00",
+  "316f99d18949": "2026-12-18T15:52:13+00:00",
+  "8c1cef3d98ed": "2026-12-18T15:52:13+00:00",
+  "a1472434c286": "2026-12-18T15:52:13+00:00",
+  "11502133614b": "2026-12-18T15:52:13+00:00"
  },
  "sources": {
   "475056dec9f6": {
    "mode": "page",
-   "last_ok": "2026-12-18T11:10:36+00:00",
+   "last_ok": "2026-12-18T15:52:02+00:00",
    "last_error": null,
    "sold_out": [],
    "page_hash": "417b3fbbc207bf15b3b513f92f4006067bf3ef70",
@@ -1050,7 +1059,7 @@
   },
   "2898f0dde304": {
    "mode": "page",
-   "last_ok": "2026-12-18T11:10:36+00:00",
+   "last_ok": "2026-12-18T15:52:03+00:00",
    "last_error": null,
    "sold_out": [],
    "page_hash": "e69e84fb4c313727fe33e0ff1168d8bcc2e5d113",
@@ -1058,13 +1067,13 @@
   },
   "c41464d3eb2b": {
    "mode": "page",
-   "last_ok": "2026-12-18T11:10:37+00:00",
+   "last_ok": "2026-12-18T15:52:06+00:00",
    "last_error": null,
    "fail_count": 0
   },
   "eaf98306de4f": {
    "mode": "page",
-   "last_ok": "2026-12-18T11:10:37+00:00",
+   "last_ok": "2026-12-18T15:52:06+00:00",
    "last_error": null,
    "sold_out": [],
    "page_hash": "4dc020a27fcf1d0a1380b17c7728ba52799eb3b8",
@@ -1072,7 +1081,7 @@
   },
   "2648fb133236": {
    "mode": "page",
-   "last_ok": "2026-12-18T11:10:38+00:00",
+   "last_ok": "2026-12-18T15:52:06+00:00",
    "last_error": null,
    "sold_out": [],
    "page_hash": "3e41516ac121f84aa5245b29515e65cda22eab13",
@@ -1084,7 +1093,7 @@
     "currency": "AUD",
     "country": "AU"
    },
-   "last_ok": "2026-12-18T11:10:38+00:00",
+   "last_ok": "2026-12-18T15:52:07+00:00",
    "last_error": null,
    "sold_out": [
     "554b89bf1e58",
@@ -1112,7 +1121,7 @@
     "currency": "AUD",
     "country": "AU"
    },
-   "last_ok": "2026-12-18T11:10:39+00:00",
+   "last_ok": "2026-12-18T15:52:07+00:00",
    "last_error": null,
    "sold_out": [
     "7abae2679c54",
@@ -1174,7 +1183,7 @@
     "currency": "CAD",
     "country": "CA"
    },
-   "last_ok": "2026-12-18T11:10:39+00:00",
+   "last_ok": "2026-12-18T15:52:08+00:00",
    "last_error": null,
    "sold_out": [
     "44b38a0d7321",
@@ -1224,7 +1233,7 @@
     "currency": "EUR",
     "country": "NL"
    },
-   "last_ok": "2026-12-18T11:10:39+00:00",
+   "last_ok": "2026-12-18T15:52:09+00:00",
    "last_error": null,
    "sold_out": [
     "4f63e25cf58e",
@@ -1269,7 +1278,7 @@
     "currency": "EUR",
     "country": "DE"
    },
-   "last_ok": "2026-12-18T11:10:40+00:00",
+   "last_ok": "2026-12-18T15:52:09+00:00",
    "last_error": null,
    "sold_out": [
     "09217274219f",
@@ -1315,7 +1324,7 @@
     "currency": "USD",
     "country": "SG"
    },
-   "last_ok": "2026-12-18T11:10:40+00:00",
+   "last_ok": "2026-12-18T15:52:10+00:00",
    "last_error": null,
    "sold_out": [
     "2a93ed04c083",
@@ -1348,7 +1357,7 @@
     "currency": "USD",
     "country": "US"
    },
-   "last_ok": "2026-12-18T11:10:40+00:00",
+   "last_ok": "2026-12-18T15:52:10+00:00",
    "last_error": null,
    "sold_out": [
     "090e8206e384",
@@ -1380,7 +1389,7 @@
     "currency": "USD",
     "country": "JP"
    },
-   "last_ok": "2026-12-18T11:10:41+00:00",
+   "last_ok": "2026-12-18T15:52:11+00:00",
    "last_error": null,
    "sold_out": [
     "8fcc18bd06fb",
@@ -1429,7 +1438,7 @@
     "currency": "SGD",
     "country": "SG"
    },
-   "last_ok": "2026-12-18T11:10:41+00:00",
+   "last_ok": "2026-12-18T15:52:11+00:00",
    "last_error": null,
    "sold_out": [
     "1d6e318ea8af",
@@ -1464,7 +1473,7 @@
     "currency": "SGD",
     "country": "SG"
    },
-   "last_ok": "2026-12-18T11:10:41+00:00",
+   "last_ok": "2026-12-18T15:52:11+00:00",
    "last_error": null,
    "sold_out": [
     "cd670377db8f",
@@ -1484,7 +1493,7 @@
     "currency": "USD",
     "country": "US"
    },
-   "last_ok": "2026-12-18T11:10:42+00:00",
+   "last_ok": "2026-12-18T15:52:12+00:00",
    "last_error": null,
    "sold_out": [
     "529b8254f56b",
@@ -1521,7 +1530,7 @@
     "currency": "MYR",
     "country": "MY"
    },
-   "last_ok": "2026-12-18T11:10:42+00:00",
+   "last_ok": "2026-12-18T15:52:12+00:00",
    "last_error": null,
    "sold_out": [
     "bdf01e7c34ce",
@@ -1552,7 +1561,7 @@
     "currency": "SGD",
     "country": "SG"
    },
-   "last_ok": "2026-12-18T11:10:42+00:00",
+   "last_ok": "2026-12-18T15:52:13+00:00",
    "last_error": null,
    "sold_out": [
     "8212231480c4",
@@ -1612,7 +1621,7 @@
     "currency": "JPY",
     "country": "JP"
    },
-   "last_ok": "2026-12-18T11:10:43+00:00",
+   "last_ok": "2026-12-18T15:52:13+00:00",
    "last_error": null,
    "sold_out": [
     "f2d328a26db0",
@@ -1674,14 +1683,14 @@
     "currency": "GBP",
     "country": "GB"
    },
-   "last_ok": "2026-12-18T11:10:43+00:00",
+   "last_ok": "2026-12-18T15:52:13+00:00",
    "last_error": null,
    "sold_out": [],
    "fail_count": 0
   },
   "15cde35e0923": {
    "mode": "page",
-   "last_ok": "2026-12-18T11:10:43+00:00",
+   "last_ok": "2026-12-18T15:52:14+00:00",
    "last_error": null,
    "sold_out": [],
    "page_hash": "e244661e1ead657cb838d7590c6ba3b85bd23aae",
@@ -1689,26 +1698,10 @@
   },
   "eb12019317c5": {
    "mode": "page",
-   "last_ok": "2026-12-18T11:11:27+00:00",
+   "last_ok": "2026-12-18T15:52:41+00:00",
    "last_error": null,
-   "sold_out": [
-    "abe2c73267cd",
-    "18c493ba0e0f",
-    "faf99a977482",
-    "927e8aa12081",
-    "378f9fdcb478",
-    "3f44d0767f05",
-    "85e03b3b4375",
-    "299970139b89",
-    "999f2bcd4134",
-    "246c2a619c47",
-    "e37b7be273cc",
-    "9c6deb15dae6",
-    "ee027e510d64",
-    "49ed26d5de6a",
-    "3ae33e74a322"
-   ],
-   "page_hash": "07de07b9972be6c491f17f2a7d36414ddc9deeea",
+   "sold_out": [],
+   "page_hash": "41cc4b58d9a06588e2a600d485373adc480eaf8b",
    "fail_count": 0
   },
   "81029dcadf18": {
@@ -1717,7 +1710,7 @@
     "currency": "SGD",
     "country": "SG"
    },
-   "last_ok": "2026-12-18T11:11:27+00:00",
+   "last_ok": "2026-12-18T15:52:42+00:00",
    "last_error": null,
    "sold_out": [
     "22a79ace3b83",
@@ -1743,7 +1736,7 @@
   },
   "e17751c70bb2": {
    "mode": "page",
-   "last_ok": "2026-12-18T11:11:29+00:00",
+   "last_ok": "2026-12-18T15:52:45+00:00",
    "last_error": null,
    "sold_out": [],
    "page_hash": "ef6bf789fec2e660fabc039769a19184da746ddd",
@@ -1751,7 +1744,7 @@
   },
   "b644c69de38f": {
    "mode": "page",
-   "last_ok": "2026-12-18T11:11:30+00:00",
+   "last_ok": "2026-12-18T15:52:46+00:00",
    "last_error": null,
    "sold_out": [],
    "page_hash": "64f6a3fff2041ea9b3b5bb0b7d118a17de7aa10b",
@@ -1759,7 +1752,7 @@
   },
   "757de484534b": {
    "mode": "page",
-   "last_ok": "2026-12-18T11:11:30+00:00",
+   "last_ok": "2026-12-18T15:52:46+00:00",
    "last_error": null,
    "sold_out": [],
    "page_hash": "3c397122638f27bf6f7dbade20f980406cec72b1",
@@ -1767,7 +1760,7 @@
   },
   "4aa0ce0d79ad": {
    "mode": "page",
-   "last_ok": "2026-12-18T11:11:30+00:00",
+   "last_ok": "2026-12-18T15:52:46+00:00",
    "last_error": null,
    "sold_out": [],
    "page_hash": "8f59c903bf9f9942c4279341d0b634f32ac94901",
@@ -1775,7 +1768,7 @@
   },
   "1e4c612fd6e3": {
    "mode": "page",
-   "last_ok": "2026-12-18T11:11:32+00:00",
+   "last_ok": "2026-12-18T15:52:49+00:00",
    "last_error": null,
    "sold_out": [],
    "page_hash": "c8bd4bdec86351bae484f93b67679fda058221d7",
@@ -1783,7 +1776,7 @@
   },
   "789e4033dfef": {
    "mode": "page",
-   "last_ok": "2026-12-18T11:11:33+00:00",
+   "last_ok": "2026-12-18T15:52:49+00:00",
    "last_error": null,
    "sold_out": [
     "592ccf90c052",
@@ -1797,7 +1790,7 @@
   },
   "95412679ee32": {
    "mode": "page",
-   "last_ok": "2026-12-18T11:11:33+00:00",
+   "last_ok": "2026-12-18T15:52:49+00:00",
    "last_error": null,
    "sold_out": [
     "55ca57b5f082",
@@ -1811,7 +1804,7 @@
   },
   "55702310b204": {
    "mode": "page",
-   "last_ok": "2026-12-18T11:11:33+00:00",
+   "last_ok": "2026-12-18T15:52:50+00:00",
    "last_error": null,
    "sold_out": [],
    "page_hash": "c520562201fa1211d633b996377948daea2c4731",
@@ -1825,7 +1818,7 @@
     "71d7ca490bec"
    ],
    "page_hash": "6e6fe3bb72e1577698d881682c5a0912eddc152d",
-   "last_ok": "2026-12-18T11:12:27+00:00",
+   "last_ok": "2026-12-18T15:52:51+00:00",
    "last_error": null,
    "fail_count": 0
   },
@@ -1857,7 +1850,7 @@
     "52804fd43496",
     "3ed5c4eda924"
    ],
-   "last_ok": "2026-12-18T11:12:28+00:00",
+   "last_ok": "2026-12-18T15:52:52+00:00",
    "last_error": null,
    "fail_count": 0
   },
@@ -1865,7 +1858,7 @@
    "mode": "page",
    "sold_out": [],
    "page_hash": "d45f0e717f185a7110a18e897dc60067839ee89f",
-   "last_ok": "2026-12-18T11:12:28+00:00",
+   "last_ok": "2026-12-18T15:52:52+00:00",
    "last_error": null,
    "fail_count": 0
   }
