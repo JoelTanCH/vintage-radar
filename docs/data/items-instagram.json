@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "75c93384bbfe",
+   "kind": "drop",
+   "title": "Pair of antique engraved shell casings with mirrored nude pinups",
+   "summary": "Two large antique shell casings (trench art), highly polished and engraved with mirrored nude pinup figures. Suggested for use as candelabra. Available via link in bio; order by end of week for Christmas delivery.",
+   "price": "",
+   "price_value": 0,
+   "price_currency": "",
+   "city": "Los Angeles",
+   "country": "US",
+   "venue": "",
+   "start_date": "",
+   "end_date": "",
+   "confidence": "medium",
+   "sold_out": false,
+   "image": "img/75c93384bbfe.jpg",
+   "link": "https://www.instagram.com/p/DhDmLWlFqAg/",
+   "source": {
+    "name": "@_____trinket_____",
+    "type": "instagram",
+    "target": "_____trinket_____"
+   },
+   "posted_at": "2026-12-17T16:22:01+00:00",
+   "captured_at": "2026-12-18T04:35:49+00:00",
+   "snapshot": "Two antique engraved large shell casings in high polish depicting mirrored nude pinups.\nCould be cool as candelabra available at link in bio. If you order something for Xmas by the end of the week it I’ll arrive on time!",
+   "price_compare": null
+  },
+  {
    "id": "57c48555c6dd",
    "kind": "drop",
    "title": "Marei Keramik Fat Lava vase, West German pottery",
@@ -1134,7 +1161,7 @@
    "mode": null
   },
   "6061df063b52": {
-   "last_ok": "2026-12-15T12:59:53+00:00",
+   "last_ok": "2026-12-18T04:36:06+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": null
@@ -1248,6 +1275,6 @@
    "mode": null
   }
  },
- "updated_at": "2026-12-18T03:52:08+00:00",
+ "updated_at": "2026-12-18T04:36:06+00:00",
  "compare_currency": "SGD"
 }
