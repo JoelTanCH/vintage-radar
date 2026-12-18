@@ -1,6 +1,87 @@
 {
  "items": [
   {
+   "id": "7c99adea4a7f",
+   "kind": "drop",
+   "title": "Arne Jacobsen for Fritz Hansen Series 7 Chair in Blue (2002)",
+   "summary": "Blue Fritz Hansen Series 7 chair by Arne Jacobsen, made in Denmark, from around 2002. The listing says it is in good condition with a sturdy back and some signs of use. It measures W46 x D40 x H45/82 cm. No price is given; ask the seller.",
+   "price": "",
+   "price_value": 0,
+   "price_currency": "",
+   "city": "Bangkok",
+   "country": "TH",
+   "venue": "Membo Vintage",
+   "start_date": "",
+   "end_date": "",
+   "confidence": "medium",
+   "sold_out": false,
+   "image": "img/7c99adea4a7f.jpg",
+   "link": "https://www.instagram.com/p/DhAMhm0klaw/",
+   "source": {
+    "name": "@membo_vintage",
+    "type": "instagram",
+    "target": "membo_vintage"
+   },
+   "posted_at": "2026-12-16T08:40:09+00:00",
+   "captured_at": "2026-12-18T08:24:37+00:00",
+   "snapshot": "Arne Jacobsen for Fritz Hansen Series 7 Chair in Blue Made in Denmark 2002s สภาพดี หลังแข็งแรง มีร่องรอยจากการใช้งานบ้างตามภาพ ขนาดกว้าง 46 ซม ลึก 40 ซม สูง 45/82 ซม สนใจสอบถามได้ค่ะ #membo_vintage",
+   "price_compare": null
+  },
+  {
+   "id": "b6a39690a14d",
+   "kind": "drop",
+   "title": "Space Age acrylic coffee/side table from Germany",
+   "summary": "Vintage Space Age acrylic coffee/side table on casters with bottle holders and magazine rack, from Germany. Good condition with some wear; dust inside one hard-to-clean spot. W57 x D48 x H29 cm. 6,900 THB. #membo_vintage",
+   "price": "6,900 บาท",
+   "price_value": 6900,
+   "price_currency": "THB",
+   "city": "",
+   "country": "TH",
+   "venue": "",
+   "start_date": "",
+   "end_date": "",
+   "confidence": "medium",
+   "sold_out": false,
+   "image": "img/b6a39690a14d.jpg",
+   "link": "https://www.instagram.com/p/DhAsgejEhvH/",
+   "source": {
+    "name": "@membo_vintage",
+    "type": "instagram",
+    "target": "membo_vintage"
+   },
+   "posted_at": "2026-12-16T13:19:37+00:00",
+   "captured_at": "2026-12-18T08:24:27+00:00",
+   "snapshot": "SpaceAge Coffee table/acrylic side table from Grrmany สภาพดี มีร่องรอยการใช้งานบ้าง ดูจากรูปสุดท้าย มีฝุ่นเลอะด้านใน ทำความสะอาดจุดนั้นยากหน่อยค่ะ ขนาดกว้าง 57 ซม ลึก 48 ซม สูง 29 ซม ขาย 6,900 บาท #membo_vintage",
+   "price_compare": 263.88
+  },
+  {
+   "id": "6bb0789c36c3",
+   "kind": "drop",
+   "title": "Blue Steel Wave Magazine / Vinyl Record Rack",
+   "summary": "Heavy, sturdy blue steel wave-shaped rack for magazines or vinyl records. Good condition with some signs of use. 35 cm wide, 43 cm deep; the slots are 28, 22, 18 and 13 cm high. Price on request.",
+   "price": "",
+   "price_value": 0,
+   "price_currency": "",
+   "city": "",
+   "country": "TH",
+   "venue": "membo_vintage",
+   "start_date": "2026-12-17",
+   "end_date": "",
+   "confidence": "medium",
+   "sold_out": false,
+   "image": "img/6bb0789c36c3.jpg",
+   "link": "https://www.instagram.com/p/DhEHVYoErQ7/",
+   "source": {
+    "name": "@membo_vintage",
+    "type": "instagram",
+    "target": "membo_vintage"
+   },
+   "posted_at": "2026-12-17T21:11:45+00:00",
+   "captured_at": "2026-12-18T08:24:19+00:00",
+   "snapshot": "Magazine Rack, Vinyl Record Rack วัสดุเป็นเหล็กมีน้ำหนัก ทนทาน สภาพดี มีร่องรอยจากการใช้งานบ้าง ขนาดกว้าง 35 ซม ลึก 43 ซม สูงตามลำดับช่อง 28,22,18 และ 13 ซม สนใจสอบถามได้ค่ะ #membo_vintage",
+   "price_compare": null
+  },
+  {
    "id": "1fa01be0c16c",
    "kind": "drop",
    "title": "Post Design Collective — Catalogue 14",
@@ -1245,7 +1326,7 @@
    "mode": null
   },
   "6af2dc2ad3fa": {
-   "last_ok": "2026-12-16T03:00:28+00:00",
+   "last_ok": "2026-12-18T08:24:47+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": null
@@ -1329,6 +1410,6 @@
    "mode": null
   }
  },
- "updated_at": "2026-12-18T07:38:12+00:00",
+ "updated_at": "2026-12-18T08:24:47+00:00",
  "compare_currency": "SGD"
 }
