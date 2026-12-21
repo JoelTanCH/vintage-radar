@@ -1359,7 +1359,7 @@
    "mode": null
   },
   "b70fc20b5398": {
-   "last_ok": "2026-12-18T02:26:52+00:00",
+   "last_ok": "2026-12-21T11:26:45+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": null
@@ -1491,6 +1491,6 @@
    "mode": null
   }
  },
- "updated_at": "2026-12-21T10:45:35+00:00",
+ "updated_at": "2026-12-21T11:26:45+00:00",
  "compare_currency": "SGD"
 }
