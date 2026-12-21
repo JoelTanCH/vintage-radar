@@ -892,33 +892,6 @@
    "price_compare": null
   },
   {
-   "id": "1f518fd902e3",
-   "kind": "drop",
-   "title": "Membo Vintage new showroom: imported vintage decor and collectibles",
-   "summary": "Membo Vintage has a newly finished room of imported decorative pieces, some very rare, collected over more than 10 years and now open for viewing at Sukhaphiban 5 Soi 25. The photo shows designer-style furniture and objects including an elephant stool, bird figure, gummy bear lamps, rocket lava lamp, Braun-style radio, red typewriter, Supreme items and an orange swivel chair. No prices or opening hours are given.",
-   "price": "",
-   "price_value": 0,
-   "price_currency": "",
-   "city": "Bangkok",
-   "country": "TH",
-   "venue": "Membo Vintage, Sukhaphiban 5 Soi 25",
-   "start_date": "",
-   "end_date": "",
-   "confidence": "medium",
-   "sold_out": false,
-   "image": "img/1f518fd902e3.jpg",
-   "link": "https://www.instagram.com/p/DgAB1y0kuxU/",
-   "source": {
-    "name": "@membo_vintage",
-    "type": "instagram",
-    "target": "membo_vintage"
-   },
-   "posted_at": "2026-11-21T10:35:23+00:00",
-   "captured_at": "2026-12-16T03:00:08+00:00",
-   "snapshot": "Where is it??? เป็นคำถามในหัวของใครหลายคน… ห้องใหม่เพิ่งสร้างเสร็จไม่นานค่ะ มีของตกแต่งน่ารักๆ นำเข้าทั้งหมด บางชิ้นหายากมาก เก็บสะสมมานานเกิน 10 ปี จากนักสะสมจนกลายมาแบ่งปัน ผลัดกันชม สามารถเข้าชมสินค้าได้ที่ สุขาภิบาล 5 ซอย 25 แล้วพบกันนะคะ #membo_vintage",
-   "price_compare": null
-  },
-  {
    "id": "ad3dd75b7ff3",
    "kind": "drop",
    "title": "Full Catalogue online launch (with Open Studio)",
@@ -1380,7 +1353,7 @@
    "mode": null
   },
   "f26035950b55": {
-   "last_ok": "2026-12-17T13:38:19+00:00",
+   "last_ok": "2026-12-21T10:45:35+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": null
@@ -1518,6 +1491,6 @@
    "mode": null
   }
  },
- "updated_at": "2026-12-21T09:55:59+00:00",
+ "updated_at": "2026-12-21T10:45:35+00:00",
  "compare_currency": "SGD"
 }
