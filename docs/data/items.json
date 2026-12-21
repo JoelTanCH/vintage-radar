@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "b9f8837ca735",
+   "kind": "drop",
+   "title": "Beth Breyen Royal Copenhagen Tenera Small Decorative Dish (140/2882)",
+   "summary": "Decorative",
+   "price": "SGD 90.00",
+   "price_value": 90.0,
+   "price_currency": "SGD",
+   "city": "",
+   "country": "SG",
+   "venue": "",
+   "start_date": "",
+   "end_date": "",
+   "confidence": "high",
+   "sold_out": false,
+   "image": "https://cdn.shopify.com/s/files/1/0905/9552/4881/files/beth-breyen-royal-copenhagen-tenera-small-decorative-dish-140-2882-1.jpg?v=1797841744",
+   "link": "https://nordicwaresstore.com/products/beth-breyen-royal-copenhagen-tenera-small-decorative-dish-140-2882",
+   "source": {
+    "name": "Nordic Wares",
+    "type": "website",
+    "target": "https://nordicwaresstore.com"
+   },
+   "posted_at": "2026-12-21T16:33:33+08:00",
+   "captured_at": "2026-12-21T11:26:22+00:00",
+   "snapshot": "Beth Breyen Royal Copenhagen Tenera Small Decorative Dish (140/2882)\nRare vintage Royal Copenhagen Tenera small decorative dish, model number 140/2882. Decorated with stylised fruit motif. Designed by Beth Breyen, Denmark 1960s. In excellent vintage condition, underside marked with backstamp.\nDimensions: Length 11 cm, width 11 cm",
+   "price_compare": 90.0
+  },
+  {
    "id": "3f4f3ba24a94",
    "kind": "drop",
    "title": "Marianne Johnson Royal Copenhagen Tenera Small Decorative Dish (221/2882)",
@@ -3203,32 +3230,6 @@
    "price_compare": 39.49
   },
   {
-   "id": "537f7d88fd76",
-   "kind": "drop",
-   "title": "曲木の持ち手付きかご",
-   "summary": "Bentwood basket with handle",
-   "price": "6,900円",
-   "price_value": 6900,
-   "price_currency": "JPY",
-   "city": "Japan",
-   "country": "JP",
-   "venue": "antenna (online)",
-   "start_date": "",
-   "end_date": "",
-   "confidence": "high",
-   "image": "img/537f7d88fd76.jpg",
-   "link": "https://antenna.ocnk.net/product/40350",
-   "source": {
-    "name": "Antenna Vintage",
-    "type": "website",
-    "target": "https://antenna.ocnk.net"
-   },
-   "posted_at": "",
-   "captured_at": "2026-12-13T07:31:37+00:00",
-   "snapshot": "5f6461383635622e6a70670036303000534f4c44204f555400740066.jpg]\n曲線の美しい木製ウォールシェルフ\n[\nFVM261-21101\n]\n <https://antenna.ocnk.net/product/40347>\n[image https://antenna.ocnk.net/data/antenna/_/70726f647563742f32303236313231315f3532366636332e6a7067003630300000740066.jpg]\nKARL HOLMBERG チークのレターホルダー\n[\nAVM261-21106\n]\n9,900\n円\n(税込)\n <https://antenna.ocnk.net/product/40352>\n[image https://antenna.ocnk.net/data/antenna/_/70726f647563742f32303236313231315f3630313066302e6a7067003630300000740066.jpg]\n木製の持ち手付きかご／スポンコリ\n[\nAVM261-21105\n]\n4,900\n円\n(税込)\n <https://antenna.ocnk.net/product/40351>\n[image https://antenna.ocnk.net/data/antenna/_/70726f647563742f32303236313231315f3436383238382e6a7067003630300000740066.jpg]\n曲木の持ち手付きかご\n[\nAVM261-21104\n]\n6,900\n円\n(税込)\n <https://antenna.ocnk.net/product/40350>\n[image https://antenna.ocnk.net/data/antenna/_/70726f647563742f32303236313231315f3230633666382e6a70670036303000534f4c44204f555400740066.jpg]\n白樺の脚付き小さな木箱\n[\nAVM261-21103\n]\n <https://antenna.ocnk.net/product/40349>\n[image https://antenna.ocnk.net/data/antenna/_/70726f647563742f32303236313230385f6361386635302e6a70670036303000534f4c44204f555400740066.jpg]\n3段の籐ウォールポケット\n[\nFVM261-20805\n]\n <https://antenna.ocnk.net/product/40346>\n[image https://antenna.ocnk.net/data/antenna/_/70726f647563742f32303236313230385f6431366436642e6a7067003630300000740066.jpg]\n籐編みの持ち手かご\n[\nAVM261-20804\n]\n8,900\n円\n(税込)\n <https://antenna.ocnk.net/",
-   "price_compare": 55.61
-  },
-  {
    "id": "bc76dce94429",
    "kind": "drop",
    "title": "Nils Thorsson Royal Copenhagen Baca Vase (726/3208)",
@@ -4427,210 +4428,210 @@
  ],
  "source_status": {
   "475056dec9f6": {
-   "last_ok": "2026-12-21T06:04:39+00:00",
+   "last_ok": "2026-12-21T11:26:11+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "2898f0dde304": {
-   "last_ok": "2026-12-21T06:04:41+00:00",
+   "last_ok": "2026-12-21T11:26:11+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "c41464d3eb2b": {
-   "last_ok": "2026-12-21T06:04:42+00:00",
+   "last_ok": "2026-12-21T11:26:13+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "eaf98306de4f": {
-   "last_ok": "2026-12-21T06:04:42+00:00",
+   "last_ok": "2026-12-21T11:26:13+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "2648fb133236": {
-   "last_ok": "2026-12-21T06:04:52+00:00",
+   "last_ok": "2026-12-21T11:26:18+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "cd522208f00b": {
-   "last_ok": "2026-12-21T06:04:52+00:00",
+   "last_ok": "2026-12-21T11:26:18+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "909b232af531": {
-   "last_ok": "2026-12-21T06:04:53+00:00",
+   "last_ok": "2026-12-21T11:26:19+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "2957a1a1a3ab": {
-   "last_ok": "2026-12-21T06:04:53+00:00",
+   "last_ok": "2026-12-21T11:26:19+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "d2ba0d35b277": {
-   "last_ok": "2026-12-21T06:04:53+00:00",
+   "last_ok": "2026-12-21T11:26:20+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "1ec840367fa1": {
-   "last_ok": "2026-12-21T06:04:54+00:00",
+   "last_ok": "2026-12-21T11:26:20+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "d2753be07806": {
-   "last_ok": "2026-12-21T06:04:54+00:00",
+   "last_ok": "2026-12-21T11:26:21+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "ef6a45f91e38": {
-   "last_ok": "2026-12-21T06:04:54+00:00",
+   "last_ok": "2026-12-21T11:26:21+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "c54ad4e678a7": {
-   "last_ok": "2026-12-21T06:04:54+00:00",
+   "last_ok": "2026-12-21T11:26:21+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "26ba9bb9b176": {
-   "last_ok": "2026-12-21T06:04:55+00:00",
+   "last_ok": "2026-12-21T11:26:22+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "6e38719bddbe": {
-   "last_ok": "2026-12-21T06:04:55+00:00",
+   "last_ok": "2026-12-21T11:26:22+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "2d895cb5675b": {
-   "last_ok": "2026-12-21T06:04:55+00:00",
+   "last_ok": "2026-12-21T11:26:22+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "8972a2f3b292": {
-   "last_ok": "2026-12-21T06:04:56+00:00",
+   "last_ok": "2026-12-21T11:26:23+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "62ff6c46cf51": {
-   "last_ok": "2026-12-21T06:04:56+00:00",
+   "last_ok": "2026-12-21T11:26:23+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "2079a8008395": {
-   "last_ok": "2026-12-21T06:04:56+00:00",
+   "last_ok": "2026-12-21T11:26:23+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "09330f56abf6": {
-   "last_ok": "2026-12-21T06:04:56+00:00",
+   "last_ok": "2026-12-21T11:26:24+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "15cde35e0923": {
-   "last_ok": "2026-12-21T06:04:57+00:00",
+   "last_ok": "2026-12-21T11:26:24+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "eb12019317c5": {
-   "last_ok": "2026-12-21T06:04:58+00:00",
+   "last_ok": "2026-12-21T11:27:09+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "81029dcadf18": {
-   "last_ok": "2026-12-21T06:04:58+00:00",
+   "last_ok": "2026-12-21T11:27:09+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "e17751c70bb2": {
-   "last_ok": "2026-12-21T06:05:02+00:00",
+   "last_ok": "2026-12-21T11:27:15+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "b644c69de38f": {
-   "last_ok": "2026-12-21T06:05:02+00:00",
+   "last_ok": "2026-12-21T11:27:15+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "757de484534b": {
-   "last_ok": "2026-12-21T06:05:02+00:00",
+   "last_ok": "2026-12-21T11:27:15+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "4aa0ce0d79ad": {
-   "last_ok": "2026-12-21T06:05:03+00:00",
+   "last_ok": "2026-12-21T11:27:15+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "1e4c612fd6e3": {
-   "last_ok": "2026-12-21T06:05:05+00:00",
+   "last_ok": "2026-12-21T11:27:17+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "789e4033dfef": {
-   "last_ok": "2026-12-21T06:05:05+00:00",
+   "last_ok": "2026-12-21T11:27:53+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "95412679ee32": {
-   "last_ok": "2026-12-21T06:05:11+00:00",
+   "last_ok": "2026-12-21T11:28:19+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "55702310b204": {
    "last_ok": "2026-12-21T01:16:18+00:00",
-   "last_error": "ConnectionError: HTTPSConnectionPool(host='kinetic.com.sg', port=443): Max retries exceeded with url: /heartwarestore/ (Caused by NewConnectionError(\"HTTPSConnection(host='kinetic.com.sg', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-   "fail_count": 1,
+   "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://kinetic.com.sg/heartwarestore/",
+   "fail_count": 2,
    "mode": "page"
   },
   "5670a820a7fe": {
-   "last_ok": "2026-12-21T06:09:31+00:00",
+   "last_ok": "2026-12-21T11:29:02+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "e9130574b81c": {
-   "last_ok": "2026-12-21T06:09:31+00:00",
+   "last_ok": "2026-12-21T11:29:02+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "ada8fdb3279b": {
-   "last_ok": "2026-12-21T06:09:34+00:00",
+   "last_ok": "2026-12-21T11:29:02+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   }
  },
  "compare_currency": "SGD",
- "updated_at": "2026-12-21T06:09:34+00:00"
+ "updated_at": "2026-12-21T11:29:02+00:00"
 }
