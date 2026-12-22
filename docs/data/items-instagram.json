@@ -1,6 +1,60 @@
 {
  "items": [
   {
+   "id": "afdfb3d7b287",
+   "kind": "drop",
+   "title": "Pair of 70's nesting side tables (Dupla de mesinhas ninho 70's)",
+   "summary": "Set of two 1970s nesting tables with dark brown tubular steel frames. One has a clear glass top and the other a smoked glass top. Good condition with light marks. M: H43 W41 D43cm; G: H47 W46 D48cm.",
+   "price": "R$ 1.500",
+   "price_value": 1500,
+   "price_currency": "BRL",
+   "city": "",
+   "country": "BR",
+   "venue": "",
+   "start_date": "",
+   "end_date": "",
+   "confidence": "medium",
+   "sold_out": false,
+   "image": "img/afdfb3d7b287.jpg",
+   "link": "https://www.instagram.com/p/DhLmqv2m4XL/",
+   "source": {
+    "name": "@vintagecromo",
+    "type": "instagram",
+    "target": "vintagecromo"
+   },
+   "posted_at": "2026-12-20T19:00:14+00:00",
+   "captured_at": "2026-12-22T04:52:53+00:00",
+   "snapshot": "Dupla de mesinhas ninho 70’s.\n\nComposta por uma estrutura em aço tubular na cor marrom escuro, uma peça com vidro translúcido e outra em fumê, pode ser utilizada como mesa lateral, mesa de cabeceira ou em diversas outras composições. Encontra-se em bom estado de conservação, com leves marcas imperceptíveis!\n\nMedidas:\nM: A 43cm | L41cm | C 43cm\nG: A 47cm | L 46 | C 48cm\n \nR$: 1.500",
+   "price_compare": 343.95
+  },
+  {
+   "id": "8001ec719d48",
+   "kind": "drop",
+   "title": "Luminária de Piso 70's",
+   "summary": "1970s floor lamp with an off-white metal frame, a flexible arm and two E27 sockets. It's in good condition with only light wear. Base 30cm across, 145cm tall, lamp arm 70cm, cord 90cm.",
+   "price": "R$ 1.400",
+   "price_value": 1400,
+   "price_currency": "BRL",
+   "city": "",
+   "country": "BR",
+   "venue": "",
+   "start_date": "",
+   "end_date": "",
+   "confidence": "medium",
+   "sold_out": false,
+   "image": "img/8001ec719d48.jpg",
+   "link": "https://www.instagram.com/p/DhLoii9G7i6/",
+   "source": {
+    "name": "@vintagecromo",
+    "type": "instagram",
+    "target": "vintagecromo"
+   },
+   "posted_at": "2026-12-20T19:16:35+00:00",
+   "captured_at": "2026-12-22T04:52:32+00:00",
+   "snapshot": "LUMINÁRIA PISO\n70’s.\n\nLuminária de piso com estrutura metálica na cor off white, haste flexível e soquete para duas lâmpadas de bocal E27.\n\nA peça encontra-se em bom estado de conservação, exibindo apenas leves marcas de uso, praticamente imperceptíveis, conforme ilustrado nas últimas fotografias.\n\nMedidas\nDiâmetro base 30cm | altura 145cm | haste lâmpada 70cm\nfio 90cm.\n\nR$ 1.400",
+   "price_compare": 321.02
+  },
+  {
    "id": "f760da09dd2f",
    "kind": "drop",
    "title": "Rare 1970's Australian animal print chairs and stools",
@@ -1593,7 +1647,7 @@
    "mode": null
   },
   "431c2e2f2c11": {
-   "last_ok": "2026-12-18T11:17:04+00:00",
+   "last_ok": "2026-12-22T04:53:08+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": null
@@ -1653,6 +1707,6 @@
    "mode": null
   }
  },
- "updated_at": "2026-12-22T04:11:14+00:00",
+ "updated_at": "2026-12-22T04:53:09+00:00",
  "compare_currency": "SGD"
 }
