@@ -1,6 +1,87 @@
 {
  "items": [
   {
+   "id": "6f1055efb508",
+   "kind": "drop",
+   "title": "Menu Verner Panton cup black 210 ml (Geometri 1)",
+   "summary": "Membo Vintage has 4 Menu porcelain cups (210 ml, black) with Verner Panton's 'Geometri 1' print from 1960. They're 1,000 THB each, with no chips or cracks.",
+   "price": "1,000 บาท each",
+   "price_value": 1000,
+   "price_currency": "THB",
+   "city": "",
+   "country": "TH",
+   "venue": "",
+   "start_date": "",
+   "end_date": "",
+   "confidence": "medium",
+   "sold_out": false,
+   "image": "img/6f1055efb508.jpg",
+   "link": "https://www.instagram.com/p/DhHzFPMks4M/",
+   "source": {
+    "name": "@membo_vintage",
+    "type": "instagram",
+    "target": "membo_vintage"
+   },
+   "posted_at": "2026-12-19T07:31:45+00:00",
+   "captured_at": "2026-12-22T01:55:20+00:00",
+   "snapshot": "Menu Verner Panton cup black 210 ml ไม่มีบิ่น ไม่แตกร้าว เป็นแก้วที่ทานอะไรก็อร่อย ขายใบละ 1,000 บาท มี 4 ใบค่ะ #membo_vintage \n\nแก้วพอร์ซเลนรุ่นนี้โดดเด่นด้วยลวดลายกราฟิกที่มีชื่อเสียงระดับโลกอย่าง ‘Geometri 1’ ซึ่งสร้างสรรค์ขึ้นในปี ค.ศ. 1960 โดยสถาปนิกและนักออกแบบชาวเดนมาร์ก Verner Panton ลวดลาย Geometri นี้เดิมทีถูกนำไปใช้บนสิ่งทอและเคยคว้ารางวัลด้านการออกแบบระดับนานาชาติมาแล้วมากมาย ลวดลายดังกล่าวทำให้แก้วใบนี้ รวมถึงผลิตภัณฑ์อื่นๆ ในซีรีส์ Panton กลายเป็น ‘งานออกแบบคลาสสิก’ ที่มีความทันสมัยอยู่เสมอไม่ว่าจะผ่านไปนานเท่าใดก็ตาม",
+   "price_compare": 38.09
+  },
+  {
+   "id": "61fe5393f4fd",
+   "kind": "event",
+   "title": "Made by Legacy No.21 Pop-Up Flea at Cloud 11",
+   "summary": "Pop-up flea market by Made by Legacy on the 4th floor of Cloud 11, 13:00–23:00, running 18–20 Dec and 25–27 Dec 2026. Stalls: furniture, home decor, prints and books, arts and crafts, food and drinks, grocery.",
+   "price": "",
+   "price_value": 0,
+   "price_currency": "",
+   "city": "Bangkok",
+   "country": "TH",
+   "venue": "Cloud 11, 4th floor",
+   "start_date": "2026-12-18",
+   "end_date": "2026-12-27",
+   "confidence": "medium",
+   "sold_out": false,
+   "image": "img/61fe5393f4fd.jpg",
+   "link": "https://www.instagram.com/p/DhH2FVTStMk/",
+   "source": {
+    "name": "@membo_vintage",
+    "type": "instagram",
+    "target": "membo_vintage"
+   },
+   "posted_at": "2026-12-19T08:00:05+00:00",
+   "captured_at": "2026-12-22T01:55:09+00:00",
+   "snapshot": "Made by Legacy no.21 at 4th floor Cloud 11\n\n18-20 Dec 2026\n25-27 Dec 2026\n#membo_vintage",
+   "price_compare": null
+  },
+  {
+   "id": "17f40ce797b6",
+   "kind": "drop",
+   "title": "Vitra Eames House Bird by Charles & Ray Eames",
+   "summary": "Black Vitra Eames House Bird by Charles & Ray Eames, 28.5 cm tall, in good, sturdy condition with possible minor signs of use. Ask the shop for details (membo_vintage).",
+   "price": "",
+   "price_value": 0,
+   "price_currency": "",
+   "city": "",
+   "country": "TH",
+   "venue": "",
+   "start_date": "",
+   "end_date": "",
+   "confidence": "medium",
+   "sold_out": false,
+   "image": "img/17f40ce797b6.jpg",
+   "link": "https://www.instagram.com/p/DhIJAjEkqym/",
+   "source": {
+    "name": "@membo_vintage",
+    "type": "instagram",
+    "target": "membo_vintage"
+   },
+   "posted_at": "2026-12-19T10:43:21+00:00",
+   "captured_at": "2026-12-22T01:54:58+00:00",
+   "snapshot": "Vitra Eames House Bird by Charles & Ray Eames สภาพสวย แข็งแรง อาจมีร่องรอยจากการใช้งานบ้างเล็กน้อย ขนาดสูง 28.5 ซม สนใจสอบถามได้ค่ะ #membo_vintage",
+   "price_compare": null
+  },
+  {
    "id": "38b5672e5ff9",
    "kind": "drop",
    "title": "Vintage Tendo Mokko Zataku Low Coffee Table by Saburo Inui (square)",
@@ -1407,7 +1488,7 @@
    "mode": null
   },
   "6af2dc2ad3fa": {
-   "last_ok": "2026-12-18T08:24:47+00:00",
+   "last_ok": "2026-12-22T01:55:39+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": null
@@ -1491,6 +1572,6 @@
    "mode": null
   }
  },
- "updated_at": "2026-12-21T16:51:26+00:00",
+ "updated_at": "2026-12-22T01:55:39+00:00",
  "compare_currency": "SGD"
 }
