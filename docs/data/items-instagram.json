@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "c94c600765ca",
+   "kind": "drop",
+   "title": "Vintage Balenciaga City bags – new arrivals at Née",
+   "summary": "A new batch of vintage Balenciaga City bags in several colours (pink, black, tan, grey, woven multicolour) has arrived at The Née Vintage Store, just before Christmas.",
+   "price": "",
+   "price_value": 0,
+   "price_currency": "",
+   "city": "",
+   "country": "",
+   "venue": "The Née Vintage Store",
+   "start_date": "2026-12-22",
+   "end_date": "",
+   "confidence": "medium",
+   "sold_out": false,
+   "image": "img/c94c600765ca.jpg",
+   "link": "https://www.instagram.com/p/DhPxU04Ei_B/",
+   "source": {
+    "name": "@theneevintage.store",
+    "type": "instagram",
+    "target": "theneevintage.store"
+   },
+   "posted_at": "2026-12-22T09:50:19+00:00",
+   "captured_at": "2026-12-23T03:18:42+00:00",
+   "snapshot": "Dear Santa, one last thing… Balenciaga, of course.\n\nAs our most sought-after It bag of 2026, the Balenciaga City had to have a spot on our Christmas wish list.\n\nAnd just in time for Christmas, a fresh selection has landed at Née. The hardest part? Choosing a colour.\n\nFind yours at Née this Christmas. 🎄🎁\n\n#balenciagacity #vintagedesignerbags #thenéevintagestore #vintageluxury #vintagestore",
+   "price_compare": null
+  },
+  {
    "id": "386cf8f0da09",
    "kind": "drop",
    "title": "Vintage Salvatore Ferragamo Vara camera bag, beige lizard-stamped leather",
@@ -1515,7 +1542,7 @@
  ],
  "source_status": {
   "3de05eeaaae4": {
-   "last_ok": "2026-12-21T03:56:09+00:00",
+   "last_ok": "2026-12-23T03:19:02+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": null
@@ -1707,6 +1734,6 @@
    "mode": null
   }
  },
- "updated_at": "2026-12-23T02:38:01+00:00",
+ "updated_at": "2026-12-23T03:19:02+00:00",
  "compare_currency": "SGD"
 }
