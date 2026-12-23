@@ -1,6 +1,87 @@
 {
  "items": [
   {
+   "id": "d52174df129e",
+   "kind": "drop",
+   "title": "Tommaso Barbi concrete & steel ashtray, Italy 1970s",
+   "summary": "Brutalist square concrete ashtray with a polished metal bowl, attributed to Tommaso Barbi, Italy, 1970s.",
+   "price": "",
+   "price_value": 0,
+   "price_currency": "",
+   "city": "Berlin",
+   "country": "DE",
+   "venue": "",
+   "start_date": "",
+   "end_date": "",
+   "confidence": "medium",
+   "sold_out": false,
+   "image": "img/d52174df129e.jpg",
+   "link": "https://www.instagram.com/p/DhQFkFfR_hB/",
+   "source": {
+    "name": "@pekberlin",
+    "type": "instagram",
+    "target": "pekberlin"
+   },
+   "posted_at": "2026-12-22T13:24:36+00:00",
+   "captured_at": "2026-12-23T05:27:38+00:00",
+   "snapshot": "Attributed to Tommaso Barbi, Italy, 1970s\n\n#tommasobarbi #italiandesign #brutalistdesign #designashtray #vintageashtray",
+   "price_compare": null
+  },
+  {
+   "id": "4b709fec6a89",
+   "kind": "drop",
+   "title": "Prodotti Stella espresso cups and saucers (1980s, Italy)",
+   "summary": "Set of six stainless steel espresso cups with saucers by Prodotti Stella, Italy, 1980s.",
+   "price": "",
+   "price_value": 0,
+   "price_currency": "",
+   "city": "Berlin",
+   "country": "DE",
+   "venue": "",
+   "start_date": "",
+   "end_date": "",
+   "confidence": "medium",
+   "sold_out": false,
+   "image": "img/4b709fec6a89.jpg",
+   "link": "https://www.instagram.com/p/DhQGC_cR-27/",
+   "source": {
+    "name": "@pekberlin",
+    "type": "instagram",
+    "target": "pekberlin"
+   },
+   "posted_at": "2026-12-22T13:48:24+00:00",
+   "captured_at": "2026-12-23T05:27:29+00:00",
+   "snapshot": "Espresso cups and saucers\nProdotti Stella, Italy, 1980s\n\n#prodottistella #italiandesign #industrialdesign #espressocups #vintagekitchenware",
+   "price_compare": null
+  },
+  {
+   "id": "81e80cb09045",
+   "kind": "drop",
+   "title": "Adolf Föhl hurricane candle holder, Germany 1960s–70s",
+   "summary": "Space-age hurricane candle holder by Adolf Föhl (Germany, 1960s–70s): a clear glass globe on a stacked chrome base.",
+   "price": "",
+   "price_value": 0,
+   "price_currency": "",
+   "city": "Berlin",
+   "country": "DE",
+   "venue": "",
+   "start_date": "",
+   "end_date": "",
+   "confidence": "medium",
+   "sold_out": false,
+   "image": "img/81e80cb09045.jpg",
+   "link": "https://www.instagram.com/p/DhQZAcexkTt/",
+   "source": {
+    "name": "@pekberlin",
+    "type": "instagram",
+    "target": "pekberlin"
+   },
+   "posted_at": "2026-12-22T15:37:51+00:00",
+   "captured_at": "2026-12-23T05:27:20+00:00",
+   "snapshot": "Hurricane candle holder\nAdolf Föhl, Germany, 1960s–70s\n\n#adolffohl #spaceagedesign #germandesign #candleholder #vintagecandleholder",
+   "price_compare": null
+  },
+  {
    "id": "c94c600765ca",
    "kind": "drop",
    "title": "Vintage Balenciaga City bags – new arrivals at Née",
@@ -1560,7 +1641,7 @@
    "mode": null
   },
   "ab5882975c42": {
-   "last_ok": "2026-12-21T06:09:02+00:00",
+   "last_ok": "2026-12-23T05:27:48+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": null
@@ -1734,6 +1815,6 @@
    "mode": null
   }
  },
- "updated_at": "2026-12-23T04:44:07+00:00",
+ "updated_at": "2026-12-23T05:27:48+00:00",
  "compare_currency": "SGD"
 }
