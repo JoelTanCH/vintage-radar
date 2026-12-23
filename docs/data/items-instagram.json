@@ -1719,7 +1719,7 @@
    "mode": null
   },
   "e84619e44040": {
-   "last_ok": "2026-12-21T09:09:15+00:00",
+   "last_ok": "2026-12-23T08:27:40+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": null
@@ -1869,6 +1869,6 @@
    "mode": null
   }
  },
- "updated_at": "2026-12-23T07:44:30+00:00",
+ "updated_at": "2026-12-23T08:27:40+00:00",
  "compare_currency": "SGD"
 }
