@@ -1,6 +1,60 @@
 {
  "items": [
   {
+   "id": "403045b17a58",
+   "kind": "drop",
+   "title": "Carstens 1950s bowl and small vase set (West Germany)",
+   "summary": "A matching 1950s Carstens bowl and small vase set from West Germany. Both pieces have a textured black surface with pastel pink and blue geometric details and gold accents. It's for sale in the Etsy shop VintageRetroVases.",
+   "price": "",
+   "price_value": 0,
+   "price_currency": "",
+   "city": "",
+   "country": "",
+   "venue": "Etsy shop VintageRetroVases",
+   "start_date": "",
+   "end_date": "",
+   "confidence": "medium",
+   "sold_out": false,
+   "image": "img/403045b17a58.jpg",
+   "link": "https://www.instagram.com/p/DhOM-4vCBik/",
+   "source": {
+    "name": "@mier_vintageretrovases",
+    "type": "instagram",
+    "target": "mier_vintageretrovases"
+   },
+   "posted_at": "2026-12-21T19:13:31+00:00",
+   "captured_at": "2026-12-23T06:17:30+00:00",
+   "snapshot": "This matching Carstens bowl and small vase set from West Germany features a beautifully textured black surface with playful geometric details in pastel pink and blue, finished with fine golden accents. \n\nA lovely combination of bold texture, soft colours and unmistakable 1950s design!\n\nAvailable in my Etsy shop VintageRetroVases — link in bio.\n\n#Carstens #CarstensKeramik #WestGermanPottery #MidCenturyCeramics #MidCenturyDesign #1950sDesign #1950sCeramics #GermanPottery #VintageCeramics #CeramicBowl #VintageBowl #MiniatureVase #CeramicVase #BlackCeramics #PastelDecor #GeometricDesign #MidCenturyDecor #RetroCeramics #WestGermany #EuropeanDesign #CeramicCollectors #VintagePottery #VintageHomeDecor #DesignLovers #VintageRetroVases",
+   "price_compare": null
+  },
+  {
+   "id": "62ec51df0b18",
+   "kind": "drop",
+   "title": "Ü-Keramik 1950s ceramic set – watering can, basket vase & jug",
+   "summary": "Three-piece West German Ü-Keramik set: a watering-can vessel, a basket-shaped vase and a small jug. Ivory glaze with irregular black lines and gold accents. Listed in the VintageRetroVases Etsy shop.",
+   "price": "",
+   "price_value": 0,
+   "price_currency": "",
+   "city": "",
+   "country": "",
+   "venue": "Etsy shop VintageRetroVases",
+   "start_date": "",
+   "end_date": "",
+   "confidence": "high",
+   "sold_out": false,
+   "image": "img/62ec51df0b18.jpg",
+   "link": "https://www.instagram.com/p/DhRGQI3CCiA/",
+   "source": {
+    "name": "@mier_vintageretrovases",
+    "type": "instagram",
+    "target": "mier_vintageretrovases"
+   },
+   "posted_at": "2026-12-22T22:12:25+00:00",
+   "captured_at": "2026-12-23T06:17:16+00:00",
+   "snapshot": "This unusual set by Ü-Keramik consists of three ceramic pieces, including a watering-can-shaped vessel and a sculptural basket-shaped vase. The ivory-white glaze is decorated with fine, irregular black lines and delicate gold accents. Each shape has its own character, while the matching decoration brings the set together beautifully.\n\nAvailable in my Etsy shop VintageRetroVases — link in bio.\n\n#UKeramik #WestGermanPottery #MidCenturyCeramics #MidCenturyDesign #1950sDesign #1950sCeramics #GermanPottery #VintageCeramics #VintagePottery #CeramicSet #VintageCeramicSet #WateringCanVase #BasketVase #SculpturalCeramics #GoldAccents #IvoryCeramics #RetroCeramics #WestGermany #EuropeanDesign #CeramicCollectors #PotteryLovers #VintageHomeDecor #MidCenturyDecor #VintageDesign #VintageRetroVases",
+   "price_compare": null
+  },
+  {
    "id": "d52174df129e",
    "kind": "drop",
    "title": "Tommaso Barbi concrete & steel ashtray, Italy 1970s",
@@ -1647,7 +1701,7 @@
    "mode": null
   },
   "9cbe434dd042": {
-   "last_ok": "2026-12-21T06:51:45+00:00",
+   "last_ok": "2026-12-23T06:17:38+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": null
@@ -1815,6 +1869,6 @@
    "mode": null
   }
  },
- "updated_at": "2026-12-23T05:27:48+00:00",
+ "updated_at": "2026-12-23T06:17:38+00:00",
  "compare_currency": "SGD"
 }
