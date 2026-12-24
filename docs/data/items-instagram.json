@@ -1788,7 +1788,7 @@
    "mode": null
   },
   "3528c4585aa1": {
-   "last_ok": "2026-12-21T14:32:12+00:00",
+   "last_ok": "2026-12-24T05:20:02+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": null
@@ -1896,6 +1896,6 @@
    "mode": null
   }
  },
- "updated_at": "2026-12-24T04:31:35+00:00",
+ "updated_at": "2026-12-24T05:20:02+00:00",
  "compare_currency": "SGD"
 }
