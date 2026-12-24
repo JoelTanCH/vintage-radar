@@ -1,6 +1,60 @@
 {
  "items": [
   {
+   "id": "1427b08a7f99",
+   "kind": "drop",
+   "title": "In-stock Christmas gift smalls, books and pieces",
+   "summary": "In-stock vintage smalls, books and decorative pieces (ceramics, glass, metal objects), offered as Christmas gifts. Quantities are limited and it is local pick-up only. The last pick-up day is Wed Dec 23.",
+   "price": "",
+   "price_value": 0,
+   "price_currency": "",
+   "city": "",
+   "country": "",
+   "venue": "",
+   "start_date": "2026-12-21",
+   "end_date": "2026-12-23",
+   "confidence": "medium",
+   "sold_out": false,
+   "image": "img/1427b08a7f99.jpg",
+   "link": "https://www.instagram.com/p/DhOmjQTj9mz/",
+   "source": {
+    "name": "@postdesigncollective",
+    "type": "instagram",
+    "target": "postdesigncollective"
+   },
+   "posted_at": "2026-12-21T22:56:56+00:00",
+   "captured_at": "2026-12-24T06:10:16+00:00",
+   "snapshot": "Here are a few in-stock smalls, books and pieces that make great gifts, that you can still pick up for Christmas🎄\n\nLimited quantities available, local pick up only. Last day for pick up is Wednesday Dec 23rd.",
+   "price_compare": null
+  },
+  {
+   "id": "26fac1109b85",
+   "kind": "event",
+   "title": "Last day for pickups & in-person browsing before holiday break",
+   "summary": "Showroom open tomorrow by appointment for pickups and in-person browsing, featuring print publications and extra smalls not listed on the site. Appointments are booked via the shop's site.",
+   "price": "",
+   "price_value": 0,
+   "price_currency": "",
+   "city": "",
+   "country": "",
+   "venue": "",
+   "start_date": "2026-12-23",
+   "end_date": "2026-12-23",
+   "confidence": "medium",
+   "sold_out": false,
+   "image": "img/26fac1109b85.jpg",
+   "link": "https://www.instagram.com/p/DhRKLNKPIyB/",
+   "source": {
+    "name": "@postdesigncollective",
+    "type": "instagram",
+    "target": "postdesigncollective"
+   },
+   "posted_at": "2026-12-22T22:57:52+00:00",
+   "captured_at": "2026-12-24T06:10:03+00:00",
+   "snapshot": "Tomorrow is the last day for pickups and in person browsing before some holiday fun. We’ll have a sizeable selection of print publications and additional smalls that never made it to the site - appointments available via our site, link in bio. 🌲 🌲 🌲",
+   "price_compare": null
+  },
+  {
    "id": "17b2c5fa9d46",
    "kind": "drop",
    "title": "Something Big Is Coming – mid-century daybed teaser",
@@ -1794,7 +1848,7 @@
    "mode": null
   },
   "d0be7142c136": {
-   "last_ok": "2026-12-21T15:16:46+00:00",
+   "last_ok": "2026-12-24T06:10:27+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": null
@@ -1896,6 +1950,6 @@
    "mode": null
   }
  },
- "updated_at": "2026-12-24T05:20:02+00:00",
+ "updated_at": "2026-12-24T06:10:27+00:00",
  "compare_currency": "SGD"
 }
