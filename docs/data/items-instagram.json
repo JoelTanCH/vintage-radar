@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "17b2c5fa9d46",
+   "kind": "drop",
+   "title": "Something Big Is Coming – mid-century daybed teaser",
+   "summary": "Teaser for an upcoming release on 26 Dec 2026, showing a mid-century teak and cane daybed/sofa with charcoal cushions. No details given.",
+   "price": "",
+   "price_value": 0,
+   "price_currency": "",
+   "city": "Australia",
+   "country": "AU",
+   "venue": "",
+   "start_date": "2026-12-26",
+   "end_date": "",
+   "confidence": "low",
+   "sold_out": false,
+   "image": "img/17b2c5fa9d46.jpg",
+   "link": "https://www.instagram.com/p/DhUHtHTlEjL/",
+   "source": {
+    "name": "@midcentury_avenue",
+    "type": "instagram",
+    "target": "midcentury_avenue"
+   },
+   "posted_at": "2026-12-24T02:22:50+00:00",
+   "captured_at": "2026-12-24T03:44:42+00:00",
+   "snapshot": "Something big is coming …. Can you guess what it is ?\n26/12/2026",
+   "price_compare": null
+  },
+  {
    "id": "403045b17a58",
    "kind": "drop",
    "title": "Carstens 1950s bowl and small vase set (West Germany)",
@@ -1749,7 +1776,7 @@
    "mode": null
   },
   "10d518270516": {
-   "last_ok": "2026-12-21T13:01:25+00:00",
+   "last_ok": "2026-12-24T03:44:59+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": null
@@ -1869,6 +1896,6 @@
    "mode": null
   }
  },
- "updated_at": "2026-12-24T02:59:30+00:00",
+ "updated_at": "2026-12-24T03:44:59+00:00",
  "compare_currency": "SGD"
 }
