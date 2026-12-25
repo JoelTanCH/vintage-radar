@@ -289,8 +289,8 @@
   },
   "24b402f6141a": {
    "last_ok": "2026-12-22T03:23:26+00:00",
-   "last_error": null,
-   "fail_count": 0
+   "last_error": "Instagram blocked/rate-limited: Page request to https://www.instagram.com/: HTTPSConnectionPool(host='www.instagram.com', port=443): Read timed out.",
+   "fail_count": 1
   },
   "e13e8273e470": {
    "last_ok": "2026-12-22T04:11:13+00:00",
@@ -348,5 +348,11 @@
    "fail_count": 0
   }
  },
- "problems": {}
+ "problems": {
+  "instagram_login": "2026-12-25T13:55:57+00:00"
+ },
+ "ig_pause": {
+  "strikes": 1,
+  "until": "2026-12-26T10:10:23+00:00"
+ }
 }
