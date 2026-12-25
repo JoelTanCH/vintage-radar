@@ -1,6 +1,60 @@
 {
  "items": [
   {
+   "id": "810aacb73f28",
+   "kind": "event",
+   "title": "Furusato Tokyo Ouen Festival (Christmas Market)",
+   "summary": "Winter market promoting Japan's hometown tax program.",
+   "price": "Free",
+   "price_value": 0,
+   "price_currency": "",
+   "city": "Tokyo",
+   "country": "JP",
+   "venue": "Yoyogi",
+   "start_date": "2026-12-11",
+   "end_date": "2026-12-27",
+   "confidence": "medium",
+   "sold_out": false,
+   "image": "img/810aacb73f28.jpg",
+   "link": "https://tokyocheapo.com/events/furusato-tokyo-ouen-festival-christmas-market/",
+   "source": {
+    "name": "Tokyo Cheapo – events",
+    "type": "website",
+    "target": "https://tokyocheapo.com/events/"
+   },
+   "posted_at": "",
+   "captured_at": "2026-12-25T22:51:39+00:00",
+   "snapshot": "[image https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2023/11/yoyogi-park-autumn.jpg]\nDec 11\n~\nDec 27\n </events/furusato-tokyo-ouen-festival-christmas-market/>\n\t\t\t\t\tFurusato Tokyo Ouen Festival (Christmas Market)\t\t\t\t\n </events/furusato-tokyo-ouen-festival-christmas-market/>\nA winter market promoting Japan's hometown tax program.\n\t\t\t\t\tRead more\t\t\t\t\n </events/furusato-tokyo-ouen-festival-christmas-market/>\n\t\t\t\tFree\t\t\t\nMarket\n </event-category/market>\nYoyogi\n <https://tokyocheapo.com/events/location/central-tokyo/yoyogi/>\n[image https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2023/08/ohi-racecourse-fleamarket-outdoors.jpg]\nDec 26\n~\nDec 27\n </events/ohi-racecourse-flea-market/>\n\t\t\t\t\tOhi Racecourse Flea Market\t\t\t\t\n </events/ohi-racecourse-flea-market/>\nOne of the biggest flea markets in Tokyo, there's almost nothing you won't be able to find amongst ",
+   "price_compare": null
+  },
+  {
+   "id": "aee7850da500",
+   "kind": "event",
+   "title": "Naritasan Kawagoe Betsuin Flea Market",
+   "summary": "Bargain-hunting flea market in Little Edo, 6:00am–2:00pm.",
+   "price": "Free",
+   "price_value": 0,
+   "price_currency": "",
+   "city": "Kawagoe",
+   "country": "JP",
+   "venue": "Naritasan Kawagoe Betsuin",
+   "start_date": "2026-12-28",
+   "end_date": "2026-12-28",
+   "confidence": "high",
+   "sold_out": false,
+   "image": "img/aee7850da500.jpg",
+   "link": "https://tokyocheapo.com/events/naritasan-kawagoe-betsuin-flea-market/",
+   "source": {
+    "name": "Tokyo Cheapo – events",
+    "type": "website",
+    "target": "https://tokyocheapo.com/events/"
+   },
+   "posted_at": "",
+   "captured_at": "2026-12-25T22:51:38+00:00",
+   "snapshot": "– 4:00pm\n\t\t\t\tFree\t\t\t\nMarket\n </event-category/market>\nAriake\n <https://tokyocheapo.com/events/location/east-tokyo/ariake/>\nOshiage\n <https://tokyocheapo.com/events/location/east-tokyo/oshiage/>\nDec 27\n </events/hanayashiki-christmas/>\n\t\t\t\t\tHanayashiki Christmas\t\t\t\t\n </events/hanayashiki-christmas/>\nDance along to Christmas songs at the retro Asakusa amusement park.\n\t\t\t\t\tRead more\t\t\t\t\n </events/hanayashiki-christmas/>\n1:00pm\n\t\t\t\t\t\t\t\t\t¥1,600 (at the door)\t\t\t\t\t\t\t\t\n <https://tokyocheapo.com/events/location/central-tokyo/shibuya-2/>\n[image https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2025/09/GettyImages-2190620219.jpg]\nMon, Dec\n28\n </events/naritasan-kawagoe-betsuin-flea-market/>\n\t\t\t\t\tNaritasan Kawagoe Betsuin Flea Market\t\t\t\t\n </events/naritasan-kawagoe-betsuin-flea-market/>\nHunt for bargains in Little Edo.\n\t\t\t\t\tRead more\t\t\t\t\n </events/naritasan-kawagoe-betsuin-flea-market/>\n6:00am – 2:00pm\n\t\t\t\tFree\t\t\t\nMarket\n </event-category/market>\nKawagoe\n <https://tokyocheapo.com/events/location/saitama/kawagoe/>\n[image https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2025/10/main-8.jpg]\nDec 4",
+   "price_compare": null
+  },
+  {
    "id": "3afffb848bbe",
    "kind": "drop",
    "title": "Ellen Malmer Royal Copenhagen Baca Table Lamp (659/1799)",
@@ -4679,181 +4733,181 @@
  ],
  "source_status": {
   "475056dec9f6": {
-   "last_ok": "2026-12-25T17:43:30+00:00",
+   "last_ok": "2026-12-25T22:51:23+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "2898f0dde304": {
-   "last_ok": "2026-12-25T17:43:30+00:00",
+   "last_ok": "2026-12-25T22:51:24+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "c41464d3eb2b": {
-   "last_ok": "2026-12-25T17:43:33+00:00",
+   "last_ok": "2026-12-25T22:51:27+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "eaf98306de4f": {
-   "last_ok": "2026-12-25T17:43:33+00:00",
+   "last_ok": "2026-12-25T22:51:39+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "2648fb133236": {
-   "last_ok": "2026-12-25T17:43:38+00:00",
+   "last_ok": "2026-12-25T22:51:39+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "cd522208f00b": {
-   "last_ok": "2026-12-25T17:43:39+00:00",
+   "last_ok": "2026-12-25T22:51:40+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "909b232af531": {
-   "last_ok": "2026-12-25T17:43:39+00:00",
+   "last_ok": "2026-12-25T22:51:40+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "2957a1a1a3ab": {
-   "last_ok": "2026-12-25T17:43:39+00:00",
+   "last_ok": "2026-12-25T22:51:40+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "d2ba0d35b277": {
-   "last_ok": "2026-12-25T17:43:39+00:00",
+   "last_ok": "2026-12-25T22:51:41+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "1ec840367fa1": {
-   "last_ok": "2026-12-25T17:43:40+00:00",
+   "last_ok": "2026-12-25T22:51:41+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "d2753be07806": {
-   "last_ok": "2026-12-25T17:43:40+00:00",
+   "last_ok": "2026-12-25T22:51:42+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "ef6a45f91e38": {
-   "last_ok": "2026-12-25T17:43:40+00:00",
+   "last_ok": "2026-12-25T22:51:42+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "c54ad4e678a7": {
-   "last_ok": "2026-12-25T17:43:41+00:00",
+   "last_ok": "2026-12-25T22:51:42+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "26ba9bb9b176": {
-   "last_ok": "2026-12-25T17:43:41+00:00",
+   "last_ok": "2026-12-25T22:51:43+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "6e38719bddbe": {
-   "last_ok": "2026-12-25T17:43:41+00:00",
+   "last_ok": "2026-12-25T22:51:43+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "2d895cb5675b": {
-   "last_ok": "2026-12-25T17:43:41+00:00",
+   "last_ok": "2026-12-25T22:51:43+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "8972a2f3b292": {
-   "last_ok": "2026-12-25T17:43:42+00:00",
+   "last_ok": "2026-12-25T22:51:44+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "62ff6c46cf51": {
-   "last_ok": "2026-12-25T17:43:42+00:00",
+   "last_ok": "2026-12-25T22:51:44+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "2079a8008395": {
-   "last_ok": "2026-12-25T17:43:42+00:00",
+   "last_ok": "2026-12-25T22:51:45+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "09330f56abf6": {
-   "last_ok": "2026-12-25T17:43:43+00:00",
+   "last_ok": "2026-12-25T22:51:45+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "15cde35e0923": {
-   "last_ok": "2026-12-25T17:43:43+00:00",
+   "last_ok": "2026-12-25T22:51:46+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "eb12019317c5": {
-   "last_ok": "2026-12-25T17:43:44+00:00",
+   "last_ok": "2026-12-25T22:51:47+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "81029dcadf18": {
-   "last_ok": "2026-12-25T17:43:44+00:00",
+   "last_ok": "2026-12-25T22:51:47+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "e17751c70bb2": {
-   "last_ok": "2026-12-25T17:43:46+00:00",
+   "last_ok": "2026-12-25T22:51:50+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "b644c69de38f": {
-   "last_ok": "2026-12-25T17:43:46+00:00",
+   "last_ok": "2026-12-25T22:51:51+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "757de484534b": {
-   "last_ok": "2026-12-25T17:43:46+00:00",
+   "last_ok": "2026-12-25T22:51:51+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "4aa0ce0d79ad": {
-   "last_ok": "2026-12-25T17:43:47+00:00",
+   "last_ok": "2026-12-25T22:51:51+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "1e4c612fd6e3": {
-   "last_ok": "2026-12-25T17:43:49+00:00",
+   "last_ok": "2026-12-25T22:51:56+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "789e4033dfef": {
-   "last_ok": "2026-12-25T17:43:49+00:00",
+   "last_ok": "2026-12-25T22:51:57+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "95412679ee32": {
-   "last_ok": "2026-12-25T17:43:49+00:00",
+   "last_ok": "2026-12-25T22:51:57+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
@@ -4861,28 +4915,28 @@
   "55702310b204": {
    "last_ok": "2026-12-21T01:16:18+00:00",
    "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://kinetic.com.sg/heartwarestore/",
-   "fail_count": 20,
+   "fail_count": 21,
    "mode": "page"
   },
   "5670a820a7fe": {
-   "last_ok": "2026-12-25T17:43:51+00:00",
+   "last_ok": "2026-12-25T22:51:59+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "e9130574b81c": {
-   "last_ok": "2026-12-25T17:43:52+00:00",
+   "last_ok": "2026-12-25T22:51:59+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "ada8fdb3279b": {
-   "last_ok": "2026-12-25T17:43:52+00:00",
+   "last_ok": "2026-12-25T22:51:59+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   }
  },
  "compare_currency": "SGD",
- "updated_at": "2026-12-25T17:43:52+00:00"
+ "updated_at": "2026-12-25T22:51:59+00:00"
 }
