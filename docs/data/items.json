@@ -4184,32 +4184,6 @@
    "price_compare": 104.2
   },
   {
-   "id": "9128a4aa09b2",
-   "kind": "drop",
-   "title": "WMF Ikora Footed Bowl",
-   "summary": "objects",
-   "price": "EUR 155.00",
-   "price_value": 155.0,
-   "price_currency": "EUR",
-   "city": "",
-   "country": "NL",
-   "venue": "",
-   "start_date": "",
-   "end_date": "",
-   "confidence": "high",
-   "image": "https://cdn.shopify.com/s/files/1/1054/0095/9311/files/Frame4717.jpg?v=1796665056",
-   "link": "https://www.toandfro.store/products/wmf-ikora-footed-bowl",
-   "source": {
-    "name": "To and Fro Goods",
-    "type": "website",
-    "target": "https://www.toandfro.store"
-   },
-   "posted_at": "2026-12-06T15:37:23+01:00",
-   "captured_at": "2026-12-13T07:31:03+00:00",
-   "snapshot": "WMF Ikora Footed Bowl\nA shallow WMF Ikora bowl on three small tapered feet. The inside is engraved with a pattern of flames radiating out from the centre, which shifts as the light moves across it. Wide enough for fruit on a table, or for keys, post and sunglasses by the door. \nMaker / origin\nWMF, Germany\nPeriod\nc. 1950s\nDimensions\n24 W x 24 D x 6 H cm\nMaterials\nSilver plated metal\nMarks\nWMF Ikora\nCondition\nGood vintage condition. Light wear to the plate in the centre and fine scratches underneath, shown in the photos.",
-   "price_compare": 215.36
-  },
-  {
    "id": "cb14c684d676",
    "kind": "drop",
    "title": "Hooked Jam Spoons",
@@ -4260,32 +4234,6 @@
    "captured_at": "2026-12-13T07:31:03+00:00",
    "snapshot": "French Hair Accessories\nFour vintage hair pieces in faux tortoiseshell, all made in France and each set with small rhinestones. The colour runs from amber to deep brown, with the light showing through the thinner parts.\nObj. 01 is a side comb for holding back one side, with a line of rhinestones along the top.\nObj. 02 is a long oval barrette inlaid with a fine gold line that curls around a cluster of rhinestones. \nObj. 03 is a large comb for a French twist or a low bun, with rhinestones scattered across the top.\nObj. 04 is a flower slide held by a stick through the centre, with rhinestones running down each petal. \nMaker / origin\nMade in France\nPeriod\nLate 20th century\nDimensions\nPer piece, see variants\nMaterials\nFaux tortoiseshell, rhinestones\nCondition\nGood vintage condition",
    "price_compare": 41.68
-  },
-  {
-   "id": "0464c9a136eb",
-   "kind": "drop",
-   "title": "Horn Serving Pieces",
-   "summary": "flatware",
-   "price": "EUR 70.00",
-   "price_value": 70.0,
-   "price_currency": "EUR",
-   "city": "",
-   "country": "NL",
-   "venue": "",
-   "start_date": "",
-   "end_date": "",
-   "confidence": "high",
-   "image": "https://cdn.shopify.com/s/files/1/1054/0095/9311/files/Frame4767.jpg?v=1796665002",
-   "link": "https://www.toandfro.store/products/horn-serving-pieces",
-   "source": {
-    "name": "To and Fro Goods",
-    "type": "website",
-    "target": "https://www.toandfro.store"
-   },
-   "posted_at": "2026-12-06T15:37:14+01:00",
-   "captured_at": "2026-12-13T07:31:03+00:00",
-   "snapshot": "Horn Serving Pieces\nThree small serving pieces in horn: a spoon with a pierced bowl, a fork with a silver-tone mount on the handle, and a spreading knife. Against the light, each one shows its own streaks of honey and dark brown. Horn doesn't taint food the way silver can, which is why it was used for mustard, eggs and salty things. The pierced spoon drains olives or capers, and the fork and knife suit a cheese board.\nMaker / origin\nUnmarked\nPeriod\nMid-20th century\nDimensions\nApprox 17 cm L\nMaterials\nHorn, silver-tone metal mount on the fork\nCondition\nGood vintage condition",
-   "price_compare": 97.26
   },
   {
    "id": "dee277228a60",
@@ -4680,210 +4628,210 @@
  ],
  "source_status": {
   "475056dec9f6": {
-   "last_ok": "2026-12-27T14:32:18+00:00",
+   "last_ok": "2026-12-27T19:44:07+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "2898f0dde304": {
-   "last_ok": "2026-12-27T14:32:19+00:00",
+   "last_ok": "2026-12-27T19:44:08+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "c41464d3eb2b": {
-   "last_ok": "2026-12-27T14:32:21+00:00",
+   "last_ok": "2026-12-27T19:44:10+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "eaf98306de4f": {
-   "last_ok": "2026-12-27T14:32:21+00:00",
+   "last_ok": "2026-12-27T19:44:15+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "2648fb133236": {
-   "last_ok": "2026-12-27T14:32:21+00:00",
+   "last_ok": "2026-12-27T19:44:21+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "cd522208f00b": {
-   "last_ok": "2026-12-27T14:32:22+00:00",
+   "last_ok": "2026-12-27T19:44:21+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "909b232af531": {
-   "last_ok": "2026-12-27T14:32:22+00:00",
+   "last_ok": "2026-12-27T19:44:22+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "2957a1a1a3ab": {
-   "last_ok": "2026-12-27T14:32:23+00:00",
+   "last_ok": "2026-12-27T19:44:22+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "d2ba0d35b277": {
-   "last_ok": "2026-12-27T14:32:23+00:00",
+   "last_ok": "2026-12-27T19:44:22+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "1ec840367fa1": {
-   "last_ok": "2026-12-27T14:32:24+00:00",
+   "last_ok": "2026-12-27T19:44:23+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "d2753be07806": {
-   "last_ok": "2026-12-27T14:32:24+00:00",
+   "last_ok": "2026-12-27T19:44:23+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "ef6a45f91e38": {
-   "last_ok": "2026-12-27T14:32:25+00:00",
+   "last_ok": "2026-12-27T19:44:24+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "c54ad4e678a7": {
-   "last_ok": "2026-12-27T14:32:25+00:00",
+   "last_ok": "2026-12-27T19:44:24+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "26ba9bb9b176": {
-   "last_ok": "2026-12-27T14:32:26+00:00",
+   "last_ok": "2026-12-27T19:44:25+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "6e38719bddbe": {
-   "last_ok": "2026-12-27T14:32:26+00:00",
+   "last_ok": "2026-12-27T19:44:25+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "2d895cb5675b": {
-   "last_ok": "2026-12-27T14:32:27+00:00",
+   "last_ok": "2026-12-27T19:44:26+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "8972a2f3b292": {
-   "last_ok": "2026-12-27T14:32:27+00:00",
+   "last_ok": "2026-12-27T19:44:26+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "62ff6c46cf51": {
-   "last_ok": "2026-12-27T14:32:27+00:00",
+   "last_ok": "2026-12-27T19:44:27+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "2079a8008395": {
-   "last_ok": "2026-12-27T14:32:28+00:00",
+   "last_ok": "2026-12-27T19:44:27+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "09330f56abf6": {
-   "last_ok": "2026-12-27T14:32:29+00:00",
+   "last_ok": "2026-12-27T19:44:28+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "15cde35e0923": {
-   "last_ok": "2026-12-27T14:32:29+00:00",
+   "last_ok": "2026-12-27T19:44:28+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "eb12019317c5": {
-   "last_ok": "2026-12-27T14:33:13+00:00",
+   "last_ok": "2026-12-27T19:44:29+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "81029dcadf18": {
-   "last_ok": "2026-12-27T14:33:13+00:00",
+   "last_ok": "2026-12-27T19:44:29+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "e17751c70bb2": {
-   "last_ok": "2026-12-27T14:33:17+00:00",
+   "last_ok": "2026-12-27T19:44:31+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "b644c69de38f": {
-   "last_ok": "2026-12-27T14:33:17+00:00",
+   "last_ok": "2026-12-27T19:44:31+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "757de484534b": {
-   "last_ok": "2026-12-27T14:33:17+00:00",
+   "last_ok": "2026-12-27T19:44:32+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "4aa0ce0d79ad": {
-   "last_ok": "2026-12-27T14:33:17+00:00",
+   "last_ok": "2026-12-27T19:44:32+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "1e4c612fd6e3": {
-   "last_ok": "2026-12-27T14:33:22+00:00",
+   "last_ok": "2026-12-27T19:44:34+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "789e4033dfef": {
-   "last_ok": "2026-12-27T14:33:22+00:00",
+   "last_ok": "2026-12-27T19:44:34+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "95412679ee32": {
-   "last_ok": "2026-12-27T14:33:23+00:00",
+   "last_ok": "2026-12-27T19:44:35+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "55702310b204": {
    "last_ok": "2026-12-21T01:16:18+00:00",
-   "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://kinetic.com.sg/heartwarestore/",
-   "fail_count": 28,
+   "last_error": "ConnectionError: HTTPSConnectionPool(host='kinetic.com.sg', port=443): Max retries exceeded with url: /heartwarestore/ (Caused by NewConnectionError(\"HTTPSConnection(host='kinetic.com.sg', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+   "fail_count": 29,
    "mode": "page"
   },
   "5670a820a7fe": {
-   "last_ok": "2026-12-27T14:33:25+00:00",
+   "last_ok": "2026-12-27T19:48:55+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "e9130574b81c": {
-   "last_ok": "2026-12-27T14:33:25+00:00",
+   "last_ok": "2026-12-27T19:48:56+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "ada8fdb3279b": {
-   "last_ok": "2026-12-27T14:33:25+00:00",
+   "last_ok": "2026-12-27T19:48:56+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   }
  },
  "compare_currency": "SGD",
- "updated_at": "2026-12-27T14:33:25+00:00"
+ "updated_at": "2026-12-27T19:48:56+00:00"
 }
