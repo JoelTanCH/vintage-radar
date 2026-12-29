@@ -1,6 +1,168 @@
 {
  "items": [
   {
+   "id": "a7263d9d2cd2",
+   "kind": "drop",
+   "title": "Gustavsberg Boro Tea Cup with Saucer",
+   "summary": "Drinkware",
+   "price": "SGD 290.00",
+   "price_value": 290.0,
+   "price_currency": "SGD",
+   "city": "",
+   "country": "SG",
+   "venue": "",
+   "start_date": "",
+   "end_date": "",
+   "confidence": "high",
+   "sold_out": false,
+   "image": "https://cdn.shopify.com/s/files/1/0905/9552/4881/files/gustavsberg-boro-tea-cup-1.jpg?v=1798535915",
+   "link": "https://nordicwaresstore.com/products/gustavsberg-boro-tea-cup-with-saucer",
+   "source": {
+    "name": "Nordic Wares",
+    "type": "website",
+    "target": "https://nordicwaresstore.com"
+   },
+   "posted_at": "2026-12-29T17:22:04+08:00",
+   "captured_at": "2026-12-29T11:09:26+00:00",
+   "snapshot": "Gustavsberg Boro Tea Cup with Saucer\nRare vintage Gustavsberg Boro tea cup and saucer. Designed by Stig Lindberg, Sweden 1960s. In excellent vintage condition.\nDimensions: Cup diameter 8.5 cm, height 6 cm. Saucer diameter 16 cm.\nCapacity: 250 ml",
+   "price_compare": 290.0
+  },
+  {
+   "id": "1dc510f67f4b",
+   "kind": "drop",
+   "title": "Gustavsberg Festong Coffee Cup with Saucer",
+   "summary": "Drinkware",
+   "price": "SGD 80.00",
+   "price_value": 80.0,
+   "price_currency": "SGD",
+   "city": "",
+   "country": "SG",
+   "venue": "",
+   "start_date": "",
+   "end_date": "",
+   "confidence": "high",
+   "sold_out": false,
+   "image": "https://cdn.shopify.com/s/files/1/0905/9552/4881/files/gustavsberg-festong-coffee-cup-1.jpg?v=1798527469",
+   "link": "https://nordicwaresstore.com/products/gustavsberg-festong-coffee-cup-with-saucer",
+   "source": {
+    "name": "Nordic Wares",
+    "type": "website",
+    "target": "https://nordicwaresstore.com"
+   },
+   "posted_at": "2026-12-29T14:59:15+08:00",
+   "captured_at": "2026-12-29T11:09:26+00:00",
+   "snapshot": "Gustavsberg Festong Coffee Cup with Saucer\nRare vintage Gustavsberg Festong coffee cup and saucer. Designed by Stig Lindberg, Sweden 1960s. In excellent vintage condition.\nDimensions: Cup diameter 6.5 cm, height 6 cm. Saucer diameter 13.5 cm.\nCapacity: 120 ml",
+   "price_compare": 80.0
+  },
+  {
+   "id": "ab0ea3e1fd10",
+   "kind": "drop",
+   "title": "Vintage Capricorn Goat Zodiac Charm",
+   "summary": "Pendants & Charms",
+   "price": "USD 295.00",
+   "price_value": 295.0,
+   "price_currency": "USD",
+   "city": "",
+   "country": "SG",
+   "venue": "",
+   "start_date": "",
+   "end_date": "",
+   "confidence": "high",
+   "sold_out": false,
+   "image": "https://cdn.shopify.com/s/files/1/0536/8417/5042/files/DSCF4953.jpg?v=1798532485",
+   "link": "https://eyeofthecatjewellery.com/products/vintage-capricorn-goat-zodiac-charm",
+   "source": {
+    "name": "Eye of the Cat Jewellery",
+    "type": "website",
+    "target": "https://eyeofthecatjewellery.com"
+   },
+   "posted_at": "2026-12-29T17:08:18+08:00",
+   "captured_at": "2026-12-29T11:09:25+00:00",
+   "snapshot": "Vintage Capricorn Goat Zodiac Charm\nA Capricorn goat zodiac charm in 9K gold, with textured fur detailing and long, sweeping horns, captured in a mid-jump pose that gives it a sense of energy and movement. It is fully stamped with English hallmarks, dating it to 2013.\nCapricorn (December 22 to January 19) is an earth sign ruled by Saturn, and is known for ambition, discipline, patience, and resilience. Its symbol is the mountain goat, steadily climbing to great heights, which makes the leaping pose on this charm especially fitting. It's a lovely gift for a Capricorn birthday, or for anyone starting the new year with big goals in mind.\nMEASUREMENTS AND DETAILS\n9K Yellow Gold (Verified by acid test)\nGross Weight: 2.7g\nMeasurements: 11.8 x 16 x 4.5 mm\nHALLMARKS AND APPROXIMATE PERIOD\nStamped 9, 375 for 9K gold fineness, Date Letter \"o\" for 2013 and Anchor Head Assay mark.\nVintage, Estate\nCONDITION\nOverall wonderful, pre-owned condition, with some superficial surface wear and patina typical for its age. As with all vintage and antiques, we recommend handling and wearing it with care.\nALL MEASUREMENTS ARE APPROXIMATE\nPlease visit our \nInfo\n <https://eyeofthecatjewellery.com/pages/info>\n page for more details on Shipping, FAQs, Terms & Conditions and Ring Resizing.",
+   "price_compare": 383.83
+  },
+  {
+   "id": "13c49b48abc6",
+   "kind": "drop",
+   "title": "Vintage Amethyst Fob Pendant",
+   "summary": "Pendants & Charms",
+   "price": "USD 295.00",
+   "price_value": 295.0,
+   "price_currency": "USD",
+   "city": "",
+   "country": "SG",
+   "venue": "",
+   "start_date": "",
+   "end_date": "",
+   "confidence": "high",
+   "sold_out": false,
+   "image": "https://cdn.shopify.com/s/files/1/0536/8417/5042/files/DSCF4906.jpg?v=1798517914",
+   "link": "https://eyeofthecatjewellery.com/products/vintage-amethyst-fob-pendant",
+   "source": {
+    "name": "Eye of the Cat Jewellery",
+    "type": "website",
+    "target": "https://eyeofthecatjewellery.com"
+   },
+   "posted_at": "2026-12-29T17:08:17+08:00",
+   "captured_at": "2026-12-29T11:09:25+00:00",
+   "snapshot": "Vintage Amethyst Fob Pendant\nA wonderful vintage fob pendant crafted in 9K rose gold, featuring a luscious amethyst with a cabochon crown over a faceted pavilion set at its base. The stone is bezel set and held by a tapered, open-frame mount.\nOriginally designed as seals or ornaments suspended from watch chains, fobs were practical accessories that soon evolved into decorative jewels treasured for their artistry. This piece, with its bold garnet and intricate floral chasing, is a beautiful example—tactile, symbolic, and full of vintage charm.\nMEASUREMENTS AND DETAILS\nMetal: 9K Rose Gold (Verified by Auracle tester)\nGross Weight: 3.15 grams\nDimensions: 17.7 mm (H) x  17.5 mm (L) x 11.9 mm (W) \nBirthstone Month: Amethyst - February\nHALLMARKS AND APPROXIMATE PERIOD\nHallmarks: 9, 375 for 9K /  375/1000th gold, Assay Stamp and Date Letter \"O\" for 1988, Scales\nMakers Mark: P.P\nTests as 9K Gold \nVintage, 1988\nCONDITION\nOverall wonderful, pre-owned, condition, superficial surface wear commensurate with age. \nALL MEASUREMENTS ARE APPROXIMATE\nPlease visit our \nInfo\n <https://eyeofthecatjewellery.com/pages/info>\n page for more details on Shipping, FAQs, Terms & Conditions and Ring Resizing.",
+   "price_compare": 383.83
+  },
+  {
+   "id": "5bd08eb52fd6",
+   "kind": "drop",
+   "title": "Vintage Champagne Bucket Charn (Small)",
+   "summary": "Pendants & Charms",
+   "price": "USD 250.00",
+   "price_value": 250.0,
+   "price_currency": "USD",
+   "city": "",
+   "country": "SG",
+   "venue": "",
+   "start_date": "",
+   "end_date": "",
+   "confidence": "high",
+   "sold_out": false,
+   "image": "https://cdn.shopify.com/s/files/1/0536/8417/5042/files/DSCF4866_41c39f11-eb97-4591-b869-f8cc85b6a1af.jpg?v=1798515106",
+   "link": "https://eyeofthecatjewellery.com/products/vintage-champagne-bucket-charn-small",
+   "source": {
+    "name": "Eye of the Cat Jewellery",
+    "type": "website",
+    "target": "https://eyeofthecatjewellery.com"
+   },
+   "posted_at": "2026-12-29T17:08:16+08:00",
+   "captured_at": "2026-12-29T11:09:25+00:00",
+   "snapshot": "Vintage Champagne Bucket Charn (Small)\nA miniature celebration frozen in time. This charming vintage piece from 1960 captures the festive spirit of a classic soirée, featuring a finely detailed champagne bottle nestled inside an ice bucket.\nDesigned to add a touch of whimsy and old-world glamour to a charm bracelet or layered on a fine gold chain, it is a joyful keepsake meant to commemorate milestones, toasts, and unforgettable moments.\nMEASUREMENTS AND DETAILS\n9K Yellow Gold (Verified by acid test)\nPlastic or Resin\nGross Weight: 1.41g\nMeasurements: 18.5 x 10.8 mm\nHALLMARKS AND APPROXIMATE PERIOD\nStamped 9, 375 for 9K gold fineness, Date Letter \"e\" for 1960 and London Leopard Head Assay mark.\nBLd Makers Mark  \nVintage, 1960\nCONDITION\nOverall wonderful, pre-owned condition, with some superficial surface wear and patina typical for its age. As with all vintage and antiques, we recommend handling and wearing it with care.\nALL MEASUREMENTS ARE APPROXIMATE\nPlease visit our \nInfo\n <https://eyeofthecatjewellery.com/pages/info>\n page for more details on Shipping, FAQs, Terms & Conditions and Ring Resizing.",
+   "price_compare": 325.28
+  },
+  {
+   "id": "fec7752eddf1",
+   "kind": "drop",
+   "title": "Vintage Champagne Bucket Charm (Big)",
+   "summary": "Pendants & Charms",
+   "price": "USD 295.00",
+   "price_value": 295.0,
+   "price_currency": "USD",
+   "city": "",
+   "country": "SG",
+   "venue": "",
+   "start_date": "",
+   "end_date": "",
+   "confidence": "high",
+   "sold_out": false,
+   "image": "https://cdn.shopify.com/s/files/1/0536/8417/5042/files/DSCF4852_0b34bfb9-4b76-4429-9d0b-a4d19b725a27.jpg?v=1798514632",
+   "link": "https://eyeofthecatjewellery.com/products/vintage-champagne-bucket-charm-big",
+   "source": {
+    "name": "Eye of the Cat Jewellery",
+    "type": "website",
+    "target": "https://eyeofthecatjewellery.com"
+   },
+   "posted_at": "2026-12-29T17:08:15+08:00",
+   "captured_at": "2026-12-29T11:09:25+00:00",
+   "snapshot": "Vintage Champagne Bucket Charm (Big)\nA miniature celebration frozen in time. This charming vintage piece from 1972 captures the festive spirit of a classic soirée, featuring a finely detailed champagne bottle with a green top nestled inside an ice bucket.\nDesigned to add a touch of whimsy and old-world glamour to a charm bracelet or layered on a fine gold chain, it is a joyful keepsake meant to commemorate milestones, toasts, and unforgettable moments.\nMEASUREMENTS AND DETAILS\n9K Rose Gold (Verified by acid test)\nPlastic or Resin\nGross Weight: 1.77g\nMeasurements: 22.4 x 12.5 mm\nHALLMARKS AND APPROXIMATE PERIOD\nStamped 9, 375 for 9K gold fineness, Date Letter \"r\" for 1972 and London Leopard Head Assay mark.\nJLd Makers Mark\nVintage, 1972\nCONDITION\nOverall wonderful, pre-owned condition, with some superficial surface wear and patina typical for its age. As with all vintage and antiques, we recommend handling and wearing it with care.\nALL MEASUREMENTS ARE APPROXIMATE\nPlease visit our \nInfo\n <https://eyeofthecatjewellery.com/pages/info>\n page for more details on Shipping, FAQs, Terms & Conditions and Ring Resizing.",
+   "price_compare": 383.83
+  },
+  {
    "id": "772f89ea75f9",
    "kind": "drop",
    "title": "Red Model 4867 Universale Chair by Joe Colombo for Kartell, 1970s",
@@ -4928,181 +5090,181 @@
  ],
  "source_status": {
   "475056dec9f6": {
-   "last_ok": "2026-12-29T06:26:48+00:00",
+   "last_ok": "2026-12-29T11:09:19+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "2898f0dde304": {
-   "last_ok": "2026-12-29T06:26:52+00:00",
+   "last_ok": "2026-12-29T11:09:20+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "c41464d3eb2b": {
-   "last_ok": "2026-12-29T06:26:54+00:00",
+   "last_ok": "2026-12-29T11:09:21+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "eaf98306de4f": {
-   "last_ok": "2026-12-29T06:26:54+00:00",
+   "last_ok": "2026-12-29T11:09:22+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "2648fb133236": {
-   "last_ok": "2026-12-29T06:26:59+00:00",
+   "last_ok": "2026-12-29T11:09:22+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "cd522208f00b": {
-   "last_ok": "2026-12-29T06:27:00+00:00",
+   "last_ok": "2026-12-29T11:09:22+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "909b232af531": {
-   "last_ok": "2026-12-29T06:27:00+00:00",
+   "last_ok": "2026-12-29T11:09:23+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "2957a1a1a3ab": {
-   "last_ok": "2026-12-29T06:27:01+00:00",
+   "last_ok": "2026-12-29T11:09:23+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "d2ba0d35b277": {
-   "last_ok": "2026-12-29T06:27:01+00:00",
+   "last_ok": "2026-12-29T11:09:24+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "1ec840367fa1": {
-   "last_ok": "2026-12-29T06:27:01+00:00",
+   "last_ok": "2026-12-29T11:09:24+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "d2753be07806": {
-   "last_ok": "2026-12-29T06:27:02+00:00",
+   "last_ok": "2026-12-29T11:09:25+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "ef6a45f91e38": {
-   "last_ok": "2026-12-29T06:27:02+00:00",
+   "last_ok": "2026-12-29T11:09:25+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "c54ad4e678a7": {
-   "last_ok": "2026-12-29T06:27:02+00:00",
+   "last_ok": "2026-12-29T11:09:26+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "26ba9bb9b176": {
-   "last_ok": "2026-12-29T06:27:03+00:00",
+   "last_ok": "2026-12-29T11:09:26+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "6e38719bddbe": {
-   "last_ok": "2026-12-29T06:27:03+00:00",
+   "last_ok": "2026-12-29T11:09:26+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "2d895cb5675b": {
-   "last_ok": "2026-12-29T06:27:03+00:00",
+   "last_ok": "2026-12-29T11:09:27+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "8972a2f3b292": {
-   "last_ok": "2026-12-29T06:27:04+00:00",
+   "last_ok": "2026-12-29T11:09:27+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "62ff6c46cf51": {
-   "last_ok": "2026-12-29T06:27:04+00:00",
+   "last_ok": "2026-12-29T11:09:28+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "2079a8008395": {
-   "last_ok": "2026-12-29T06:27:04+00:00",
+   "last_ok": "2026-12-29T11:09:28+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "09330f56abf6": {
-   "last_ok": "2026-12-29T06:27:05+00:00",
+   "last_ok": "2026-12-29T11:09:28+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "15cde35e0923": {
-   "last_ok": "2026-12-29T06:27:05+00:00",
+   "last_ok": "2026-12-29T11:09:29+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "eb12019317c5": {
-   "last_ok": "2026-12-29T06:27:06+00:00",
+   "last_ok": "2026-12-29T11:09:30+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "81029dcadf18": {
-   "last_ok": "2026-12-29T06:27:06+00:00",
+   "last_ok": "2026-12-29T11:09:30+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "e17751c70bb2": {
-   "last_ok": "2026-12-29T06:27:10+00:00",
+   "last_ok": "2026-12-29T11:09:34+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "b644c69de38f": {
-   "last_ok": "2026-12-29T06:27:10+00:00",
+   "last_ok": "2026-12-29T11:09:34+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "757de484534b": {
-   "last_ok": "2026-12-29T06:27:10+00:00",
+   "last_ok": "2026-12-29T11:09:34+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "4aa0ce0d79ad": {
-   "last_ok": "2026-12-29T06:27:10+00:00",
+   "last_ok": "2026-12-29T11:09:35+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "1e4c612fd6e3": {
-   "last_ok": "2026-12-29T06:27:13+00:00",
+   "last_ok": "2026-12-29T11:09:37+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "789e4033dfef": {
-   "last_ok": "2026-12-29T06:27:13+00:00",
+   "last_ok": "2026-12-29T11:09:37+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "95412679ee32": {
-   "last_ok": "2026-12-29T06:27:13+00:00",
+   "last_ok": "2026-12-29T11:09:37+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
@@ -5110,28 +5272,28 @@
   "55702310b204": {
    "last_ok": "2026-12-21T01:16:18+00:00",
    "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://kinetic.com.sg/heartwarestore/",
-   "fail_count": 34,
+   "fail_count": 35,
    "mode": "page"
   },
   "5670a820a7fe": {
-   "last_ok": "2026-12-29T06:27:16+00:00",
+   "last_ok": "2026-12-29T11:10:24+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "e9130574b81c": {
-   "last_ok": "2026-12-29T06:27:16+00:00",
+   "last_ok": "2026-12-29T11:10:24+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "ada8fdb3279b": {
-   "last_ok": "2026-12-29T06:27:16+00:00",
+   "last_ok": "2026-12-29T11:10:25+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   }
  },
  "compare_currency": "SGD",
- "updated_at": "2026-12-29T06:27:16+00:00"
+ "updated_at": "2026-12-29T11:10:25+00:00"
 }
