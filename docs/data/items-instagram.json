@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "a5d494f53679",
+   "kind": "drop",
+   "title": "Cubist-inspired mixed media framed portrait",
+   "summary": "Cubist-inspired mixed media portrait of a stylized face in a black frame, 10x7 in, with layered cut-out geometric pieces. $52 plus shipping, DM to purchase.",
+   "price": "$52 (+ shipping)",
+   "price_value": 52,
+   "price_currency": "",
+   "city": "",
+   "country": "",
+   "venue": "",
+   "start_date": "",
+   "end_date": "",
+   "confidence": "medium",
+   "sold_out": false,
+   "image": "img/a5d494f53679.jpg",
+   "link": "https://www.instagram.com/p/DhgmXYyH2_f/",
+   "source": {
+    "name": "@goodeye_vintage",
+    "type": "instagram",
+    "target": "goodeye_vintage"
+   },
+   "posted_at": "2026-12-28T22:41:38+00:00",
+   "captured_at": "2026-12-29T04:13:14+00:00",
+   "snapshot": "Cubist inspired mixed media portrait of stylized face in black frame. 10 inch x 7 inch. Layered cut out geometry, segments pieces together to form cheekbones, nose and jawline. Expressive asymmetry. $52 (+ sh) DM to purchase.",
+   "price_compare": null
+  },
+  {
    "id": "f1a002c24ba1",
    "kind": "event",
    "title": "PATINA: A Vintage Salon",
@@ -1989,7 +2016,7 @@
    "mode": null
   },
   "456cb3c054be": {
-   "last_ok": "2026-12-22T07:07:34+00:00",
+   "last_ok": "2026-12-29T04:13:34+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": null
@@ -2031,6 +2058,6 @@
    "mode": null
   }
  },
- "updated_at": "2026-12-29T03:23:59+00:00",
+ "updated_at": "2026-12-29T04:13:34+00:00",
  "compare_currency": "SGD"
 }
