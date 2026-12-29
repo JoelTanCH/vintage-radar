@@ -2022,7 +2022,7 @@
    "mode": null
   },
   "194dcb2cceed": {
-   "last_ok": "2026-12-22T07:47:57+00:00",
+   "last_ok": "2026-12-29T05:01:40+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": null
@@ -2058,6 +2058,6 @@
    "mode": null
   }
  },
- "updated_at": "2026-12-29T04:13:34+00:00",
+ "updated_at": "2026-12-29T05:01:41+00:00",
  "compare_currency": "SGD"
 }
