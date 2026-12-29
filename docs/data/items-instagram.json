@@ -1950,7 +1950,7 @@
    "mode": null
   },
   "17c6dda95fbc": {
-   "last_ok": "2026-12-22T05:34:10+00:00",
+   "last_ok": "2026-12-29T02:38:15+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": null
@@ -2004,6 +2004,6 @@
    "mode": null
   }
  },
- "updated_at": "2026-12-29T01:56:47+00:00",
+ "updated_at": "2026-12-29T02:38:15+00:00",
  "compare_currency": "SGD"
 }
