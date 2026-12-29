@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "f1a002c24ba1",
+   "kind": "event",
+   "title": "PATINA: A Vintage Salon",
+   "summary": "Anaya x Wicked Wants vintage pop-up, 12pm–6pm. Vintage curators @altneusg, @kyra.curates, @revintage.sg and Wicked Wants, plus leather care, skincare from Anaya/Being by RA, and bakes from @bakedxploits.",
+   "price": "",
+   "price_value": 0,
+   "price_currency": "",
+   "city": "Singapore",
+   "country": "SG",
+   "venue": "Anaya studio, 3791 Jln Bukit Merah, #02-03 E-Centre@Redhill, S159471",
+   "start_date": "2027-01-09",
+   "end_date": "2027-01-09",
+   "confidence": "high",
+   "sold_out": false,
+   "image": "img/f1a002c24ba1.jpg",
+   "link": "https://www.instagram.com/p/DhfqmR7hEJ2/",
+   "source": {
+    "name": "@wicked_wants",
+    "type": "instagram",
+    "target": "wicked_wants"
+   },
+   "posted_at": "2026-12-28T14:21:18+00:00",
+   "captured_at": "2026-12-29T03:23:43+00:00",
+   "snapshot": "We’ve got the perfect recipe to help you kick off 2027, complete with a dash of vintage fabulosity 💃🏻\n\nPATINA: A Vintage Salon\n\n⏰ Prep time: 12 days\n⏱️ Total time: 6 hours\n\n🥣 Ingredients:\n4lbs vintage curators\n1oz leather care specialist\n1oz skincare specialist \n1 cup artisanal baker\n\n📝 Directions:\n1. Add PATINA in your calendar for Sat, 9 Jan.\n2. Make a date with your fave Sat crew and/or shopping besties. \n3. Look out for our #Giveaway post later this week.\n4. Travel to Anaya’s gorgeous studio at E-Centre@Redhill.\n5. Meet your next #vintagefate in the curations of @altneusg, @kyra.curates, @revintage.sg and Wicked Wants.\n6. Discover the product range at @anayalife and their sister brand, @beingbyra.\n7. Sample the luscious bakes of @bakedxploits \n\n📆 9 Jan 2027 (Saturday)\n🕰️ 12pm–6pm\n📍 3791 Jln Bukit Merah, 02-03 E-Centre Redhill, S 159471\n\nCome for the treasures, stay for the vibes ✨#\n\nsgvintage | sgvintageshop | sgvintagemarket | sgpopup | sgweekend | patina | avintagesalon",
+   "price_compare": null
+  },
+  {
    "id": "07f4d4d7dac6",
    "kind": "drop",
    "title": "Artek Alvar Aalto 60 stools",
@@ -1956,7 +1983,7 @@
    "mode": null
   },
   "304721637396": {
-   "last_ok": "2026-12-22T06:21:57+00:00",
+   "last_ok": "2026-12-29T03:23:59+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": null
@@ -2004,6 +2031,6 @@
    "mode": null
   }
  },
- "updated_at": "2026-12-29T02:38:15+00:00",
+ "updated_at": "2026-12-29T03:23:59+00:00",
  "compare_currency": "SGD"
 }
