@@ -1,6 +1,168 @@
 {
  "items": [
   {
+   "id": "ba9d480683f7",
+   "kind": "drop",
+   "title": "Aluminium drop candle holder (c. 1990s–2000s)",
+   "summary": "Sculptural polished aluminium candle holder with organic drop form, c. 1990s–2000s.",
+   "price": "",
+   "price_value": 0,
+   "price_currency": "",
+   "city": "Berlin",
+   "country": "DE",
+   "venue": "",
+   "start_date": "",
+   "end_date": "",
+   "confidence": "medium",
+   "sold_out": false,
+   "image": "img/ba9d480683f7.jpg",
+   "link": "https://www.instagram.com/p/DhQG61aRItQ/",
+   "source": {
+    "name": "@pekberlin",
+    "type": "instagram",
+    "target": "pekberlin"
+   },
+   "posted_at": "2026-12-23T15:58:13+00:00",
+   "captured_at": "2026-12-29T11:56:36+00:00",
+   "snapshot": "Aluminium drop candle holder\nc. 1990s–2000s\n\n#sculpturaldesign #organicdesign #designobject #candleholder #designcandleholder",
+   "price_compare": null
+  },
+  {
+   "id": "d06b72dc722d",
+   "kind": "drop",
+   "title": "Studio pottery dish – Camilla Jensen, Sweden",
+   "summary": "Brutalist studio ceramic dish by Camilla Jensen (Sweden) with a textured dark glaze, date unknown. Posted by a Berlin-based account. No price given.",
+   "price": "",
+   "price_value": 0,
+   "price_currency": "",
+   "city": "Berlin",
+   "country": "DE",
+   "venue": "",
+   "start_date": "",
+   "end_date": "",
+   "confidence": "medium",
+   "sold_out": false,
+   "image": "img/d06b72dc722d.jpg",
+   "link": "https://www.instagram.com/p/DhQHCo7Rcun/",
+   "source": {
+    "name": "@pekberlin",
+    "type": "instagram",
+    "target": "pekberlin"
+   },
+   "posted_at": "2026-12-24T08:38:53+00:00",
+   "captured_at": "2026-12-29T11:56:27+00:00",
+   "snapshot": "Studio pottery dish\nCamilla Jensen, Sweden\nDate unknown\n\n#camillajensen #scandinaviandesign #brutalistdesign #studioceramics",
+   "price_compare": null
+  },
+  {
+   "id": "47bdd916fd4a",
+   "kind": "drop",
+   "title": "Double taper candelabra, Spain c. 1970s",
+   "summary": "Sculptural polished-metal double taper candelabra/candleholder, made in Spain around the 1970s, shown on a plinth.",
+   "price": "",
+   "price_value": 0,
+   "price_currency": "",
+   "city": "Berlin",
+   "country": "DE",
+   "venue": "",
+   "start_date": "",
+   "end_date": "",
+   "confidence": "medium",
+   "sold_out": false,
+   "image": "img/47bdd916fd4a.jpg",
+   "link": "https://www.instagram.com/p/DhQHe3TxQ-q/",
+   "source": {
+    "name": "@pekberlin",
+    "type": "instagram",
+    "target": "pekberlin"
+   },
+   "posted_at": "2026-12-24T08:43:03+00:00",
+   "captured_at": "2026-12-29T11:56:17+00:00",
+   "snapshot": "Double taper candelabra\nSpain, c. 1970s\n\n#sculpturaldesign #brutalistdesign #designobject #candelabra #candleholder",
+   "price_compare": null
+  },
+  {
+   "id": "e60d9ef5f820",
+   "kind": "drop",
+   "title": "Spirale ashtray – Achille Castiglioni for Alessi, 1970",
+   "summary": "Vintage Spirale ashtray, a chrome/stainless steel ashtray with a spiral coil, designed by Achille Castiglioni for Alessi (1970). The post gives no price.",
+   "price": "",
+   "price_value": 0,
+   "price_currency": "",
+   "city": "Berlin",
+   "country": "DE",
+   "venue": "",
+   "start_date": "",
+   "end_date": "",
+   "confidence": "medium",
+   "sold_out": false,
+   "image": "img/e60d9ef5f820.jpg",
+   "link": "https://www.instagram.com/p/DhQHpz_xjxF/",
+   "source": {
+    "name": "@pekberlin",
+    "type": "instagram",
+    "target": "pekberlin"
+   },
+   "posted_at": "2026-12-26T12:04:59+00:00",
+   "captured_at": "2026-12-29T11:56:08+00:00",
+   "snapshot": "Spirale ashtray\nAchille Castiglioni for Alessi, 1970\n\n#achillecastiglioni #alessi #italiandesign #designclassic #designashtray",
+   "price_compare": null
+  },
+  {
+   "id": "7207737b656b",
+   "kind": "drop",
+   "title": "Lunik 2060 cutlery – Carl Auböck for Morinox, 1957",
+   "summary": "Vintage Lunik 2060 stainless cutlery set (spoons, fork, knives) designed by Carl Auböck for Morinox, 1957.",
+   "price": "",
+   "price_value": 0,
+   "price_currency": "",
+   "city": "Berlin",
+   "country": "DE",
+   "venue": "",
+   "start_date": "",
+   "end_date": "",
+   "confidence": "medium",
+   "sold_out": false,
+   "image": "img/7207737b656b.jpg",
+   "link": "https://www.instagram.com/p/DhQbkvVR4e9/",
+   "source": {
+    "name": "@pekberlin",
+    "type": "instagram",
+    "target": "pekberlin"
+   },
+   "posted_at": "2026-12-26T15:00:00+00:00",
+   "captured_at": "2026-12-29T11:55:58+00:00",
+   "snapshot": "Lunik 2060 cutlery\nCarl Auböck for Morinox, 1957\n\n#carlaubock #austriandesign #designclassic #designcutlery #vintagecutlery",
+   "price_compare": null
+  },
+  {
+   "id": "03fa3a9271ea",
+   "kind": "drop",
+   "title": "IVV Fazzoletto glass bowl",
+   "summary": "Vintage clear glass Fazzoletto (handkerchief) bowl by IVV, Italy, with original label; mid-century Italian design.",
+   "price": "",
+   "price_value": 0,
+   "price_currency": "",
+   "city": "Berlin",
+   "country": "DE",
+   "venue": "",
+   "start_date": "",
+   "end_date": "",
+   "confidence": "medium",
+   "sold_out": false,
+   "image": "img/03fa3a9271ea.jpg",
+   "link": "https://www.instagram.com/p/DhSUsDGxfVV/",
+   "source": {
+    "name": "@pekberlin",
+    "type": "instagram",
+    "target": "pekberlin"
+   },
+   "posted_at": "2026-12-26T19:00:01+00:00",
+   "captured_at": "2026-12-29T11:55:46+00:00",
+   "snapshot": "Fazzoletto bowl\nIVV, Italy\n\n#ivv #italiandesign #midcenturydesign #vintageglass #glassbowl",
+   "price_compare": null
+  },
+  {
    "id": "aa2d05a6c619",
    "kind": "drop",
    "title": "Vintage egret/heron print card",
@@ -1162,33 +1324,6 @@
    "price_compare": null
   },
   {
-   "id": "103bd4514340",
-   "kind": "drop",
-   "title": "Fritz Hansen Lily 3208 chairs, 50th anniversary edition (walnut veneer)",
-   "summary": "Arne Jacobsen-designed Fritz Hansen Lily 3208 armchairs in walnut veneer, special 50th anniversary edition with the anniversary tag under each seat. Comes with removable Fritz Hansen black leather seat pads. DM the seller to view; no price or location stated.",
-   "price": "",
-   "price_value": 0,
-   "price_currency": "",
-   "city": "",
-   "country": "",
-   "venue": "",
-   "start_date": "",
-   "end_date": "",
-   "confidence": "medium",
-   "sold_out": false,
-   "image": "img/103bd4514340.jpg",
-   "link": "https://www.instagram.com/p/DgUvIBLklX3/",
-   "source": {
-    "name": "@objects.re",
-    "type": "instagram",
-    "target": "objects.re"
-   },
-   "posted_at": "2026-11-29T11:35:54+00:00",
-   "captured_at": "2026-12-17T05:26:43+00:00",
-   "snapshot": "Fritz Hansen’s Lily 3208 chairs in walnut veneer, a special 50th anniversary edition. Designed by Arne Jacobsen, each one has the anniversary tag under the seat. Comes with Fritz Hansen black leather removable seat pads.\n\nComfy enough for long dinners, beautiful enough to just look at. Dm me if you’d like to view these sculptural beauties!\n\n#fritzhansen #lilychair",
-   "price_compare": null
-  },
-  {
    "id": "e711929eea0b",
    "kind": "drop",
    "title": "Fritz Hansen Swan 3320 Chair by Arne Jacobsen (two available)",
@@ -1911,7 +2046,7 @@
    "mode": null
   },
   "ab5882975c42": {
-   "last_ok": "2026-12-23T05:27:48+00:00",
+   "last_ok": "2026-12-29T11:56:47+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": null
@@ -2085,6 +2220,6 @@
    "mode": null
   }
  },
- "updated_at": "2026-12-29T11:12:57+00:00",
+ "updated_at": "2026-12-29T11:56:47+00:00",
  "compare_currency": "SGD"
 }
