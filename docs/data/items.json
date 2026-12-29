@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "443c5ef75e66",
+   "kind": "drop",
+   "title": "Arts and Crafts Style Pendant Light c.1940",
+   "summary": "",
+   "price": "CAD 215.00",
+   "price_value": 215.0,
+   "price_currency": "CAD",
+   "city": "Canada",
+   "country": "CA",
+   "venue": "",
+   "start_date": "",
+   "end_date": "",
+   "confidence": "high",
+   "sold_out": false,
+   "image": "https://cdn.shopify.com/s/files/1/0613/0889/5341/files/IMG_1469.jpg?v=1798580434",
+   "link": "https://brentmurphy.ca/products/arts-and-crafts-style-pendant-light-c-1940",
+   "source": {
+    "name": "Brent Murphy",
+    "type": "website",
+    "target": "https://brentmurphy.ca"
+   },
+   "posted_at": "2026-12-29T16:41:38-05:00",
+   "captured_at": "2026-12-29T23:35:11+00:00",
+   "snapshot": "Arts and Crafts Style Pendant Light c.1940\nLovely hanging pendant or table lamp likely made around 1940 in the US. Overall good vintage condition with no cracks in amber panels. Wear to frame but no major cracks or structural issues. Original wiring intact and functional though rewiring recommended.\n16 inches tall 11 inches wide",
+   "price_compare": 194.36
+  },
+  {
    "id": "a7263d9d2cd2",
    "kind": "drop",
    "title": "Gustavsberg Boro Tea Cup with Saucer",
@@ -4955,181 +4982,181 @@
  ],
  "source_status": {
   "475056dec9f6": {
-   "last_ok": "2026-12-29T17:58:37+00:00",
+   "last_ok": "2026-12-29T23:35:08+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "2898f0dde304": {
-   "last_ok": "2026-12-29T17:58:38+00:00",
+   "last_ok": "2026-12-29T23:35:09+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "c41464d3eb2b": {
-   "last_ok": "2026-12-29T17:58:40+00:00",
+   "last_ok": "2026-12-29T23:35:10+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "eaf98306de4f": {
-   "last_ok": "2026-12-29T17:58:40+00:00",
+   "last_ok": "2026-12-29T23:35:10+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "2648fb133236": {
-   "last_ok": "2026-12-29T17:58:48+00:00",
+   "last_ok": "2026-12-29T23:35:10+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "cd522208f00b": {
-   "last_ok": "2026-12-29T17:58:48+00:00",
+   "last_ok": "2026-12-29T23:35:11+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "909b232af531": {
-   "last_ok": "2026-12-29T17:58:49+00:00",
+   "last_ok": "2026-12-29T23:35:11+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "2957a1a1a3ab": {
-   "last_ok": "2026-12-29T17:58:49+00:00",
+   "last_ok": "2026-12-29T23:35:11+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "d2ba0d35b277": {
-   "last_ok": "2026-12-29T17:58:50+00:00",
+   "last_ok": "2026-12-29T23:35:12+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "1ec840367fa1": {
-   "last_ok": "2026-12-29T17:58:50+00:00",
+   "last_ok": "2026-12-29T23:35:12+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "d2753be07806": {
-   "last_ok": "2026-12-29T17:58:50+00:00",
+   "last_ok": "2026-12-29T23:35:12+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "ef6a45f91e38": {
-   "last_ok": "2026-12-29T17:58:51+00:00",
+   "last_ok": "2026-12-29T23:35:13+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "c54ad4e678a7": {
-   "last_ok": "2026-12-29T17:58:51+00:00",
+   "last_ok": "2026-12-29T23:35:13+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "26ba9bb9b176": {
-   "last_ok": "2026-12-29T17:58:52+00:00",
+   "last_ok": "2026-12-29T23:35:13+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "6e38719bddbe": {
-   "last_ok": "2026-12-29T17:58:52+00:00",
+   "last_ok": "2026-12-29T23:35:14+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "2d895cb5675b": {
-   "last_ok": "2026-12-29T17:58:53+00:00",
+   "last_ok": "2026-12-29T23:35:14+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "8972a2f3b292": {
-   "last_ok": "2026-12-29T17:58:53+00:00",
+   "last_ok": "2026-12-29T23:35:14+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "62ff6c46cf51": {
-   "last_ok": "2026-12-29T17:58:54+00:00",
+   "last_ok": "2026-12-29T23:35:14+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "2079a8008395": {
-   "last_ok": "2026-12-29T17:58:54+00:00",
+   "last_ok": "2026-12-29T23:35:15+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "09330f56abf6": {
-   "last_ok": "2026-12-29T17:58:55+00:00",
+   "last_ok": "2026-12-29T23:35:15+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "15cde35e0923": {
-   "last_ok": "2026-12-29T17:58:55+00:00",
+   "last_ok": "2026-12-29T23:35:15+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "eb12019317c5": {
-   "last_ok": "2026-12-29T17:58:56+00:00",
+   "last_ok": "2026-12-29T23:35:16+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "81029dcadf18": {
-   "last_ok": "2026-12-29T17:58:56+00:00",
+   "last_ok": "2026-12-29T23:35:16+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "e17751c70bb2": {
-   "last_ok": "2026-12-29T17:59:00+00:00",
+   "last_ok": "2026-12-29T23:35:18+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "b644c69de38f": {
-   "last_ok": "2026-12-29T17:59:00+00:00",
+   "last_ok": "2026-12-29T23:35:19+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "757de484534b": {
-   "last_ok": "2026-12-29T17:59:01+00:00",
+   "last_ok": "2026-12-29T23:35:19+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "4aa0ce0d79ad": {
-   "last_ok": "2026-12-29T17:59:01+00:00",
+   "last_ok": "2026-12-29T23:35:19+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "1e4c612fd6e3": {
-   "last_ok": "2026-12-29T17:59:03+00:00",
+   "last_ok": "2026-12-29T23:35:21+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "789e4033dfef": {
-   "last_ok": "2026-12-29T17:59:40+00:00",
+   "last_ok": "2026-12-29T23:35:57+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "95412679ee32": {
-   "last_ok": "2026-12-29T17:59:40+00:00",
+   "last_ok": "2026-12-29T23:35:57+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
@@ -5137,28 +5164,28 @@
   "55702310b204": {
    "last_ok": "2026-12-21T01:16:18+00:00",
    "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://kinetic.com.sg/heartwarestore/",
-   "fail_count": 36,
+   "fail_count": 37,
    "mode": "page"
   },
   "5670a820a7fe": {
-   "last_ok": "2026-12-29T17:59:43+00:00",
+   "last_ok": "2026-12-29T23:35:59+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "e9130574b81c": {
-   "last_ok": "2026-12-29T17:59:43+00:00",
+   "last_ok": "2026-12-29T23:35:59+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "ada8fdb3279b": {
    "last_ok": "2026-12-29T17:59:43+00:00",
-   "last_error": null,
-   "fail_count": 0,
+   "last_error": "ConnectionError: HTTPSConnectionPool(host='www.antique-market.jp', port=443): Max retries exceeded with url: /english/ (Caused by NameResolutionError(\"HTTPSConnection(host='www.antique-market.jp', port=443): Failed to resolve 'www.antique-market.jp' ([Errno -3] Temporary failure in name resolution)\"",
+   "fail_count": 1,
    "mode": "page"
   }
  },
  "compare_currency": "SGD",
- "updated_at": "2026-12-29T17:59:43+00:00"
+ "updated_at": "2026-12-29T23:36:23+00:00"
 }
