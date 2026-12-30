@@ -1148,7 +1148,7 @@
  "sources": {
   "475056dec9f6": {
    "mode": "page",
-   "last_ok": "2026-12-29T23:35:08+00:00",
+   "last_ok": "2026-12-30T04:48:11+00:00",
    "last_error": null,
    "sold_out": [],
    "page_hash": "417b3fbbc207bf15b3b513f92f4006067bf3ef70",
@@ -1156,7 +1156,7 @@
   },
   "2898f0dde304": {
    "mode": "page",
-   "last_ok": "2026-12-29T23:35:09+00:00",
+   "last_ok": "2026-12-30T04:48:12+00:00",
    "last_error": null,
    "sold_out": [],
    "page_hash": "4f4741a73bc706355365239b64c3917273b01666",
@@ -1164,13 +1164,13 @@
   },
   "c41464d3eb2b": {
    "mode": "page",
-   "last_ok": "2026-12-29T23:35:10+00:00",
+   "last_ok": "2026-12-30T04:48:14+00:00",
    "last_error": null,
    "fail_count": 0
   },
   "eaf98306de4f": {
    "mode": "page",
-   "last_ok": "2026-12-29T23:35:10+00:00",
+   "last_ok": "2026-12-30T04:48:14+00:00",
    "last_error": null,
    "sold_out": [],
    "page_hash": "cd5e6926354e0f3151587517b669624e73729814",
@@ -1178,10 +1178,10 @@
   },
   "2648fb133236": {
    "mode": "page",
-   "last_ok": "2026-12-29T23:35:10+00:00",
+   "last_ok": "2026-12-30T04:48:19+00:00",
    "last_error": null,
    "sold_out": [],
-   "page_hash": "39520d46a11c6728e99d787d99cb23e55099757b",
+   "page_hash": "3e41516ac121f84aa5245b29515e65cda22eab13",
    "fail_count": 0
   },
   "cd522208f00b": {
@@ -1190,7 +1190,7 @@
     "currency": "AUD",
     "country": "AU"
    },
-   "last_ok": "2026-12-29T23:35:11+00:00",
+   "last_ok": "2026-12-30T04:48:19+00:00",
    "last_error": null,
    "sold_out": [
     "554b89bf1e58",
@@ -1221,7 +1221,7 @@
     "currency": "AUD",
     "country": "AU"
    },
-   "last_ok": "2026-12-29T23:35:11+00:00",
+   "last_ok": "2026-12-30T04:48:19+00:00",
    "last_error": null,
    "sold_out": [
     "7abae2679c54",
@@ -1282,7 +1282,7 @@
     "currency": "CAD",
     "country": "CA"
    },
-   "last_ok": "2026-12-29T23:35:11+00:00",
+   "last_ok": "2026-12-30T04:48:20+00:00",
    "last_error": null,
    "sold_out": [
     "44b38a0d7321",
@@ -1332,7 +1332,7 @@
     "currency": "EUR",
     "country": "NL"
    },
-   "last_ok": "2026-12-29T23:35:12+00:00",
+   "last_ok": "2026-12-30T04:48:20+00:00",
    "last_error": null,
    "sold_out": [
     "1fc1e09afc45",
@@ -1340,6 +1340,7 @@
     "cd1e4d5d99c1",
     "ca9ef49ae7f7",
     "625600140a55",
+    "c85e8a1517f6",
     "24c9d53ba54f",
     "1e2782000b7d",
     "a8dc7346f833",
@@ -1372,7 +1373,7 @@
     "currency": "EUR",
     "country": "DE"
    },
-   "last_ok": "2026-12-29T23:35:12+00:00",
+   "last_ok": "2026-12-30T04:48:20+00:00",
    "last_error": null,
    "sold_out": [
     "09217274219f",
@@ -1418,7 +1419,7 @@
     "currency": "USD",
     "country": "SG"
    },
-   "last_ok": "2026-12-29T23:35:12+00:00",
+   "last_ok": "2026-12-30T04:48:21+00:00",
    "last_error": null,
    "sold_out": [
     "b96b00cc933f",
@@ -1446,7 +1447,7 @@
     "currency": "USD",
     "country": "US"
    },
-   "last_ok": "2026-12-29T23:35:13+00:00",
+   "last_ok": "2026-12-30T04:48:21+00:00",
    "last_error": null,
    "sold_out": [
     "090e8206e384",
@@ -1478,7 +1479,7 @@
     "currency": "USD",
     "country": "JP"
    },
-   "last_ok": "2026-12-29T23:35:13+00:00",
+   "last_ok": "2026-12-30T04:48:21+00:00",
    "last_error": null,
    "sold_out": [
     "507a5f713f40",
@@ -1525,7 +1526,7 @@
     "currency": "SGD",
     "country": "SG"
    },
-   "last_ok": "2026-12-29T23:35:13+00:00",
+   "last_ok": "2026-12-30T04:48:22+00:00",
    "last_error": null,
    "sold_out": [
     "1d6e318ea8af",
@@ -1560,7 +1561,7 @@
     "currency": "SGD",
     "country": "SG"
    },
-   "last_ok": "2026-12-29T23:35:14+00:00",
+   "last_ok": "2026-12-30T04:48:22+00:00",
    "last_error": null,
    "sold_out": [
     "cd670377db8f",
@@ -1581,7 +1582,7 @@
     "currency": "USD",
     "country": "US"
    },
-   "last_ok": "2026-12-29T23:35:14+00:00",
+   "last_ok": "2026-12-30T04:48:22+00:00",
    "last_error": null,
    "sold_out": [
     "529b8254f56b",
@@ -1619,7 +1620,7 @@
     "currency": "MYR",
     "country": "MY"
    },
-   "last_ok": "2026-12-29T23:35:14+00:00",
+   "last_ok": "2026-12-30T04:48:23+00:00",
    "last_error": null,
    "sold_out": [
     "bdf01e7c34ce",
@@ -1651,7 +1652,7 @@
     "currency": "SGD",
     "country": "SG"
    },
-   "last_ok": "2026-12-29T23:35:14+00:00",
+   "last_ok": "2026-12-30T04:48:23+00:00",
    "last_error": null,
    "sold_out": [
     "8212231480c4",
@@ -1711,7 +1712,7 @@
     "currency": "JPY",
     "country": "JP"
    },
-   "last_ok": "2026-12-29T23:35:15+00:00",
+   "last_ok": "2026-12-30T04:48:23+00:00",
    "last_error": null,
    "sold_out": [
     "f2d328a26db0",
@@ -1773,14 +1774,14 @@
     "currency": "GBP",
     "country": "GB"
    },
-   "last_ok": "2026-12-29T23:35:15+00:00",
+   "last_ok": "2026-12-30T04:48:24+00:00",
    "last_error": null,
    "sold_out": [],
    "fail_count": 0
   },
   "15cde35e0923": {
    "mode": "page",
-   "last_ok": "2026-12-29T23:35:15+00:00",
+   "last_ok": "2026-12-30T04:48:24+00:00",
    "last_error": null,
    "sold_out": [],
    "page_hash": "e244661e1ead657cb838d7590c6ba3b85bd23aae",
@@ -1788,7 +1789,7 @@
   },
   "eb12019317c5": {
    "mode": "page",
-   "last_ok": "2026-12-29T23:35:16+00:00",
+   "last_ok": "2026-12-30T04:48:25+00:00",
    "last_error": null,
    "sold_out": [
     "31208bcd16b9",
@@ -1817,7 +1818,7 @@
     "currency": "SGD",
     "country": "SG"
    },
-   "last_ok": "2026-12-29T23:35:16+00:00",
+   "last_ok": "2026-12-30T04:48:25+00:00",
    "last_error": null,
    "sold_out": [
     "22a79ace3b83",
@@ -1843,15 +1844,15 @@
   },
   "e17751c70bb2": {
    "mode": "page",
-   "last_ok": "2026-12-29T23:35:18+00:00",
+   "last_ok": "2026-12-30T04:48:29+00:00",
    "last_error": null,
    "sold_out": [],
-   "page_hash": "ef6bf789fec2e660fabc039769a19184da746ddd",
+   "page_hash": "a97226e4df8f3bed5b6ca263ac02a0c58f9149ea",
    "fail_count": 0
   },
   "b644c69de38f": {
    "mode": "page",
-   "last_ok": "2026-12-29T23:35:19+00:00",
+   "last_ok": "2026-12-30T04:48:29+00:00",
    "last_error": null,
    "sold_out": [],
    "page_hash": "33007caf0983d30bb22217444ac4580dab4ceef4",
@@ -1859,7 +1860,7 @@
   },
   "757de484534b": {
    "mode": "page",
-   "last_ok": "2026-12-29T23:35:19+00:00",
+   "last_ok": "2026-12-30T04:48:29+00:00",
    "last_error": null,
    "sold_out": [],
    "page_hash": "3c397122638f27bf6f7dbade20f980406cec72b1",
@@ -1867,7 +1868,7 @@
   },
   "4aa0ce0d79ad": {
    "mode": "page",
-   "last_ok": "2026-12-29T23:35:19+00:00",
+   "last_ok": "2026-12-30T04:48:29+00:00",
    "last_error": null,
    "sold_out": [],
    "page_hash": "8f59c903bf9f9942c4279341d0b634f32ac94901",
@@ -1875,7 +1876,7 @@
   },
   "1e4c612fd6e3": {
    "mode": "page",
-   "last_ok": "2026-12-29T23:35:21+00:00",
+   "last_ok": "2026-12-30T04:48:32+00:00",
    "last_error": null,
    "sold_out": [],
    "page_hash": "c8bd4bdec86351bae484f93b67679fda058221d7",
@@ -1883,7 +1884,7 @@
   },
   "789e4033dfef": {
    "mode": "page",
-   "last_ok": "2026-12-29T23:35:57+00:00",
+   "last_ok": "2026-12-30T04:48:32+00:00",
    "last_error": null,
    "sold_out": [],
    "page_hash": "c67961bed13419b5e619c1e208ed4f87fea4deab",
@@ -1891,7 +1892,7 @@
   },
   "95412679ee32": {
    "mode": "page",
-   "last_ok": "2026-12-29T23:35:57+00:00",
+   "last_ok": "2026-12-30T04:48:32+00:00",
    "last_error": null,
    "sold_out": [
     "55ca57b5f082",
@@ -1906,10 +1907,10 @@
   "55702310b204": {
    "mode": "page",
    "last_ok": "2026-12-21T01:16:18+00:00",
-   "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://kinetic.com.sg/heartwarestore/",
+   "last_error": "ConnectionError: HTTPSConnectionPool(host='kinetic.com.sg', port=443): Max retries exceeded with url: /heartwarestore/ (Caused by NewConnectionError(\"HTTPSConnection(host='kinetic.com.sg', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
    "sold_out": [],
    "page_hash": "c520562201fa1211d633b996377948daea2c4731",
-   "fail_count": 37
+   "fail_count": 38
   },
   "5670a820a7fe": {
    "mode": "page",
@@ -1919,7 +1920,7 @@
     "71d7ca490bec"
    ],
    "page_hash": "7920e0618e10cbcb4a7203c9a1dc85eb91066b82",
-   "last_ok": "2026-12-29T23:35:59+00:00",
+   "last_ok": "2026-12-30T04:52:52+00:00",
    "last_error": null,
    "fail_count": 0
   },
@@ -1955,7 +1956,7 @@
     "52804fd43496",
     "3ed5c4eda924"
    ],
-   "last_ok": "2026-12-29T23:35:59+00:00",
+   "last_ok": "2026-12-30T04:52:53+00:00",
    "last_error": null,
    "fail_count": 0
   },
@@ -1963,9 +1964,9 @@
    "mode": "page",
    "sold_out": [],
    "page_hash": "d3eaa7de61bfe4f9e0f1c5bdb4661f03080d7982",
-   "last_ok": "2026-12-29T17:59:43+00:00",
-   "last_error": "ConnectionError: HTTPSConnectionPool(host='www.antique-market.jp', port=443): Max retries exceeded with url: /english/ (Caused by NameResolutionError(\"HTTPSConnection(host='www.antique-market.jp', port=443): Failed to resolve 'www.antique-market.jp' ([Errno -3] Temporary failure in name resolution)\"",
-   "fail_count": 1
+   "last_ok": "2026-12-30T04:52:53+00:00",
+   "last_error": null,
+   "fail_count": 0
   }
  },
  "problems": {}
