@@ -1,6 +1,60 @@
 {
  "items": [
   {
+   "id": "7bd2c6ef6728",
+   "kind": "drop",
+   "title": "Karin Björquist Gustavsberg Brown Teapot",
+   "summary": "Drinkware",
+   "price": "SGD 210.00",
+   "price_value": 210.0,
+   "price_currency": "SGD",
+   "city": "",
+   "country": "SG",
+   "venue": "",
+   "start_date": "",
+   "end_date": "",
+   "confidence": "high",
+   "sold_out": false,
+   "image": "https://cdn.shopify.com/s/files/1/0905/9552/4881/files/karin-bjorquist-gustavsberg-brown-teapot-1.jpg?v=1798725893",
+   "link": "https://nordicwaresstore.com/products/karin-bjorquist-gustavsberg-brown-teapot",
+   "source": {
+    "name": "Nordic Wares",
+    "type": "website",
+    "target": "https://nordicwaresstore.com"
+   },
+   "posted_at": "2026-12-31T22:06:14+08:00",
+   "captured_at": "2027-01-01T00:31:42+00:00",
+   "snapshot": "Karin Björquist Gustavsberg Brown Teapot\nRare vintage Gustavsberg brown teapot with bamboo handle. Uncommon finish with same form as the Kobolt and Vardag series. Designed by Karin Björquist, Sweden 1950s. In excellent vintage condition.\nDimensions: Length 20 cm, height 20 cm\nCapacity: 1.2 L",
+   "price_compare": 210.0
+  },
+  {
+   "id": "7cc61ec57168",
+   "kind": "drop",
+   "title": "Gustavsberg Svart Ruter Tea Cup with Saucer",
+   "summary": "Drinkware",
+   "price": "SGD 150.00",
+   "price_value": 150.0,
+   "price_currency": "SGD",
+   "city": "",
+   "country": "SG",
+   "venue": "",
+   "start_date": "",
+   "end_date": "",
+   "confidence": "high",
+   "sold_out": false,
+   "image": "https://cdn.shopify.com/s/files/1/0905/9552/4881/files/gustavsberg-svart-ruter-tea-cup-1.jpg?v=1798715636",
+   "link": "https://nordicwaresstore.com/products/gustavsberg-svart-ruter-tea-cup-with-saucer",
+   "source": {
+    "name": "Nordic Wares",
+    "type": "website",
+    "target": "https://nordicwaresstore.com"
+   },
+   "posted_at": "2026-12-31T19:16:20+08:00",
+   "captured_at": "2027-01-01T00:31:42+00:00",
+   "snapshot": "Gustavsberg Svart Ruter Tea Cup with Saucer\nRare vintage Gustavsberg Svart Ruter tea cup and saucer. Designed by Karin Björquist, Sweden 1950s. In excellent vintage condition.\nDimensions: Cup diameter 10 cm, height 5.5 cm. Saucer diameter 15.5 cm.\nCapacity: 220 ml",
+   "price_compare": 150.0
+  },
+  {
    "id": "c0916a59270f",
    "kind": "event",
    "title": "Kamimizo (Mizono) Daruma Market",
@@ -4118,32 +4172,6 @@
    "price_compare": 371.4
   },
   {
-   "id": "e9811d3954b8",
-   "kind": "drop",
-   "title": "Set of Four Footed Tulip Glasses",
-   "summary": "",
-   "price": "USD 125.00",
-   "price_value": 125.0,
-   "price_currency": "USD",
-   "city": "",
-   "country": "US",
-   "venue": "",
-   "start_date": "",
-   "end_date": "",
-   "confidence": "high",
-   "image": "https://cdn.shopify.com/s/files/1/0703/5997/4080/files/MostlyObjectsFootedTulipGlasses.jpg?v=1796911195",
-   "link": "https://mostlyobjects.com/products/set-of-four-footed-tulip-glasses",
-   "source": {
-    "name": "Mostly Objects",
-    "type": "website",
-    "target": "https://mostlyobjects.com"
-   },
-   "posted_at": "2026-12-10T09:00:20-05:00",
-   "captured_at": "2026-12-13T07:31:06+00:00",
-   "snapshot": "Set of Four Footed Tulip Glasses\nSet of four vintage tulip glasses. Hammered glass texture with a footed black glass base. Use for water, wine, or cocktails.",
-   "price_compare": 162.9
-  },
-  {
    "id": "7710de256829",
    "kind": "drop",
    "title": "Black and Chrome Striped Ronson Table Lighter",
@@ -4324,32 +4352,6 @@
    "captured_at": "2026-12-13T07:31:06+00:00",
    "snapshot": "French Scroll Bottle Opener\nFrench bottle opener, engraved \"ETS. FAIGNARD\" on one side. Scroll-end handle and a ringed collar below the opener.",
    "price_compare": 145.95
-  },
-  {
-   "id": "45c2b8eb3033",
-   "kind": "drop",
-   "title": "Art Deco Pewter Box",
-   "summary": "objects",
-   "price": "EUR 125.00",
-   "price_value": 125.0,
-   "price_currency": "EUR",
-   "city": "",
-   "country": "NL",
-   "venue": "",
-   "start_date": "",
-   "end_date": "",
-   "confidence": "high",
-   "image": "https://cdn.shopify.com/s/files/1/1054/0095/9311/files/Frame3902.jpg?v=1796664945",
-   "link": "https://www.toandfro.store/products/art-deco-pewter-box",
-   "source": {
-    "name": "To and Fro Goods",
-    "type": "website",
-    "target": "https://www.toandfro.store"
-   },
-   "posted_at": "2026-12-06T15:37:28+01:00",
-   "captured_at": "2026-12-13T07:31:03+00:00",
-   "snapshot": "Art Deco Pewter Box\nA rectangular pewter box with curved sides that flare out over a stepped base. The lid is raised into a shallow faceted pyramid with a small dark knob at the centre. Inside is a wooden liner, painted green. Boxes lined with wood like this were usually made to keep cigarettes, and now they suit jewellery, keys or matches on a dresser or desk.\nperiod\n1930s\ndimensions\n16.5 W x 14.5 D x 6 H cm\nmaterials\nPewter, painted wood liner\ncondition\nGood vintage condition. Light surface marks consistent with age, and some wear to the green paint on the liner edges, shown in the photos.",
-   "price_compare": 172.43
   },
   {
    "id": "8c6c39831b7d",
@@ -4714,289 +4716,185 @@
    "captured_at": "2026-12-13T07:31:02+00:00",
    "snapshot": "Layered Cigar Box Tramp Art Frame c.1900\nBeautiful layered cigar box tramp art frame c.1900. Hand crafted. Overall good condition with only very minor loss. Currently has hanging hardware but no glass/backing. If you’d like glass or mirror to be made before shipping contact me after purchasing ($15-40 additional).\n15.5” x 20”",
    "price_compare": 404.48
-  },
-  {
-   "id": "9d83b76a3774",
-   "kind": "drop",
-   "title": "Quartz and Sterling Silver Ring by Elis Kauppi for Kupittan Finland",
-   "summary": "",
-   "price": "CAD 355.00",
-   "price_value": 355.0,
-   "price_currency": "CAD",
-   "city": "Canada",
-   "country": "CA",
-   "venue": "",
-   "start_date": "",
-   "end_date": "",
-   "confidence": "high",
-   "image": "https://cdn.shopify.com/s/files/1/0613/0889/5341/files/IMG_0573.jpg?v=1796071700",
-   "link": "https://brentmurphy.ca/products/quartz-and-sterling-silver-ring-by-elis-kauppi-for-kupittan-finland",
-   "source": {
-    "name": "Brent Murphy",
-    "type": "website",
-    "target": "https://brentmurphy.ca"
-   },
-   "posted_at": "2026-12-01T16:34:40-05:00",
-   "captured_at": "2026-12-13T07:31:02+00:00",
-   "snapshot": "Quartz and Sterling Silver Ring by Elis Kauppi for Kupittan Finland\nScarce modernist ring by modernist designer Elis Kauppi. Not often found featuring this polished quartz sphere. Hallmarked and in excellent condition with no notable wear.\nSize 6. Stone projects about 9mm from band.",
-   "price_compare": 320.51
-  },
-  {
-   "id": "10656442ace7",
-   "kind": "drop",
-   "title": "Tigers Eye Sterling Ring by Henning Ulrichsen of Denmark",
-   "summary": "",
-   "price": "CAD 298.00",
-   "price_value": 298.0,
-   "price_currency": "CAD",
-   "city": "Canada",
-   "country": "CA",
-   "venue": "",
-   "start_date": "",
-   "end_date": "",
-   "confidence": "high",
-   "image": "https://cdn.shopify.com/s/files/1/0613/0889/5341/files/IMG_0590.jpg?v=1796071972",
-   "link": "https://brentmurphy.ca/products/tigers-eye-sterling-ring-by-henning-ulrichsen-of-denmark",
-   "source": {
-    "name": "Brent Murphy",
-    "type": "website",
-    "target": "https://brentmurphy.ca"
-   },
-   "posted_at": "2026-12-01T16:33:50-05:00",
-   "captured_at": "2026-12-13T07:31:02+00:00",
-   "snapshot": "Tigers Eye Sterling Ring by Henning Ulrichsen of Denmark\nScarce modernist ring by renowned modernist designer Henning Ulrichsen of Denmark. Tigers eye set into sterling silver. Hallmarked. No notable wear, excellent condition.\nSize 6.",
-   "price_compare": 269.05
-  },
-  {
-   "id": "4f3755ba387d",
-   "kind": "drop",
-   "title": "Brutalist Sculptural Raw Turquoise Sterling Silver Ring c.1960",
-   "summary": "",
-   "price": "CAD 265.00",
-   "price_value": 265.0,
-   "price_currency": "CAD",
-   "city": "Canada",
-   "country": "CA",
-   "venue": "",
-   "start_date": "",
-   "end_date": "",
-   "confidence": "high",
-   "image": "https://cdn.shopify.com/s/files/1/0613/0889/5341/files/IMG_0604.jpg?v=1796072148",
-   "link": "https://brentmurphy.ca/products/brutalist-sculptural-raw-turquoise-sterling-silver-ring-c-1960",
-   "source": {
-    "name": "Brent Murphy",
-    "type": "website",
-    "target": "https://brentmurphy.ca"
-   },
-   "posted_at": "2026-12-01T16:33:24-05:00",
-   "captured_at": "2026-12-13T07:31:02+00:00",
-   "snapshot": "Brutalist Sculptural Raw Turquoise Sterling Silver Ring c.1960\nUniquely artisan crafted brutalist style sterling silver ring featuring a chunky raw turquoise. Excellent condition with no notable wear. \nSize between 5.5-6 .Stone projects about 1cm from band.",
-   "price_compare": 239.26
-  },
-  {
-   "id": "8f314ec37791",
-   "kind": "drop",
-   "title": "Sculptural Modernist Sterling Ring by Ibsen & Weeke Denmark c.1960",
-   "summary": "",
-   "price": "CAD 278.00",
-   "price_value": 278.0,
-   "price_currency": "CAD",
-   "city": "Canada",
-   "country": "CA",
-   "venue": "",
-   "start_date": "",
-   "end_date": "",
-   "confidence": "high",
-   "image": "https://cdn.shopify.com/s/files/1/0613/0889/5341/files/IMG_0587.jpg?v=1796072367",
-   "link": "https://brentmurphy.ca/products/sculptural-modernist-sterling-ring-by-ibsen-weeke-denmark-c-1960",
-   "source": {
-    "name": "Brent Murphy",
-    "type": "website",
-    "target": "https://brentmurphy.ca"
-   },
-   "posted_at": "2026-12-01T16:32:49-05:00",
-   "captured_at": "2026-12-13T07:31:02+00:00",
-   "snapshot": "Sculptural Modernist Sterling Ring by Ibsen & Weeke Denmark c.1960\nGeometric sculptural sterling silver ring by Ibsen & Weeke of Denmark c.1960. Iconic modernist design. Hallmarked. No notable wear, great condition.\nSize 7.",
-   "price_compare": 250.99
   }
  ],
  "source_status": {
   "475056dec9f6": {
-   "last_ok": "2026-12-31T18:43:10+00:00",
+   "last_ok": "2027-01-01T00:31:37+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "2898f0dde304": {
-   "last_ok": "2026-12-31T18:43:11+00:00",
+   "last_ok": "2027-01-01T00:31:37+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "c41464d3eb2b": {
-   "last_ok": "2026-12-31T18:43:12+00:00",
+   "last_ok": "2027-01-01T00:31:39+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "eaf98306de4f": {
-   "last_ok": "2026-12-31T18:43:19+00:00",
+   "last_ok": "2027-01-01T00:31:39+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "2648fb133236": {
-   "last_ok": "2026-12-31T18:43:29+00:00",
+   "last_ok": "2027-01-01T00:31:39+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "cd522208f00b": {
-   "last_ok": "2026-12-31T10:50:19+00:00",
-   "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://foundwares.com.au/products.json?limit=50",
-   "fail_count": 1,
+   "last_ok": "2027-01-01T00:31:40+00:00",
+   "last_error": null,
+   "fail_count": 0,
    "mode": "shopify"
   },
   "909b232af531": {
-   "last_ok": "2026-12-31T10:50:19+00:00",
-   "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://collectorsedit.com/products.json?limit=50",
-   "fail_count": 1,
+   "last_ok": "2027-01-01T00:31:40+00:00",
+   "last_error": null,
+   "fail_count": 0,
    "mode": "shopify"
   },
   "2957a1a1a3ab": {
-   "last_ok": "2026-12-31T10:50:19+00:00",
-   "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://brentmurphy.ca/products.json?limit=50",
-   "fail_count": 1,
+   "last_ok": "2027-01-01T00:31:40+00:00",
+   "last_error": null,
+   "fail_count": 0,
    "mode": "shopify"
   },
   "d2ba0d35b277": {
-   "last_ok": "2026-12-31T10:50:20+00:00",
-   "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://www.toandfro.store/products.json?limit=50",
-   "fail_count": 1,
+   "last_ok": "2027-01-01T00:31:40+00:00",
+   "last_error": null,
+   "fail_count": 0,
    "mode": "shopify"
   },
   "1ec840367fa1": {
-   "last_ok": "2026-12-31T10:50:20+00:00",
-   "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://thelinie.com/products.json?limit=50",
-   "fail_count": 1,
+   "last_ok": "2027-01-01T00:31:41+00:00",
+   "last_error": null,
+   "fail_count": 0,
    "mode": "shopify"
   },
   "d2753be07806": {
-   "last_ok": "2026-12-31T10:50:20+00:00",
-   "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://eyeofthecatjewellery.com/products.json?limit=50",
-   "fail_count": 1,
+   "last_ok": "2027-01-01T00:31:41+00:00",
+   "last_error": null,
+   "fail_count": 0,
    "mode": "shopify"
   },
   "ef6a45f91e38": {
-   "last_ok": "2026-12-31T10:50:20+00:00",
-   "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://levityinteriors.com/products.json?limit=50",
-   "fail_count": 1,
+   "last_ok": "2027-01-01T00:31:41+00:00",
+   "last_error": null,
+   "fail_count": 0,
    "mode": "shopify"
   },
   "c54ad4e678a7": {
-   "last_ok": "2026-12-31T10:50:21+00:00",
-   "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://www.thetanpoporoom.com/products.json?limit=50",
-   "fail_count": 1,
+   "last_ok": "2027-01-01T00:31:42+00:00",
+   "last_error": null,
+   "fail_count": 0,
    "mode": "shopify"
   },
   "26ba9bb9b176": {
-   "last_ok": "2026-12-31T10:50:21+00:00",
-   "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://www.aeaefurniture.com/products.json?limit=50",
-   "fail_count": 1,
+   "last_ok": "2027-01-01T00:31:42+00:00",
+   "last_error": null,
+   "fail_count": 0,
    "mode": "shopify"
   },
   "6e38719bddbe": {
-   "last_ok": "2026-12-31T10:50:22+00:00",
-   "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://nordicwaresstore.com/products.json?limit=50",
-   "fail_count": 1,
+   "last_ok": "2027-01-01T00:31:42+00:00",
+   "last_error": null,
+   "fail_count": 0,
    "mode": "shopify"
   },
   "2d895cb5675b": {
-   "last_ok": "2026-12-31T10:50:22+00:00",
-   "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://mostlyobjects.com/products.json?limit=50",
-   "fail_count": 1,
+   "last_ok": "2027-01-01T00:31:43+00:00",
+   "last_error": null,
+   "fail_count": 0,
    "mode": "shopify"
   },
   "8972a2f3b292": {
-   "last_ok": "2026-12-31T10:50:22+00:00",
-   "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://theobjects.store/products.json?limit=50",
-   "fail_count": 1,
+   "last_ok": "2027-01-01T00:31:43+00:00",
+   "last_error": null,
+   "fail_count": 0,
    "mode": "shopify"
   },
   "62ff6c46cf51": {
-   "last_ok": "2026-12-31T10:50:22+00:00",
-   "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://grafunkt.com/products.json?limit=50",
-   "fail_count": 1,
+   "last_ok": "2027-01-01T00:31:43+00:00",
+   "last_error": null,
+   "fail_count": 0,
    "mode": "shopify"
   },
   "2079a8008395": {
-   "last_ok": "2026-12-31T10:50:23+00:00",
-   "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://www.port-store.com/collections/furniture-all/products.json?limit=50",
-   "fail_count": 1,
+   "last_ok": "2027-01-01T00:31:44+00:00",
+   "last_error": null,
+   "fail_count": 0,
    "mode": "shopify"
   },
   "09330f56abf6": {
-   "last_ok": "2026-12-31T10:50:23+00:00",
-   "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://www.igotathingforchairs.com/products.json?limit=50",
-   "fail_count": 1,
+   "last_ok": "2027-01-01T00:31:44+00:00",
+   "last_error": null,
+   "fail_count": 0,
    "mode": "shopify"
   },
   "15cde35e0923": {
-   "last_ok": "2026-12-31T18:43:31+00:00",
+   "last_ok": "2027-01-01T00:31:44+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "eb12019317c5": {
-   "last_ok": "2026-12-31T18:43:32+00:00",
+   "last_ok": "2027-01-01T00:31:45+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "81029dcadf18": {
-   "last_ok": "2026-12-31T10:50:24+00:00",
-   "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://www.nakedglory.com/products.json?limit=50",
-   "fail_count": 1,
+   "last_ok": "2027-01-01T00:31:46+00:00",
+   "last_error": null,
+   "fail_count": 0,
    "mode": "shopify"
   },
   "e17751c70bb2": {
-   "last_ok": "2026-12-31T18:43:37+00:00",
+   "last_ok": "2027-01-01T00:31:51+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "b644c69de38f": {
-   "last_ok": "2026-12-31T18:43:37+00:00",
+   "last_ok": "2027-01-01T00:31:51+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "757de484534b": {
-   "last_ok": "2026-12-31T18:43:37+00:00",
+   "last_ok": "2027-01-01T00:31:51+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "4aa0ce0d79ad": {
-   "last_ok": "2026-12-31T18:43:38+00:00",
+   "last_ok": "2027-01-01T00:31:52+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "1e4c612fd6e3": {
-   "last_ok": "2026-12-31T18:43:40+00:00",
+   "last_ok": "2027-01-01T00:31:54+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "789e4033dfef": {
-   "last_ok": "2026-12-31T18:43:40+00:00",
+   "last_ok": "2027-01-01T00:31:54+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "95412679ee32": {
-   "last_ok": "2026-12-31T18:43:41+00:00",
+   "last_ok": "2027-01-01T00:31:55+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
@@ -5004,28 +4902,28 @@
   "55702310b204": {
    "last_ok": "2026-12-21T01:16:18+00:00",
    "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://kinetic.com.sg/heartwarestore/",
-   "fail_count": 44,
+   "fail_count": 45,
    "mode": "page"
   },
   "5670a820a7fe": {
-   "last_ok": "2026-12-31T18:43:43+00:00",
+   "last_ok": "2027-01-01T00:31:57+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "e9130574b81c": {
-   "last_ok": "2026-12-31T10:51:26+00:00",
-   "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://loomandkiln.com/products.json?limit=50",
-   "fail_count": 1,
+   "last_ok": "2027-01-01T00:31:57+00:00",
+   "last_error": null,
+   "fail_count": 0,
    "mode": "shopify"
   },
   "ada8fdb3279b": {
-   "last_ok": "2026-12-31T18:43:44+00:00",
+   "last_ok": "2027-01-01T00:31:57+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   }
  },
  "compare_currency": "SGD",
- "updated_at": "2026-12-31T18:43:44+00:00"
+ "updated_at": "2027-01-01T00:31:57+00:00"
 }
