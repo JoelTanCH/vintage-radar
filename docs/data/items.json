@@ -1189,141 +1189,6 @@
    "price_compare": 120.0
   },
   {
-   "id": "035a33d15965",
-   "kind": "event",
-   "title": "Cocoon City Christmas Market",
-   "summary": "Free Christmas market with rotating stalls, 12:00pm–10:00pm.",
-   "price": "Free",
-   "price_value": 0,
-   "price_currency": "",
-   "city": "Saitama",
-   "country": "JP",
-   "venue": "Cocoon City",
-   "start_date": "2026-11-07",
-   "end_date": "2026-12-25",
-   "confidence": "high",
-   "sold_out": false,
-   "image": "img/035a33d15965.jpg",
-   "link": "https://tokyocheapo.com/events/cocoon-city-christmas-market/",
-   "source": {
-    "name": "Tokyo Cheapo – events",
-    "type": "website",
-    "target": "https://tokyocheapo.com/events/"
-   },
-   "posted_at": "",
-   "captured_at": "2026-12-22T21:27:21+00:00",
-   "snapshot": ">\n[image https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2025/11/sub21.jpg]\nDec 11\n~\nDec 25\n </events/tama-ari-town-christmas/>\n\t\t\t\t\tKeyaki Hiroba Christmas Market\t\t\t\t\n </events/tama-ari-town-christmas/>\nThis Saitama Christmas market is just 40 minutes from Shinjuku Station.\n\t\t\t\t\tRead more\t\t\t\t\n </events/tama-ari-town-christmas/>\n12:00pm – 9:00pm\n\t\t\t\tFree\t\t\t\nIllumination\n </event-category/illumination>\nMarket\n </event-category/market>\nSaitama City\n <https://tokyocheapo.com/events/location/saitama/saitama-city/>\n[image https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/11/cocoon-city-christmas-market-2026-huts.jpg]\nNov 7\n~\nDec 25\n </events/cocoon-city-christmas-market/>\n\t\t\t\t\tCocoon City Christmas Market\t\t\t\t\n </events/cocoon-city-christmas-market/>\nWith a roster of rotating stalls, it's a different market each time.\n\t\t\t\t\tRead more\t\t\t\t\n </events/cocoon-city-christmas-market/>\n12:00pm – 10:00pm\n\t\t\t\tFree\t\t\t\nMarket\n </event-category/market>\nSaitama City\n <https://tokyocheapo.com/events/location/saitama/saitama-city/>\nTokyo's Best Events and Cultural Activities in Your Inbox Every Week\n                        Subscribe                    ",
-   "price_compare": null
-  },
-  {
-   "id": "786543cc2e87",
-   "kind": "event",
-   "title": "Keyaki Hiroba Christmas Market",
-   "summary": "Free Saitama Christmas market, 12:00pm–9:00pm.",
-   "price": "Free",
-   "price_value": 0,
-   "price_currency": "",
-   "city": "Saitama",
-   "country": "JP",
-   "venue": "Keyaki Hiroba",
-   "start_date": "2026-12-11",
-   "end_date": "2026-12-25",
-   "confidence": "high",
-   "sold_out": false,
-   "image": "img/786543cc2e87.jpg",
-   "link": "https://tokyocheapo.com/events/tama-ari-town-christmas/",
-   "source": {
-    "name": "Tokyo Cheapo – events",
-    "type": "website",
-    "target": "https://tokyocheapo.com/events/"
-   },
-   "posted_at": "",
-   "captured_at": "2026-12-22T21:27:20+00:00",
-   "snapshot": "yo/ueno/>\n[image https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2022/10/tokyodisneyland-house_klook.jpg]\nNov 11\nIllumination\n </event-category/illumination>\nUrayasu\n <https://tokyocheapo.com/events/location/chiba/urayasu/>\n[image https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2022/11/Ark-Hills-Market-Nakover.jpg]\nNov 7\n~\nDec 25\n </events/ark-hills-christmas/>\n8:00am – 11:30pm\n\t\t\t\tFree\t\t\t\nIllumination\n </event-category/illumination>\nMarket\n </event-category/market>\nAkasaka\n <https://tokyocheapo.com/events/location/central-tokyo/akasaka/>\n[image https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2025/11/sub21.jpg]\nDec 11\n~\nDec 25\n </events/tama-ari-town-christmas/>\n\t\t\t\t\tKeyaki Hiroba Christmas Market\t\t\t\t\n </events/tama-ari-town-christmas/>\nThis Saitama Christmas market is just 40 minutes from Shinjuku Station.\n\t\t\t\t\tRead more\t\t\t\t\n </events/tama-ari-town-christmas/>\n12:00pm – 9:00pm\n\t\t\t\tFree\t\t\t\nIllumination\n </event-category/illumination>\nMarket\n </event-category/market>\nSaitama City\n <https://tokyocheapo.com/events/location/saitama/saitama-city/>\n[image https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/11/cocoon-city-christmas-market-2026-huts.jpg]\nNov 7\n~\nDec 25\n </events/cocoon-city-christmas-market/>\n\t\t\t\t\tCocoon City Christmas Market\t\t\t\t\n </events/cocoon-city-christmas-market/>\nWith a roster of rotating stalls, it's a different market each time",
-   "price_compare": null
-  },
-  {
-   "id": "f5d0650cf186",
-   "kind": "event",
-   "title": "Marunouchi Street Park Christmas Market",
-   "summary": "Christmas market in Marunouchi, 11:00am–10:00pm.",
-   "price": "Free",
-   "price_value": 0,
-   "price_currency": "",
-   "city": "Tokyo",
-   "country": "JP",
-   "venue": "Marunouchi Street Park",
-   "start_date": "2026-11-12",
-   "end_date": "2026-12-25",
-   "confidence": "medium",
-   "sold_out": false,
-   "image": "img/f5d0650cf186.jpg",
-   "link": "https://tokyocheapo.com/events/marunouchi-christmas-market/",
-   "source": {
-    "name": "Tokyo Cheapo – events",
-    "type": "website",
-    "target": "https://tokyocheapo.com/events/"
-   },
-   "posted_at": "",
-   "captured_at": "2026-12-22T05:34:08+00:00",
-   "snapshot": "age https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/11/puroland-illumination-christmas-2026-key-visual.jpg]\nNov 6\n </events/takanawa-gateway-city-christmas/>\n\t\t\t\tFree\t\t\t\nIllumination\n </event-category/illumination>\nMarket\n </event-category/market>\nMusic\n </event-category/music-2>\nTakanawa\n <https://tokyocheapo.com/events/location/central-tokyo/takanawa/>\n </events/shibuya-scramble-christmas/>\n\t\t\t\t\t¥1,200 – ¥3,700\t\t\t\t\nShibuya\n <https://tokyocheapo.com/events/location/central-tokyo/shibuya-2/>\n[image https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/12/marunouchi-christmas-market-gyoko-dori-tokyo-station.jpg]\nNov 12\n~\nDec 25\n </events/marunouchi-christmas-market/>\n\t\t\t\t\tMarunouchi Street Park Christmas Market\t\t\t\t\n </events/marunouchi-christmas-market/>\nHave a cozy Christmas in Marunouchi.\n\t\t\t\t\tRead more\t\t\t\t\n </events/marunouchi-christmas-market/>\n11:00am – 10:00pm\n\t\t\t\tFree\t\t\t\nFestival\n </event-category/festival>\nMarket\n </event-category/market>\nMarunouchi\n <https://tokyocheapo.com/events/location/central-tokyo/marunouchi/>\nYurakucho\n <https://tokyocheapo.com/events/location/central-tokyo/yurakucho/>\nIllumination\n </event-category/illumination>\nHarajuku\n <https://tokyocheapo.com/events/location/central-tokyo/harajuku/>\n[image https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/11/ueno-christmas-market-2026-shinobazu-pond.jpg]\nNov 6\n~\nDec 25\n </event",
-   "price_compare": null
-  },
-  {
-   "id": "c7e260daf62e",
-   "kind": "event",
-   "title": "Ueno Christmas Market: Tokyo Christmas Advent",
-   "summary": "Fukuoka's Christmas event in Ueno, 12:00pm–11:00pm.",
-   "price": "Free",
-   "price_value": 0,
-   "price_currency": "",
-   "city": "Tokyo",
-   "country": "JP",
-   "venue": "Ueno",
-   "start_date": "2026-11-06",
-   "end_date": "2026-12-25",
-   "confidence": "medium",
-   "sold_out": false,
-   "image": "img/c7e260daf62e.jpg",
-   "link": "https://tokyocheapo.com/events/christmas-advent-tokyo/",
-   "source": {
-    "name": "Tokyo Cheapo – events",
-    "type": "website",
-    "target": "https://tokyocheapo.com/events/"
-   },
-   "posted_at": "",
-   "captured_at": "2026-12-22T05:34:08+00:00",
-   "snapshot": " Market\t\t\t\t\n </events/marunouchi-christmas-market/>\nHave a cozy Christmas in Marunouchi.\n\t\t\t\t\tRead more\t\t\t\t\n </events/marunouchi-christmas-market/>\n11:00am – 10:00pm\n\t\t\t\tFree\t\t\t\nFestival\n </event-category/festival>\nMarket\n </event-category/market>\nMarunouchi\n <https://tokyocheapo.com/events/location/central-tokyo/marunouchi/>\nYurakucho\n <https://tokyocheapo.com/events/location/central-tokyo/yurakucho/>\nIllumination\n </event-category/illumination>\nHarajuku\n <https://tokyocheapo.com/events/location/central-tokyo/harajuku/>\n[image https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/11/ueno-christmas-market-2026-shinobazu-pond.jpg]\nNov 6\n~\nDec 25\n </events/christmas-advent-tokyo/>\n\t\t\t\t\tUeno Christmas Market: Tokyo Christmas Advent\t\t\t\t\n </events/christmas-advent-tokyo/>\nFukuoka's incredibly popular Christmas event comes to Tokyo.\n\t\t\t\t\tRead more\t\t\t\t\n </events/christmas-advent-tokyo/>\n12:00pm – 11:00pm\n\t\t\t\tFree\t\t\t\nIllumination\n </event-category/illumination>\nMarket\n </event-category/market>\nUeno\n <https://tokyocheapo.com/events/location/east-tokyo/ueno/>\n[image https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2022/10/tokyodisneyland-house_klook.jpg]\nNov 11\nIllumination\n </event-category/illumination>\nUrayasu\n <https://tokyocheapo.com/events/location/chiba/urayasu/>\n[image https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2022/11/Ark-Hills-Market-Nakover.jpg]\nNov ",
-   "price_compare": null
-  },
-  {
-   "id": "b3c59b815a13",
-   "kind": "event",
-   "title": "Ark Hills Christmas",
-   "summary": "Christmas market and illumination at Ark Hills, Akasaka, 8:00am–11:30pm.",
-   "price": "Free",
-   "price_value": 0,
-   "price_currency": "",
-   "city": "Tokyo",
-   "country": "JP",
-   "venue": "Ark Hills, Akasaka",
-   "start_date": "2026-11-07",
-   "end_date": "2026-12-25",
-   "confidence": "low",
-   "sold_out": false,
-   "image": "img/b3c59b815a13.jpg",
-   "link": "https://tokyocheapo.com/events/ark-hills-christmas/",
-   "source": {
-    "name": "Tokyo Cheapo – events",
-    "type": "website",
-    "target": "https://tokyocheapo.com/events/"
-   },
-   "posted_at": "",
-   "captured_at": "2026-12-22T05:34:08+00:00",
-   "snapshot": "Illumination\n </event-category/illumination>\nShiodome\n <https://tokyocheapo.com/events/location/central-tokyo/shiodome/>\n[image https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/10/chiikawa-christmas-market-tree.jpg]\nNov 24\n~\nDec 25\n </events/chiikawa-christmas-market/>\n\t\t\t\t\tChiikawa Christmas Market\t\t\t\t\n </events/chiikawa-christmas-market/>\nCelebrate Christmas with Chiikawa, Hachiware, and Usagi in Makuhari.\n\t\t\t\t\tRead more\t\t\t\t\n </events/chiikawa-christmas-market/>\n11:00am – 9:00pm\n\t\t\t\t\t¥1,200 – ¥2,800\t\t\t\t\nAnime\n </event-category/anime>\nMarket\n </event-category/market>\nChiba\n <https://tokyocheapo.com/events/location/chiba/>\nMakuhari\n <https://tokyocheapo.com/events/location/chiba/makuhari/>\n[image https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/10/ballpark-xmas-yokohama-market-gate.jpg]\nNov 20\n~\nDec 25\n </events/yokohama-kannai-ballpark-xmas-market/>\n\t\t\t\t\tYokohama Kannai Ballpark Xmas Market\t\t\t\t\n </events/yokohama-kannai-ballpark-xmas-market/>\nA free German-style Christmas market and illumination in Yokohama Park, next to the baseball stadium.\n\t\t\t\t\tRead more\t\t\t\t\n </events/yokohama-kannai-ballpark-xmas-market/>\n11:00am – 9:00pm\n\t\t\t\tFree\t\t\t\nMarket\n </event-category/market>\nKannai\n <https://tokyocheapo.com/events/location/yokohama-and-kanagawa/kannai/>\n[image https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/12/holiday-scene-christmas-market-sant",
-   "price_compare": null
-  },
-  {
    "id": "884419064130",
    "kind": "drop",
    "title": "Marianne Johnson Royal Copenhagen Tenera Small Decorative Dish (141/2882)",
@@ -1349,33 +1214,6 @@
    "captured_at": "2026-12-22T00:33:06+00:00",
    "snapshot": "Marianne Johnson Royal Copenhagen Tenera Small Decorative Dish (141/2882)\nRare vintage Royal Copenhagen Tenera small decorative dish, model number 141/2882. Decorated with stylised floral motif. Designed by Marianne Johnson, Denmark 1960s. In excellent vintage condition, underside marked with backstamp.\nDimensions: Length 11 cm, width 11 cm",
    "price_compare": 70.0
-  },
-  {
-   "id": "99431f235abd",
-   "kind": "event",
-   "title": "Tokyo Tower Christmas Market",
-   "summary": "European Christmas market at the foot of Tokyo Tower.",
-   "price": "Free",
-   "price_value": 0,
-   "price_currency": "",
-   "city": "Tokyo",
-   "country": "JP",
-   "venue": "Tokyo Tower",
-   "start_date": "2026-11-13",
-   "end_date": "2026-12-25",
-   "confidence": "medium",
-   "sold_out": false,
-   "image": "img/99431f235abd.jpg",
-   "link": "https://tokyocheapo.com/events/tokyo-tower-christmas/",
-   "source": {
-    "name": "Tokyo Cheapo – events",
-    "type": "website",
-    "target": "https://tokyocheapo.com/events/"
-   },
-   "posted_at": "",
-   "captured_at": "2026-12-22T00:32:57+00:00",
-   "snapshot": "guides.com/wp-content/uploads/sites/2/2025/11/IMG_5328.jpg]\nNov 21\n~\nDec 25\n </events/azabudai-hills-christmas-market/>\n\t\t\t\t\tAzabudai Hills Christmas Market 2026\t\t\t\t\n </events/azabudai-hills-christmas-market/>\nThis is one of the newer Christmas markets in Tokyo. And it's free. \n\t\t\t\t\tRead more\t\t\t\t\n </events/azabudai-hills-christmas-market/>\n11:00am – 9:00pm\n\t\t\t\tFree\t\t\t\nIllumination\n </event-category/illumination>\nMarket\n </event-category/market>\nAzabudai\n <https://tokyocheapo.com/events/location/central-tokyo/azabudai/>\n[image https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2023/12/tokyo-tower-christmas-GettyImages-844571766.jpg]\nNov 13\n~\nDec 25\n </events/tokyo-tower-christmas/>\n\t\t\t\t\tTokyo Tower Christmas Market\t\t\t\t\n </events/tokyo-tower-christmas/>\nA European Christmas market lands in Japan at the foot of Tokyo Tower.\n\t\t\t\t\tRead more\t\t\t\t\n </events/tokyo-tower-christmas/>\n12:00pm – 10:00pm\n\t\t\t\tFree\t\t\t\nFestival\n </event-category/festival>\nMarket\n </event-category/market>\nShibakoen\n <https://tokyocheapo.com/events/location/central-tokyo/shibakoen/>\nTokyo's Best Events and Cultural Activities in Your Inbox Every Week\n                        Subscribe                    ",
-   "price_compare": null
   },
   {
    "id": "f505f132eb42",
@@ -1484,222 +1322,6 @@
    "captured_at": "2026-12-21T06:04:55+00:00",
    "snapshot": "Marianne Johnson Royal Copenhagen Tenera Small Decorative Dish (221/2882)\nRare vintage Royal Copenhagen Tenera small decorative dish, model number 221/2882. Decorated with abstract motif. Designed by Marianne Johnson, Denmark 1960s. In excellent vintage condition, underside marked with backstamp.\nDimensions: Length 11 cm, width 11 cm",
    "price_compare": 70.0
-  },
-  {
-   "id": "2d85d89c7d73",
-   "kind": "event",
-   "title": "Tokyo Christmas Market 2026",
-   "summary": "German snacks, drinks, live music and illuminations.",
-   "price": "¥1,000 – ¥2,000",
-   "price_value": 1000,
-   "price_currency": "JPY",
-   "city": "Tokyo",
-   "country": "JP",
-   "venue": "Shibakoen / Toyosu",
-   "start_date": "2026-11-20",
-   "end_date": "2026-12-25",
-   "confidence": "medium",
-   "sold_out": false,
-   "image": "img/2d85d89c7d73.jpg",
-   "link": "https://tokyocheapo.com/events/tokyo-christmas-market/",
-   "source": {
-    "name": "Tokyo Cheapo – events",
-    "type": "website",
-    "target": "https://tokyocheapo.com/events/"
-   },
-   "posted_at": "",
-   "captured_at": "2026-12-20T17:45:06+00:00",
-   "snapshot": "cation/north-tokyo/ikebukuro/>\n[image https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/11/puroland-illumination-christmas-2026-key-visual.jpg]\nNov 6\n </events/takanawa-gateway-city-christmas/>\n\t\t\t\tFree\t\t\t\nIllumination\n </event-category/illumination>\nMarket\n </event-category/market>\nMusic\n </event-category/music-2>\nTakanawa\n <https://tokyocheapo.com/events/location/central-tokyo/takanawa/>\nIllumination\n </event-category/illumination>\nOshiage\n <https://tokyocheapo.com/events/location/east-tokyo/oshiage/>\n[image https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/12/tokyo-christmas-market-shin-toyosu-huts-pyramid.jpg]\nNov 20\n~\nDec 25\n </events/tokyo-christmas-market/>\n\t\t\t\t\tTokyo Christmas Market 2026\t\t\t\t\n </events/tokyo-christmas-market/>\nWander through the crowds with delicious German snacks and drinks, while live music and illuminations really embrace the Yule spirit.\n\t\t\t\t\tRead more\t\t\t\t\n </events/tokyo-christmas-market/>\n\t\t\t\t\t¥1,000 – ¥2,000\t\t\t\t\nMarket\n </event-category/market>\nShibakoen\n <https://tokyocheapo.com/events/location/central-tokyo/shibakoen/>\nToyosu\n <https://tokyocheapo.com/events/location/east-tokyo/toyosu/>\n[image https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2018/11/roppongi-hills-christmas-market.png]\nNov 21\n~\nDec 25\n </events/roppongi-hills-christmas-market/>\n\t\t\t\t\tRoppongi Hills Christmas Market\t\t\t\t\n </events/roppongi-hills-christ",
-   "price_compare": 8.01
-  },
-  {
-   "id": "babaf5c71ec9",
-   "kind": "event",
-   "title": "Roppongi Hills Christmas Market",
-   "summary": "Illuminated Christmas market with stalls of traditionally made gifts and decorations. 11:00am–9:00pm.",
-   "price": "Free",
-   "price_value": 0,
-   "price_currency": "",
-   "city": "Tokyo",
-   "country": "JP",
-   "venue": "Roppongi Hills",
-   "start_date": "2026-11-21",
-   "end_date": "2026-12-25",
-   "confidence": "medium",
-   "sold_out": false,
-   "image": "img/babaf5c71ec9.jpg",
-   "link": "https://tokyocheapo.com/events/roppongi-hills-christmas-market/",
-   "source": {
-    "name": "Tokyo Cheapo – events",
-    "type": "website",
-    "target": "https://tokyocheapo.com/events/"
-   },
-   "posted_at": "",
-   "captured_at": "2026-12-20T17:45:06+00:00",
-   "snapshot": "ramid.jpg]\nNov 20\n~\nDec 25\n </events/tokyo-christmas-market/>\n\t\t\t\t\tTokyo Christmas Market 2026\t\t\t\t\n </events/tokyo-christmas-market/>\nWander through the crowds with delicious German snacks and drinks, while live music and illuminations really embrace the Yule spirit.\n\t\t\t\t\tRead more\t\t\t\t\n </events/tokyo-christmas-market/>\n\t\t\t\t\t¥1,000 – ¥2,000\t\t\t\t\nMarket\n </event-category/market>\nShibakoen\n <https://tokyocheapo.com/events/location/central-tokyo/shibakoen/>\nToyosu\n <https://tokyocheapo.com/events/location/east-tokyo/toyosu/>\n[image https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2018/11/roppongi-hills-christmas-market.png]\nNov 21\n~\nDec 25\n </events/roppongi-hills-christmas-market/>\n\t\t\t\t\tRoppongi Hills Christmas Market\t\t\t\t\n </events/roppongi-hills-christmas-market/>\nThrongs of people descend on this beautifully illuminated Christmas market. Enjoy a bite of stollen or some mulled wine while searching through stalls of traditionally made gifts and decorations.\n\t\t\t\t\tRead more\t\t\t\t\n </events/roppongi-hills-christmas-market/>\n11:00am – 9:00pm\n\t\t\t\tFree\t\t\t\nMarket\n </event-category/market>\nRoppongi\n <https://tokyocheapo.com/events/location/central-tokyo/roppongi/>\n[image https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2025/11/IMG_5328.jpg]\nNov 21\n~\nDec 25\n </events/azabudai-hills-christmas-market/>\n\t\t\t\t\tAzabudai Hills Christmas Market 2026\t\t\t\t\n </events/azabudai-hills-christm",
-   "price_compare": null
-  },
-  {
-   "id": "151fd1032fa3",
-   "kind": "event",
-   "title": "Azabudai Hills Christmas Market 2026",
-   "summary": "Free newer Christmas market in Tokyo. 11:00am–9:00pm.",
-   "price": "Free",
-   "price_value": 0,
-   "price_currency": "",
-   "city": "Tokyo",
-   "country": "JP",
-   "venue": "Azabudai Hills",
-   "start_date": "2026-11-21",
-   "end_date": "2026-12-25",
-   "confidence": "medium",
-   "sold_out": false,
-   "image": "img/151fd1032fa3.jpg",
-   "link": "https://tokyocheapo.com/events/azabudai-hills-christmas-market/",
-   "source": {
-    "name": "Tokyo Cheapo – events",
-    "type": "website",
-    "target": "https://tokyocheapo.com/events/"
-   },
-   "posted_at": "",
-   "captured_at": "2026-12-20T17:45:06+00:00",
-   "snapshot": "et.png]\nNov 21\n~\nDec 25\n </events/roppongi-hills-christmas-market/>\n\t\t\t\t\tRoppongi Hills Christmas Market\t\t\t\t\n </events/roppongi-hills-christmas-market/>\nThrongs of people descend on this beautifully illuminated Christmas market. Enjoy a bite of stollen or some mulled wine while searching through stalls of traditionally made gifts and decorations.\n\t\t\t\t\tRead more\t\t\t\t\n </events/roppongi-hills-christmas-market/>\n11:00am – 9:00pm\n\t\t\t\tFree\t\t\t\nMarket\n </event-category/market>\nRoppongi\n <https://tokyocheapo.com/events/location/central-tokyo/roppongi/>\n[image https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2025/11/IMG_5328.jpg]\nNov 21\n~\nDec 25\n </events/azabudai-hills-christmas-market/>\n\t\t\t\t\tAzabudai Hills Christmas Market 2026\t\t\t\t\n </events/azabudai-hills-christmas-market/>\nThis is one of the newer Christmas markets in Tokyo. And it's free. \n\t\t\t\t\tRead more\t\t\t\t\n </events/azabudai-hills-christmas-market/>\n11:00am – 9:00pm\n\t\t\t\tFree\t\t\t\nIllumination\n </event-category/illumination>\nMarket\n </event-category/market>\nAzabudai\n <https://tokyocheapo.com/events/location/central-tokyo/azabudai/>\nTokyo's Best Events and Cultural Activities in Your Inbox Every Week\n                        Subscribe                    ",
-   "price_compare": null
-  },
-  {
-   "id": "b56c409aa4bc",
-   "kind": "event",
-   "title": "Yokohama Kannai Ballpark Xmas Market",
-   "summary": "Free German-style Christmas market and illumination in Yokohama Park. 11:00am–9:00pm.",
-   "price": "Free",
-   "price_value": 0,
-   "price_currency": "",
-   "city": "Yokohama",
-   "country": "JP",
-   "venue": "Yokohama Park, Kannai",
-   "start_date": "2026-11-20",
-   "end_date": "2026-12-25",
-   "confidence": "medium",
-   "sold_out": false,
-   "image": "img/b56c409aa4bc.jpg",
-   "link": "https://tokyocheapo.com/events/yokohama-kannai-ballpark-xmas-market/",
-   "source": {
-    "name": "Tokyo Cheapo – events",
-    "type": "website",
-    "target": "https://tokyocheapo.com/events/"
-   },
-   "posted_at": "",
-   "captured_at": "2026-12-20T17:45:05+00:00",
-   "snapshot": "chiikawa-christmas-market-tree.jpg]\nNov 24\n~\nDec 25\n </events/chiikawa-christmas-market/>\n\t\t\t\t\tChiikawa Christmas Market\t\t\t\t\n </events/chiikawa-christmas-market/>\nCelebrate Christmas with Chiikawa, Hachiware, and Usagi in Makuhari.\n\t\t\t\t\tRead more\t\t\t\t\n </events/chiikawa-christmas-market/>\n11:00am – 9:00pm\n\t\t\t\t\t¥1,200 – ¥2,800\t\t\t\t\nAnime\n </event-category/anime>\nMarket\n </event-category/market>\nChiba\n <https://tokyocheapo.com/events/location/chiba/>\nMakuhari\n <https://tokyocheapo.com/events/location/chiba/makuhari/>\n[image https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/10/ballpark-xmas-yokohama-market-gate.jpg]\nNov 20\n~\nDec 25\n </events/yokohama-kannai-ballpark-xmas-market/>\n\t\t\t\t\tYokohama Kannai Ballpark Xmas Market\t\t\t\t\n </events/yokohama-kannai-ballpark-xmas-market/>\nA free German-style Christmas market and illumination in Yokohama Park, next to the baseball stadium.\n\t\t\t\t\tRead more\t\t\t\t\n </events/yokohama-kannai-ballpark-xmas-market/>\n11:00am – 9:00pm\n\t\t\t\tFree\t\t\t\nMarket\n </event-category/market>\nKannai\n <https://tokyocheapo.com/events/location/yokohama-and-kanagawa/kannai/>\n[image https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/12/holiday-scene-christmas-market-santa-mural-docomo-tower.jpg]\nDec 1\n~\nDec 25\n </events/the-holiday-scene-christmas-market/>\n\t\t\t\t\tThe Holiday Scene Christmas Market in Shinjuku\t\t\t\t\n </events/the-holiday-scene-christmas-market/>\nA",
-   "price_compare": null
-  },
-  {
-   "id": "d051db668175",
-   "kind": "event",
-   "title": "The Holiday Scene Christmas Market in Shinjuku",
-   "summary": "Movie-themed rooftop Christmas market above Shinjuku Station.",
-   "price": "¥500 – ¥1,000",
-   "price_value": 500,
-   "price_currency": "JPY",
-   "city": "Tokyo",
-   "country": "JP",
-   "venue": "Shinjuku",
-   "start_date": "2026-12-01",
-   "end_date": "2026-12-25",
-   "confidence": "medium",
-   "sold_out": false,
-   "image": "img/d051db668175.jpg",
-   "link": "https://tokyocheapo.com/events/the-holiday-scene-christmas-market/",
-   "source": {
-    "name": "Tokyo Cheapo – events",
-    "type": "website",
-    "target": "https://tokyocheapo.com/events/"
-   },
-   "posted_at": "",
-   "captured_at": "2026-12-20T17:45:05+00:00",
-   "snapshot": "as-yokohama-market-gate.jpg]\nNov 20\n~\nDec 25\n </events/yokohama-kannai-ballpark-xmas-market/>\n\t\t\t\t\tYokohama Kannai Ballpark Xmas Market\t\t\t\t\n </events/yokohama-kannai-ballpark-xmas-market/>\nA free German-style Christmas market and illumination in Yokohama Park, next to the baseball stadium.\n\t\t\t\t\tRead more\t\t\t\t\n </events/yokohama-kannai-ballpark-xmas-market/>\n11:00am – 9:00pm\n\t\t\t\tFree\t\t\t\nMarket\n </event-category/market>\nKannai\n <https://tokyocheapo.com/events/location/yokohama-and-kanagawa/kannai/>\n[image https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/12/holiday-scene-christmas-market-santa-mural-docomo-tower.jpg]\nDec 1\n~\nDec 25\n </events/the-holiday-scene-christmas-market/>\n\t\t\t\t\tThe Holiday Scene Christmas Market in Shinjuku\t\t\t\t\n </events/the-holiday-scene-christmas-market/>\nA movie-themed Christmas market on a rooftop right above Shinjuku Station.\n\t\t\t\t\tRead more\t\t\t\t\n </events/the-holiday-scene-christmas-market/>\n\t\t\t\t\t¥500 – ¥1,000\t\t\t\t\nMarket\n </event-category/market>\nShinjuku\n <https://tokyocheapo.com/events/location/central-tokyo/shinjuku/>\n[image https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/11/tobu-ikebukuro-christmas-market-kids-play-area.jpg]\nNov 7\n~\nDec 25\n </events/tobu-ikebukuro-christmas-market/>\n\t\t\t\t\tTōbu Ikebukuro Christmas Market\t\t\t\t\n </events/tobu-ikebukuro-christmas-market/>\nA free rooftop Christmas market with mulled wine and s'mores, ",
-   "price_compare": 4.01
-  },
-  {
-   "id": "e767cfc059ed",
-   "kind": "event",
-   "title": "Tōbu Ikebukuro Christmas Market",
-   "summary": "Free rooftop Christmas market above Ikebukuro Station. 11:00am–9:00pm.",
-   "price": "Free",
-   "price_value": 0,
-   "price_currency": "",
-   "city": "Tokyo",
-   "country": "JP",
-   "venue": "Tōbu Ikebukuro rooftop, Ikebukuro",
-   "start_date": "2026-11-07",
-   "end_date": "2026-12-25",
-   "confidence": "medium",
-   "sold_out": false,
-   "image": "img/e767cfc059ed.jpg",
-   "link": "https://tokyocheapo.com/events/tobu-ikebukuro-christmas-market/",
-   "source": {
-    "name": "Tokyo Cheapo – events",
-    "type": "website",
-    "target": "https://tokyocheapo.com/events/"
-   },
-   "posted_at": "",
-   "captured_at": "2026-12-20T17:45:05+00:00",
-   "snapshot": "tes/2/2026/12/holiday-scene-christmas-market-santa-mural-docomo-tower.jpg]\nDec 1\n~\nDec 25\n </events/the-holiday-scene-christmas-market/>\n\t\t\t\t\tThe Holiday Scene Christmas Market in Shinjuku\t\t\t\t\n </events/the-holiday-scene-christmas-market/>\nA movie-themed Christmas market on a rooftop right above Shinjuku Station.\n\t\t\t\t\tRead more\t\t\t\t\n </events/the-holiday-scene-christmas-market/>\n\t\t\t\t\t¥500 – ¥1,000\t\t\t\t\nMarket\n </event-category/market>\nShinjuku\n <https://tokyocheapo.com/events/location/central-tokyo/shinjuku/>\n[image https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/11/tobu-ikebukuro-christmas-market-kids-play-area.jpg]\nNov 7\n~\nDec 25\n </events/tobu-ikebukuro-christmas-market/>\n\t\t\t\t\tTōbu Ikebukuro Christmas Market\t\t\t\t\n </events/tobu-ikebukuro-christmas-market/>\nA free rooftop Christmas market with mulled wine and s'mores, right above Ikebukuro Station.\n\t\t\t\t\tRead more\t\t\t\t\n </events/tobu-ikebukuro-christmas-market/>\n11:00am – 9:00pm\n\t\t\t\tFree\t\t\t\nMarket\n </event-category/market>\nIkebukuro\n <https://tokyocheapo.com/events/location/north-tokyo/ikebukuro/>\n[image https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/11/puroland-illumination-christmas-2026-key-visual.jpg]\nNov 6\n </events/takanawa-gateway-city-christmas/>\n\t\t\t\tFree\t\t\t\nIllumination\n </event-category/illumination>\nMarket\n </event-category/market>\nMusic\n </event-category/music-2>\nTakanawa\n <https://tokyocheap",
-   "price_compare": null
-  },
-  {
-   "id": "9742e3df0a2c",
-   "kind": "event",
-   "title": "Yokohama Red Brick Warehouse Christmas Market",
-   "summary": "Christmas market stalls selling traditional Christmas snacks and treats. 11:00am–10:00pm.",
-   "price": "¥500 – ¥1,000",
-   "price_value": 500,
-   "price_currency": "JPY",
-   "city": "Yokohama",
-   "country": "JP",
-   "venue": "Red Brick Warehouse, Minatomirai",
-   "start_date": "2026-11-20",
-   "end_date": "2026-12-25",
-   "confidence": "medium",
-   "sold_out": false,
-   "image": "img/9742e3df0a2c.jpg",
-   "link": "https://tokyocheapo.com/events/red-brick-warehouse-christmas-market/",
-   "source": {
-    "name": "Tokyo Cheapo – events",
-    "type": "website",
-    "target": "https://tokyocheapo.com/events/"
-   },
-   "posted_at": "",
-   "captured_at": "2026-12-20T17:45:04+00:00",
-   "snapshot": "\t\t\t\t\tRead more\t\t\t\t\n </events/nishiarai-daishi-temple-end-year-festival/>\n9:00am – 8:00pm\n\t\t\t\tFree\t\t\t\nMarket\n </event-category/market>\nNishiarai\n <https://tokyocheapo.com/events/location/north-tokyo/nishiarai/>\nGet Tokyo's best events in your inbox every week\n                        Subscribe                    \nFireworks\n </event-category/fireworks>\nYokohama\n <https://tokyocheapo.com/events/location/yokohama-and-kanagawa/yokohama/>\n[image https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/11/yokohama-red-brick-christmas-market-2026-dusk.jpg]\nNov 20\n~\nDec 25\n </events/red-brick-warehouse-christmas-market/>\n\t\t\t\t\tYokohama Red Brick Warehouse Christmas Market\t\t\t\t\n </events/red-brick-warehouse-christmas-market/>\nWander through the whimsical stalls selling traditional Christmas snacks and treats while wrapped up warm.\n\t\t\t\t\tRead more\t\t\t\t\n </events/red-brick-warehouse-christmas-market/>\n11:00am – 10:00pm\n\t\t\t\t\t¥500 – ¥1,000\t\t\t\t\nMarket\n </event-category/market>\nMinatomirai\n <https://tokyocheapo.com/events/location/yokohama-and-kanagawa/minatomirai/>\n[image https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/10/chiikawa-christmas-market-tree.jpg]\nNov 24\n~\nDec 25\n </events/chiikawa-christmas-market/>\n\t\t\t\t\tChiikawa Christmas Market\t\t\t\t\n </events/chiikawa-christmas-market/>\nCelebrate Christmas with Chi",
-   "price_compare": 4.01
-  },
-  {
-   "id": "c69018b17170",
-   "kind": "event",
-   "title": "Chiikawa Christmas Market",
-   "summary": "Chiikawa-themed Christmas market in Makuhari. 11:00am–9:00pm.",
-   "price": "¥1,200 – ¥2,800",
-   "price_value": 1200,
-   "price_currency": "JPY",
-   "city": "Chiba",
-   "country": "JP",
-   "venue": "Makuhari",
-   "start_date": "2026-11-24",
-   "end_date": "2026-12-25",
-   "confidence": "medium",
-   "sold_out": false,
-   "image": "img/c69018b17170.jpg",
-   "link": "https://tokyocheapo.com/events/chiikawa-christmas-market/",
-   "source": {
-    "name": "Tokyo Cheapo – events",
-    "type": "website",
-    "target": "https://tokyocheapo.com/events/"
-   },
-   "posted_at": "",
-   "captured_at": "2026-12-20T17:45:04+00:00",
-   "snapshot": "mas-market-2026-dusk.jpg]\nNov 20\n~\nDec 25\n </events/red-brick-warehouse-christmas-market/>\n\t\t\t\t\tYokohama Red Brick Warehouse Christmas Market\t\t\t\t\n </events/red-brick-warehouse-christmas-market/>\nWander through the whimsical stalls selling traditional Christmas snacks and treats while wrapped up warm.\n\t\t\t\t\tRead more\t\t\t\t\n </events/red-brick-warehouse-christmas-market/>\n11:00am – 10:00pm\n\t\t\t\t\t¥500 – ¥1,000\t\t\t\t\nMarket\n </event-category/market>\nMinatomirai\n <https://tokyocheapo.com/events/location/yokohama-and-kanagawa/minatomirai/>\n[image https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/10/chiikawa-christmas-market-tree.jpg]\nNov 24\n~\nDec 25\n </events/chiikawa-christmas-market/>\n\t\t\t\t\tChiikawa Christmas Market\t\t\t\t\n </events/chiikawa-christmas-market/>\nCelebrate Christmas with Chiikawa, Hachiware, and Usagi in Makuhari.\n\t\t\t\t\tRead more\t\t\t\t\n </events/chiikawa-christmas-market/>\n11:00am – 9:00pm\n\t\t\t\t\t¥1,200 – ¥2,800\t\t\t\t\nAnime\n </event-category/anime>\nMarket\n </event-category/market>\nChiba\n <https://tokyocheapo.com/events/location/chiba/>\nMakuhari\n <https://tokyocheapo.com/events/location/chiba/makuhari/>\n[image https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/10/ballpark-xmas-yokohama-market-gate.jpg]\nNov 20\n~\nDec 25\n </events/yokohama-kannai-ballpark-xmas-market/>\n\t\t\t\t\tYokohama Kannai Ballpark Xmas Market\t\t\t\t\n </events/yokohama-kannai-ballpark-xmas-market/>\nA fre",
-   "price_compare": 9.62
   },
   {
    "id": "ffda068e2b32",
@@ -4802,181 +4424,181 @@
  ],
  "source_status": {
   "475056dec9f6": {
-   "last_ok": "2027-01-01T22:43:55+00:00",
+   "last_ok": "2027-01-02T03:28:04+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "2898f0dde304": {
-   "last_ok": "2027-01-01T22:43:55+00:00",
+   "last_ok": "2027-01-02T03:28:04+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "c41464d3eb2b": {
-   "last_ok": "2027-01-01T22:43:58+00:00",
+   "last_ok": "2027-01-02T03:28:06+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "eaf98306de4f": {
-   "last_ok": "2027-01-01T22:44:05+00:00",
+   "last_ok": "2027-01-02T03:28:06+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "2648fb133236": {
-   "last_ok": "2027-01-01T22:44:12+00:00",
+   "last_ok": "2027-01-02T03:28:06+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "cd522208f00b": {
-   "last_ok": "2027-01-01T22:44:12+00:00",
+   "last_ok": "2027-01-02T03:28:07+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "909b232af531": {
-   "last_ok": "2027-01-01T22:44:13+00:00",
+   "last_ok": "2027-01-02T03:28:08+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "2957a1a1a3ab": {
-   "last_ok": "2027-01-01T22:44:13+00:00",
+   "last_ok": "2027-01-02T03:28:08+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "d2ba0d35b277": {
-   "last_ok": "2027-01-01T22:44:14+00:00",
+   "last_ok": "2027-01-02T03:28:09+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "1ec840367fa1": {
-   "last_ok": "2027-01-01T22:44:14+00:00",
+   "last_ok": "2027-01-02T03:28:09+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "d2753be07806": {
-   "last_ok": "2027-01-01T22:44:15+00:00",
+   "last_ok": "2027-01-02T03:28:09+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "ef6a45f91e38": {
-   "last_ok": "2027-01-01T22:44:16+00:00",
+   "last_ok": "2027-01-02T03:28:10+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "c54ad4e678a7": {
-   "last_ok": "2027-01-01T22:44:16+00:00",
+   "last_ok": "2027-01-02T03:28:10+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "26ba9bb9b176": {
-   "last_ok": "2027-01-01T22:44:16+00:00",
+   "last_ok": "2027-01-02T03:28:10+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "6e38719bddbe": {
-   "last_ok": "2027-01-01T22:44:17+00:00",
+   "last_ok": "2027-01-02T03:28:11+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "2d895cb5675b": {
-   "last_ok": "2027-01-01T22:44:17+00:00",
+   "last_ok": "2027-01-02T03:28:11+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "8972a2f3b292": {
-   "last_ok": "2027-01-01T22:44:17+00:00",
+   "last_ok": "2027-01-02T03:28:11+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "62ff6c46cf51": {
-   "last_ok": "2027-01-01T22:44:18+00:00",
+   "last_ok": "2027-01-02T03:28:12+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "2079a8008395": {
-   "last_ok": "2027-01-01T22:44:19+00:00",
+   "last_ok": "2027-01-02T03:28:13+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "09330f56abf6": {
-   "last_ok": "2027-01-01T22:44:19+00:00",
+   "last_ok": "2027-01-02T03:28:13+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "15cde35e0923": {
-   "last_ok": "2027-01-01T22:44:19+00:00",
+   "last_ok": "2027-01-02T03:28:13+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "eb12019317c5": {
-   "last_ok": "2027-01-01T22:44:20+00:00",
+   "last_ok": "2027-01-02T03:28:14+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "81029dcadf18": {
-   "last_ok": "2027-01-01T22:44:21+00:00",
+   "last_ok": "2027-01-02T03:28:15+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "e17751c70bb2": {
-   "last_ok": "2027-01-01T22:44:23+00:00",
+   "last_ok": "2027-01-02T03:28:18+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "b644c69de38f": {
-   "last_ok": "2027-01-01T22:44:23+00:00",
+   "last_ok": "2027-01-02T03:28:18+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "757de484534b": {
-   "last_ok": "2027-01-01T22:44:23+00:00",
+   "last_ok": "2027-01-02T03:28:19+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "4aa0ce0d79ad": {
-   "last_ok": "2027-01-01T22:44:24+00:00",
+   "last_ok": "2027-01-02T03:28:19+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "1e4c612fd6e3": {
-   "last_ok": "2027-01-01T22:44:27+00:00",
+   "last_ok": "2027-01-02T03:28:21+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "789e4033dfef": {
-   "last_ok": "2027-01-01T22:45:02+00:00",
+   "last_ok": "2027-01-02T03:28:22+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "95412679ee32": {
-   "last_ok": "2027-01-01T22:45:03+00:00",
+   "last_ok": "2027-01-02T03:28:22+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
@@ -4984,28 +4606,28 @@
   "55702310b204": {
    "last_ok": "2026-12-21T01:16:18+00:00",
    "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://kinetic.com.sg/heartwarestore/",
-   "fail_count": 48,
+   "fail_count": 49,
    "mode": "page"
   },
   "5670a820a7fe": {
-   "last_ok": "2027-01-01T22:45:05+00:00",
+   "last_ok": "2027-01-02T03:28:24+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "e9130574b81c": {
-   "last_ok": "2027-01-01T22:45:05+00:00",
+   "last_ok": "2027-01-02T03:28:25+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "ada8fdb3279b": {
-   "last_ok": "2027-01-01T22:45:06+00:00",
+   "last_ok": "2027-01-02T03:28:25+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   }
  },
  "compare_currency": "SGD",
- "updated_at": "2027-01-01T22:45:06+00:00"
+ "updated_at": "2027-01-02T03:28:25+00:00"
 }
