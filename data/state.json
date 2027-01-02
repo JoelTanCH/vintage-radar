@@ -1159,7 +1159,7 @@
  "sources": {
   "475056dec9f6": {
    "mode": "page",
-   "last_ok": "2027-01-02T11:27:50+00:00",
+   "last_ok": "2027-01-02T18:22:08+00:00",
    "last_error": null,
    "sold_out": [],
    "page_hash": "d3cffaebe487509735935677672ecc0082445444",
@@ -1167,7 +1167,7 @@
   },
   "2898f0dde304": {
    "mode": "page",
-   "last_ok": "2027-01-02T11:27:51+00:00",
+   "last_ok": "2027-01-02T18:22:09+00:00",
    "last_error": null,
    "sold_out": [],
    "page_hash": "4f4741a73bc706355365239b64c3917273b01666",
@@ -1175,21 +1175,21 @@
   },
   "c41464d3eb2b": {
    "mode": "page",
-   "last_ok": "2027-01-02T11:27:52+00:00",
+   "last_ok": "2027-01-02T18:22:12+00:00",
    "last_error": null,
    "fail_count": 0
   },
   "eaf98306de4f": {
    "mode": "page",
-   "last_ok": "2027-01-02T11:27:52+00:00",
+   "last_ok": "2027-01-02T18:22:23+00:00",
    "last_error": null,
    "sold_out": [],
-   "page_hash": "ced1c5507b5203ea9d1de360b89424caf14cf426",
+   "page_hash": "6bf88b931b4718d4aede8bf9675c041acd1c842c",
    "fail_count": 0
   },
   "2648fb133236": {
    "mode": "page",
-   "last_ok": "2027-01-02T11:27:53+00:00",
+   "last_ok": "2027-01-02T18:22:24+00:00",
    "last_error": null,
    "sold_out": [],
    "page_hash": "39520d46a11c6728e99d787d99cb23e55099757b",
@@ -1202,7 +1202,7 @@
     "country": "AU"
    },
    "last_ok": "2027-01-02T11:27:53+00:00",
-   "last_error": null,
+   "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://foundwares.com.au/products.json?limit=50",
    "sold_out": [
     "554b89bf1e58",
     "75ac9f65bacb",
@@ -1224,7 +1224,7 @@
     "f0249bb0af6d",
     "d52392b30a7b"
    ],
-   "fail_count": 0
+   "fail_count": 1
   },
   "909b232af531": {
    "mode": "shopify",
@@ -1233,7 +1233,7 @@
     "country": "AU"
    },
    "last_ok": "2027-01-02T11:27:53+00:00",
-   "last_error": null,
+   "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://collectorsedit.com/products.json?limit=50",
    "sold_out": [
     "e1578dc549a9",
     "7abae2679c54",
@@ -1286,7 +1286,7 @@
     "97e9f4d606c6",
     "e6084fa17006"
    ],
-   "fail_count": 0
+   "fail_count": 1
   },
   "2957a1a1a3ab": {
    "mode": "shopify",
@@ -1295,7 +1295,7 @@
     "country": "CA"
    },
    "last_ok": "2027-01-02T11:27:54+00:00",
-   "last_error": null,
+   "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://brentmurphy.ca/products.json?limit=50",
    "sold_out": [
     "443c5ef75e66",
     "44b38a0d7321",
@@ -1337,7 +1337,7 @@
     "37264b6b5101",
     "4bd17d94f410"
    ],
-   "fail_count": 0
+   "fail_count": 1
   },
   "d2ba0d35b277": {
    "mode": "shopify",
@@ -1346,7 +1346,7 @@
     "country": "NL"
    },
    "last_ok": "2027-01-02T11:27:54+00:00",
-   "last_error": null,
+   "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://www.toandfro.store/products.json?limit=50",
    "sold_out": [
     "1fc1e09afc45",
     "6214908f8bf0",
@@ -1383,7 +1383,7 @@
     "fecc087c9fda",
     "64a9a815c941"
    ],
-   "fail_count": 0
+   "fail_count": 1
   },
   "1ec840367fa1": {
    "mode": "shopify",
@@ -1392,7 +1392,7 @@
     "country": "DE"
    },
    "last_ok": "2027-01-02T11:27:54+00:00",
-   "last_error": null,
+   "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://thelinie.com/products.json?limit=50",
    "sold_out": [
     "09217274219f",
     "ec5a5318be33",
@@ -1429,7 +1429,7 @@
     "e2d40a3eaaa8",
     "f7a0df3e3d64"
    ],
-   "fail_count": 0
+   "fail_count": 1
   },
   "d2753be07806": {
    "mode": "shopify",
@@ -1438,7 +1438,7 @@
     "country": "SG"
    },
    "last_ok": "2027-01-02T11:27:55+00:00",
-   "last_error": null,
+   "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://eyeofthecatjewellery.com/products.json?limit=50",
    "sold_out": [
     "b96b00cc933f",
     "2a93ed04c083",
@@ -1457,7 +1457,7 @@
     "42aa7df62f4c",
     "d5c05d7bb169"
    ],
-   "fail_count": 0
+   "fail_count": 1
   },
   "ef6a45f91e38": {
    "mode": "shopify",
@@ -1466,7 +1466,7 @@
     "country": "US"
    },
    "last_ok": "2027-01-02T11:27:55+00:00",
-   "last_error": null,
+   "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://levityinteriors.com/products.json?limit=50",
    "sold_out": [
     "090e8206e384",
     "fa858c255196",
@@ -1489,7 +1489,7 @@
     "7ba643a46820",
     "282942286ddf"
    ],
-   "fail_count": 0
+   "fail_count": 1
   },
   "c54ad4e678a7": {
    "mode": "shopify",
@@ -1498,7 +1498,7 @@
     "country": "JP"
    },
    "last_ok": "2027-01-02T11:27:55+00:00",
-   "last_error": null,
+   "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://www.thetanpoporoom.com/products.json?limit=50",
    "sold_out": [
     "507a5f713f40",
     "d5c32d0cf532",
@@ -1537,7 +1537,7 @@
     "6f37f4cb0718",
     "8e5cbe9c9da3"
    ],
-   "fail_count": 0
+   "fail_count": 1
   },
   "26ba9bb9b176": {
    "mode": "shopify",
@@ -1546,7 +1546,7 @@
     "country": "SG"
    },
    "last_ok": "2027-01-02T11:27:55+00:00",
-   "last_error": null,
+   "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://www.aeaefurniture.com/products.json?limit=50",
    "sold_out": [
     "1d6e318ea8af",
     "9421a2164f78",
@@ -1572,7 +1572,7 @@
     "f44f979c441c",
     "04d5ea6a209c"
    ],
-   "fail_count": 0
+   "fail_count": 1
   },
   "6e38719bddbe": {
    "mode": "shopify",
@@ -1581,7 +1581,7 @@
     "country": "SG"
    },
    "last_ok": "2027-01-02T11:27:56+00:00",
-   "last_error": null,
+   "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://nordicwaresstore.com/products.json?limit=50",
    "sold_out": [
     "cd670377db8f",
     "646416b6a8e9",
@@ -1592,7 +1592,7 @@
     "69881c0f031c",
     "b0f3a290d8cc"
    ],
-   "fail_count": 0
+   "fail_count": 1
   },
   "2d895cb5675b": {
    "mode": "shopify",
@@ -1601,7 +1601,7 @@
     "country": "US"
    },
    "last_ok": "2027-01-02T11:27:56+00:00",
-   "last_error": null,
+   "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://mostlyobjects.com/products.json?limit=50",
    "sold_out": [
     "529b8254f56b",
     "c69c3e4cf13d",
@@ -1631,7 +1631,7 @@
     "59aa9934ce9e",
     "d0cab5d74cd3"
    ],
-   "fail_count": 0
+   "fail_count": 1
   },
   "8972a2f3b292": {
    "mode": "shopify",
@@ -1640,7 +1640,7 @@
     "country": "MY"
    },
    "last_ok": "2027-01-02T11:27:56+00:00",
-   "last_error": null,
+   "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://theobjects.store/products.json?limit=50",
    "sold_out": [
     "bdf01e7c34ce",
     "6648d039d4b9",
@@ -1663,7 +1663,7 @@
     "6e9f13f6af9c",
     "3333aaf08e2a"
    ],
-   "fail_count": 0
+   "fail_count": 1
   },
   "62ff6c46cf51": {
    "mode": "shopify",
@@ -1672,7 +1672,7 @@
     "country": "SG"
    },
    "last_ok": "2027-01-02T11:27:57+00:00",
-   "last_error": null,
+   "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://grafunkt.com/products.json?limit=50",
    "sold_out": [
     "8212231480c4",
     "2663eb358902",
@@ -1723,7 +1723,7 @@
     "e9b00c96053b",
     "831543d98fde"
    ],
-   "fail_count": 0
+   "fail_count": 1
   },
   "2079a8008395": {
    "mode": "shopify",
@@ -1732,7 +1732,7 @@
     "country": "JP"
    },
    "last_ok": "2027-01-02T11:27:57+00:00",
-   "last_error": null,
+   "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://www.port-store.com/collections/furniture-all/products.json?limit=50",
    "sold_out": [
     "b8b2b0c548fb",
     "8777dd2e0488",
@@ -1784,7 +1784,7 @@
     "baf59e6cd435",
     "d497b517301d"
    ],
-   "fail_count": 0
+   "fail_count": 1
   },
   "09330f56abf6": {
    "mode": "shopify",
@@ -1793,13 +1793,13 @@
     "country": "GB"
    },
    "last_ok": "2027-01-02T11:27:57+00:00",
-   "last_error": null,
+   "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://www.igotathingforchairs.com/products.json?limit=50",
    "sold_out": [],
-   "fail_count": 0
+   "fail_count": 1
   },
   "15cde35e0923": {
    "mode": "page",
-   "last_ok": "2027-01-02T11:27:58+00:00",
+   "last_ok": "2027-01-02T18:22:26+00:00",
    "last_error": null,
    "sold_out": [],
    "page_hash": "e244661e1ead657cb838d7590c6ba3b85bd23aae",
@@ -1807,7 +1807,7 @@
   },
   "eb12019317c5": {
    "mode": "page",
-   "last_ok": "2027-01-02T11:27:58+00:00",
+   "last_ok": "2027-01-02T18:22:27+00:00",
    "last_error": null,
    "sold_out": [
     "31208bcd16b9",
@@ -1837,7 +1837,7 @@
     "country": "SG"
    },
    "last_ok": "2027-01-02T11:27:59+00:00",
-   "last_error": null,
+   "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://www.nakedglory.com/products.json?limit=50",
    "sold_out": [
     "22a79ace3b83",
     "1f03784561fe",
@@ -1858,19 +1858,19 @@
     "5d5c9fdda9d5",
     "25a84be411b4"
    ],
-   "fail_count": 0
+   "fail_count": 1
   },
   "e17751c70bb2": {
    "mode": "page",
-   "last_ok": "2027-01-02T11:28:02+00:00",
+   "last_ok": "2027-01-02T18:22:33+00:00",
    "last_error": null,
    "sold_out": [],
-   "page_hash": "a97226e4df8f3bed5b6ca263ac02a0c58f9149ea",
+   "page_hash": "ef6bf789fec2e660fabc039769a19184da746ddd",
    "fail_count": 0
   },
   "b644c69de38f": {
    "mode": "page",
-   "last_ok": "2027-01-02T11:28:03+00:00",
+   "last_ok": "2027-01-02T18:22:33+00:00",
    "last_error": null,
    "sold_out": [],
    "page_hash": "e8e49ceecbf362197a133299daef8f4a5eb4fc68",
@@ -1878,7 +1878,7 @@
   },
   "757de484534b": {
    "mode": "page",
-   "last_ok": "2027-01-02T11:28:03+00:00",
+   "last_ok": "2027-01-02T18:22:33+00:00",
    "last_error": null,
    "sold_out": [],
    "page_hash": "3c397122638f27bf6f7dbade20f980406cec72b1",
@@ -1886,7 +1886,7 @@
   },
   "4aa0ce0d79ad": {
    "mode": "page",
-   "last_ok": "2027-01-02T11:28:03+00:00",
+   "last_ok": "2027-01-02T18:22:34+00:00",
    "last_error": null,
    "sold_out": [],
    "page_hash": "8f59c903bf9f9942c4279341d0b634f32ac94901",
@@ -1894,7 +1894,7 @@
   },
   "1e4c612fd6e3": {
    "mode": "page",
-   "last_ok": "2027-01-02T11:28:05+00:00",
+   "last_ok": "2027-01-02T18:22:36+00:00",
    "last_error": null,
    "sold_out": [],
    "page_hash": "785ad4c1d72d6643f05793fa3f0e5486768fa5bf",
@@ -1902,15 +1902,15 @@
   },
   "789e4033dfef": {
    "mode": "page",
-   "last_ok": "2027-01-02T11:28:41+00:00",
+   "last_ok": "2027-01-02T18:23:12+00:00",
    "last_error": null,
    "sold_out": [],
-   "page_hash": "c67961bed13419b5e619c1e208ed4f87fea4deab",
+   "page_hash": "b4d809c11353a12947a8638263125300b0933460",
    "fail_count": 0
   },
   "95412679ee32": {
    "mode": "page",
-   "last_ok": "2027-01-02T11:28:41+00:00",
+   "last_ok": "2027-01-02T18:23:13+00:00",
    "last_error": null,
    "sold_out": [
     "55ca57b5f082",
@@ -1928,7 +1928,7 @@
    "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://kinetic.com.sg/heartwarestore/",
    "sold_out": [],
    "page_hash": "c520562201fa1211d633b996377948daea2c4731",
-   "fail_count": 50
+   "fail_count": 51
   },
   "5670a820a7fe": {
    "mode": "page",
@@ -1938,7 +1938,7 @@
     "71d7ca490bec"
    ],
    "page_hash": "b239e94672ae0d8e04453cc0a44f5ae0214311c1",
-   "last_ok": "2027-01-02T11:28:43+00:00",
+   "last_ok": "2027-01-02T18:23:14+00:00",
    "last_error": null,
    "fail_count": 0
   },
@@ -1977,14 +1977,14 @@
     "3ed5c4eda924"
    ],
    "last_ok": "2027-01-02T11:28:43+00:00",
-   "last_error": null,
-   "fail_count": 0
+   "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://loomandkiln.com/products.json?limit=50",
+   "fail_count": 1
   },
   "ada8fdb3279b": {
    "mode": "page",
    "sold_out": [],
    "page_hash": "d3eaa7de61bfe4f9e0f1c5bdb4661f03080d7982",
-   "last_ok": "2027-01-02T11:28:47+00:00",
+   "last_ok": "2027-01-02T18:23:15+00:00",
    "last_error": null,
    "fail_count": 0
   }
