@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "b419d596ae2c",
+   "kind": "drop",
+   "title": "Lisa Larson Gustavsberg Lilla Zoo Cat Stoneware Figurine",
+   "summary": "Decorative",
+   "price": "SGD 330.00",
+   "price_value": 330.0,
+   "price_currency": "SGD",
+   "city": "",
+   "country": "SG",
+   "venue": "",
+   "start_date": "",
+   "end_date": "",
+   "confidence": "high",
+   "sold_out": false,
+   "image": "https://cdn.shopify.com/s/files/1/0905/9552/4881/files/lisa-larson-gustavsberg-lilla-zoo-cat-figurine-1.jpg?v=1798870974",
+   "link": "https://nordicwaresstore.com/products/lisa-larson-gustavsberg-lilla-zoo-cat-stoneware-figurine",
+   "source": {
+    "name": "Nordic Wares",
+    "type": "website",
+    "target": "https://nordicwaresstore.com"
+   },
+   "posted_at": "2027-01-02T14:27:44+08:00",
+   "captured_at": "2027-01-02T11:27:56+00:00",
+   "snapshot": "Lisa Larson Gustavsberg Lilla Zoo Cat Stoneware Figurine\nRare vintage Gustavsberg Lilla Zoo cat stoneware figurine. Designed by Lisa Larson, Sweden 1950s. In excellent vintage condition.\nDimensions: Length 12 cm",
+   "price_compare": 330.0
+  },
+  {
    "id": "0317743830b2",
    "kind": "drop",
    "title": "Black & Yellow Postmodern Magazine Rack, 1980s",
@@ -4424,181 +4451,181 @@
  ],
  "source_status": {
   "475056dec9f6": {
-   "last_ok": "2027-01-02T03:28:04+00:00",
+   "last_ok": "2027-01-02T11:27:50+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "2898f0dde304": {
-   "last_ok": "2027-01-02T03:28:04+00:00",
+   "last_ok": "2027-01-02T11:27:51+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "c41464d3eb2b": {
-   "last_ok": "2027-01-02T03:28:06+00:00",
+   "last_ok": "2027-01-02T11:27:52+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "eaf98306de4f": {
-   "last_ok": "2027-01-02T03:28:06+00:00",
+   "last_ok": "2027-01-02T11:27:52+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "2648fb133236": {
-   "last_ok": "2027-01-02T03:28:06+00:00",
+   "last_ok": "2027-01-02T11:27:53+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "cd522208f00b": {
-   "last_ok": "2027-01-02T03:28:07+00:00",
+   "last_ok": "2027-01-02T11:27:53+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "909b232af531": {
-   "last_ok": "2027-01-02T03:28:08+00:00",
+   "last_ok": "2027-01-02T11:27:53+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "2957a1a1a3ab": {
-   "last_ok": "2027-01-02T03:28:08+00:00",
+   "last_ok": "2027-01-02T11:27:54+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "d2ba0d35b277": {
-   "last_ok": "2027-01-02T03:28:09+00:00",
+   "last_ok": "2027-01-02T11:27:54+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "1ec840367fa1": {
-   "last_ok": "2027-01-02T03:28:09+00:00",
+   "last_ok": "2027-01-02T11:27:54+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "d2753be07806": {
-   "last_ok": "2027-01-02T03:28:09+00:00",
+   "last_ok": "2027-01-02T11:27:55+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "ef6a45f91e38": {
-   "last_ok": "2027-01-02T03:28:10+00:00",
+   "last_ok": "2027-01-02T11:27:55+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "c54ad4e678a7": {
-   "last_ok": "2027-01-02T03:28:10+00:00",
+   "last_ok": "2027-01-02T11:27:55+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "26ba9bb9b176": {
-   "last_ok": "2027-01-02T03:28:10+00:00",
+   "last_ok": "2027-01-02T11:27:55+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "6e38719bddbe": {
-   "last_ok": "2027-01-02T03:28:11+00:00",
+   "last_ok": "2027-01-02T11:27:56+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "2d895cb5675b": {
-   "last_ok": "2027-01-02T03:28:11+00:00",
+   "last_ok": "2027-01-02T11:27:56+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "8972a2f3b292": {
-   "last_ok": "2027-01-02T03:28:11+00:00",
+   "last_ok": "2027-01-02T11:27:56+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "62ff6c46cf51": {
-   "last_ok": "2027-01-02T03:28:12+00:00",
+   "last_ok": "2027-01-02T11:27:57+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "2079a8008395": {
-   "last_ok": "2027-01-02T03:28:13+00:00",
+   "last_ok": "2027-01-02T11:27:57+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "09330f56abf6": {
-   "last_ok": "2027-01-02T03:28:13+00:00",
+   "last_ok": "2027-01-02T11:27:57+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "15cde35e0923": {
-   "last_ok": "2027-01-02T03:28:13+00:00",
+   "last_ok": "2027-01-02T11:27:58+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "eb12019317c5": {
-   "last_ok": "2027-01-02T03:28:14+00:00",
+   "last_ok": "2027-01-02T11:27:58+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "81029dcadf18": {
-   "last_ok": "2027-01-02T03:28:15+00:00",
+   "last_ok": "2027-01-02T11:27:59+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "e17751c70bb2": {
-   "last_ok": "2027-01-02T03:28:18+00:00",
+   "last_ok": "2027-01-02T11:28:02+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "b644c69de38f": {
-   "last_ok": "2027-01-02T03:28:18+00:00",
+   "last_ok": "2027-01-02T11:28:03+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "757de484534b": {
-   "last_ok": "2027-01-02T03:28:19+00:00",
+   "last_ok": "2027-01-02T11:28:03+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "4aa0ce0d79ad": {
-   "last_ok": "2027-01-02T03:28:19+00:00",
+   "last_ok": "2027-01-02T11:28:03+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "1e4c612fd6e3": {
-   "last_ok": "2027-01-02T03:28:21+00:00",
+   "last_ok": "2027-01-02T11:28:05+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "789e4033dfef": {
-   "last_ok": "2027-01-02T03:28:22+00:00",
+   "last_ok": "2027-01-02T11:28:41+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "95412679ee32": {
-   "last_ok": "2027-01-02T03:28:22+00:00",
+   "last_ok": "2027-01-02T11:28:41+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
@@ -4606,28 +4633,28 @@
   "55702310b204": {
    "last_ok": "2026-12-21T01:16:18+00:00",
    "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://kinetic.com.sg/heartwarestore/",
-   "fail_count": 49,
+   "fail_count": 50,
    "mode": "page"
   },
   "5670a820a7fe": {
-   "last_ok": "2027-01-02T03:28:24+00:00",
+   "last_ok": "2027-01-02T11:28:43+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   },
   "e9130574b81c": {
-   "last_ok": "2027-01-02T03:28:25+00:00",
+   "last_ok": "2027-01-02T11:28:43+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "shopify"
   },
   "ada8fdb3279b": {
-   "last_ok": "2027-01-02T03:28:25+00:00",
+   "last_ok": "2027-01-02T11:28:47+00:00",
    "last_error": null,
    "fail_count": 0,
    "mode": "page"
   }
  },
  "compare_currency": "SGD",
- "updated_at": "2027-01-02T03:28:25+00:00"
+ "updated_at": "2027-01-02T11:28:47+00:00"
 }
